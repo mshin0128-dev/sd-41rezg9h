@@ -1,0 +1,58 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 10,
+  "audio": "audio/p02/010.mp3",
+  "duration": 3.048,
+  "words": [
+    {
+      "text": "I",
+      "start": 0.015,
+      "end": 0.11
+    },
+    {
+      "text": "will",
+      "start": 0.11,
+      "end": 0.255
+    },
+    {
+      "text": "bring",
+      "start": 0.255,
+      "end": 0.545
+    },
+    {
+      "text": "the",
+      "start": 0.545,
+      "end": 0.61
+    },
+    {
+      "text": "handouts",
+      "start": 0.61,
+      "end": 1.264
+    },
+    {
+      "text": "and",
+      "start": 1.264,
+      "end": 1.334
+    },
+    {
+      "text": "a",
+      "start": 1.334,
+      "end": 1.389
+    },
+    {
+      "text": "few",
+      "start": 1.389,
+      "end": 1.669
+    },
+    {
+      "text": "extra",
+      "start": 1.669,
+      "end": 2.006
+    },
+    {
+      "text": "pencils.",
+      "start": 2.006,
+      "end": 3.048
+    }
+  ]
+}

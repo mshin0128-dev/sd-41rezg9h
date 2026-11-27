@@ -1,0 +1,73 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 0,
+  "audio": "audio/p02/000.mp3",
+  "duration": 3.888,
+  "words": [
+    {
+      "text": "I",
+      "start": 0.015,
+      "end": 0.115
+    },
+    {
+      "text": "have",
+      "start": 0.115,
+      "end": 0.29
+    },
+    {
+      "text": "an",
+      "start": 0.29,
+      "end": 0.365
+    },
+    {
+      "text": "exam",
+      "start": 0.365,
+      "end": 0.83
+    },
+    {
+      "text": "next",
+      "start": 0.83,
+      "end": 1.14
+    },
+    {
+      "text": "week,",
+      "start": 1.14,
+      "end": 1.559
+    },
+    {
+      "text": "so",
+      "start": 1.559,
+      "end": 1.735
+    },
+    {
+      "text": "I",
+      "start": 1.735,
+      "end": 1.81
+    },
+    {
+      "text": "want",
+      "start": 1.81,
+      "end": 2.01
+    },
+    {
+      "text": "to",
+      "start": 2.01,
+      "end": 2.08
+    },
+    {
+      "text": "study",
+      "start": 2.08,
+      "end": 2.42
+    },
+    {
+      "text": "this",
+      "start": 2.42,
+      "end": 2.64
+    },
+    {
+      "text": "weekend.",
+      "start": 2.64,
+      "end": 3.888
+    }
+  ]
+}

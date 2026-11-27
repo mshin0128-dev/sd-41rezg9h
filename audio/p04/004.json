@@ -1,0 +1,113 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 4,
+  "audio": "audio/p04/004.mp3",
+  "duration": 6.384,
+  "words": [
+    {
+      "text": "After",
+      "start": 0.015,
+      "end": 0.315
+    },
+    {
+      "text": "the",
+      "start": 0.315,
+      "end": 0.465
+    },
+    {
+      "text": "interview,",
+      "start": 0.465,
+      "end": 1.177
+    },
+    {
+      "text": "I",
+      "start": 1.177,
+      "end": 1.252
+    },
+    {
+      "text": "looked",
+      "start": 1.252,
+      "end": 1.512
+    },
+    {
+      "text": "at",
+      "start": 1.512,
+      "end": 1.584
+    },
+    {
+      "text": "the",
+      "start": 1.584,
+      "end": 1.639
+    },
+    {
+      "text": "project",
+      "start": 1.639,
+      "end": 2.116
+    },
+    {
+      "text": "page",
+      "start": 2.116,
+      "end": 2.442
+    },
+    {
+      "text": "on",
+      "start": 2.442,
+      "end": 2.542
+    },
+    {
+      "text": "your",
+      "start": 2.542,
+      "end": 2.632
+    },
+    {
+      "text": "website",
+      "start": 2.632,
+      "end": 3.17
+    },
+    {
+      "text": "and",
+      "start": 3.17,
+      "end": 3.26
+    },
+    {
+      "text": "read",
+      "start": 3.26,
+      "end": 3.485
+    },
+    {
+      "text": "the",
+      "start": 3.485,
+      "end": 3.535
+    },
+    {
+      "text": "published",
+      "start": 3.535,
+      "end": 3.968
+    },
+    {
+      "text": "article",
+      "start": 3.968,
+      "end": 4.377
+    },
+    {
+      "text": "about",
+      "start": 4.377,
+      "end": 4.597
+    },
+    {
+      "text": "the",
+      "start": 4.597,
+      "end": 4.642
+    },
+    {
+      "text": "structural",
+      "start": 4.642,
+      "end": 5.123
+    },
+    {
+      "text": "system.",
+      "start": 5.123,
+      "end": 6.384
+    }
+  ]
+}

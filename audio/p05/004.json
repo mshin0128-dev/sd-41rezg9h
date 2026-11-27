@@ -1,0 +1,68 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 4,
+  "audio": "audio/p05/004.mp3",
+  "duration": 4.92,
+  "words": [
+    {
+      "text": "Officials",
+      "start": 0.015,
+      "end": 0.525
+    },
+    {
+      "text": "said",
+      "start": 0.525,
+      "end": 0.787
+    },
+    {
+      "text": "the",
+      "start": 0.787,
+      "end": 0.852
+    },
+    {
+      "text": "building",
+      "start": 0.852,
+      "end": 1.273
+    },
+    {
+      "text": "meets",
+      "start": 1.273,
+      "end": 1.567
+    },
+    {
+      "text": "the",
+      "start": 1.567,
+      "end": 1.617
+    },
+    {
+      "text": "latest",
+      "start": 1.617,
+      "end": 2.07
+    },
+    {
+      "text": "fire",
+      "start": 2.07,
+      "end": 2.406
+    },
+    {
+      "text": "safety",
+      "start": 2.406,
+      "end": 2.912
+    },
+    {
+      "text": "and",
+      "start": 2.912,
+      "end": 3.007
+    },
+    {
+      "text": "seismic",
+      "start": 3.007,
+      "end": 3.492
+    },
+    {
+      "text": "standards.",
+      "start": 3.492,
+      "end": 4.92
+    }
+  ]
+}

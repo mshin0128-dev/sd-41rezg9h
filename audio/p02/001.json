@@ -1,0 +1,53 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 1,
+  "audio": "audio/p02/001.mp3",
+  "duration": 2.664,
+  "words": [
+    {
+      "text": "Would",
+      "start": 0.015,
+      "end": 0.165
+    },
+    {
+      "text": "you",
+      "start": 0.165,
+      "end": 0.27
+    },
+    {
+      "text": "like",
+      "start": 0.27,
+      "end": 0.455
+    },
+    {
+      "text": "to",
+      "start": 0.455,
+      "end": 0.555
+    },
+    {
+      "text": "come",
+      "start": 0.555,
+      "end": 0.775
+    },
+    {
+      "text": "over",
+      "start": 0.775,
+      "end": 1.12
+    },
+    {
+      "text": "on",
+      "start": 1.12,
+      "end": 1.244
+    },
+    {
+      "text": "Saturday",
+      "start": 1.244,
+      "end": 1.68
+    },
+    {
+      "text": "afternoon?",
+      "start": 1.68,
+      "end": 2.664
+    }
+  ]
+}

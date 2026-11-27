@@ -1,0 +1,48 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 8,
+  "audio": "audio/p02/008.mp3",
+  "duration": 2.4,
+  "words": [
+    {
+      "text": "Let",
+      "start": 0.015,
+      "end": 0.19
+    },
+    {
+      "text": "me",
+      "start": 0.19,
+      "end": 0.345
+    },
+    {
+      "text": "know",
+      "start": 0.345,
+      "end": 0.635
+    },
+    {
+      "text": "if",
+      "start": 0.635,
+      "end": 0.73
+    },
+    {
+      "text": "Saturday",
+      "start": 0.73,
+      "end": 1.217
+    },
+    {
+      "text": "works",
+      "start": 1.217,
+      "end": 1.547
+    },
+    {
+      "text": "for",
+      "start": 1.547,
+      "end": 1.696
+    },
+    {
+      "text": "you.",
+      "start": 1.696,
+      "end": 2.4
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 9,
+  "audio": "audio/p02/009.mp3",
+  "duration": 3.168,
+  "words": [
+    {
+      "text": "If",
+      "start": 0.015,
+      "end": 0.17
+    },
+    {
+      "text": "you",
+      "start": 0.17,
+      "end": 0.325
+    },
+    {
+      "text": "are",
+      "start": 0.325,
+      "end": 0.395
+    },
+    {
+      "text": "busy,",
+      "start": 0.395,
+      "end": 0.995
+    },
+    {
+      "text": "Sunday",
+      "start": 0.995,
+      "end": 1.356
+    },
+    {
+      "text": "morning",
+      "start": 1.356,
+      "end": 1.756
+    },
+    {
+      "text": "is",
+      "start": 1.756,
+      "end": 1.891
+    },
+    {
+      "text": "also",
+      "start": 1.891,
+      "end": 2.256
+    },
+    {
+      "text": "fine.",
+      "start": 2.256,
+      "end": 3.168
+    }
+  ]
+}

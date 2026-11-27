@@ -1,0 +1,103 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 1,
+  "audio": "audio/p04/001.mp3",
+  "duration": 6.816,
+  "words": [
+    {
+      "text": "I",
+      "start": 0.015,
+      "end": 0.14
+    },
+    {
+      "text": "enjoyed",
+      "start": 0.14,
+      "end": 0.515
+    },
+    {
+      "text": "our",
+      "start": 0.515,
+      "end": 0.67
+    },
+    {
+      "text": "conversation",
+      "start": 0.67,
+      "end": 1.425
+    },
+    {
+      "text": "about",
+      "start": 1.425,
+      "end": 1.663
+    },
+    {
+      "text": "the",
+      "start": 1.663,
+      "end": 1.763
+    },
+    {
+      "text": "office's",
+      "start": 1.763,
+      "end": 2.26
+    },
+    {
+      "text": "recent",
+      "start": 2.26,
+      "end": 2.595
+    },
+    {
+      "text": "housing",
+      "start": 2.595,
+      "end": 3.005
+    },
+    {
+      "text": "projects",
+      "start": 3.005,
+      "end": 3.565
+    },
+    {
+      "text": "and",
+      "start": 3.565,
+      "end": 3.65
+    },
+    {
+      "text": "the",
+      "start": 3.65,
+      "end": 3.695
+    },
+    {
+      "text": "way",
+      "start": 3.695,
+      "end": 3.885
+    },
+    {
+      "text": "your",
+      "start": 3.885,
+      "end": 4.006
+    },
+    {
+      "text": "team",
+      "start": 4.006,
+      "end": 4.356
+    },
+    {
+      "text": "works",
+      "start": 4.356,
+      "end": 4.717
+    },
+    {
+      "text": "with",
+      "start": 4.717,
+      "end": 4.832
+    },
+    {
+      "text": "structural",
+      "start": 4.832,
+      "end": 5.317
+    },
+    {
+      "text": "consultants.",
+      "start": 5.317,
+      "end": 6.816
+    }
+  ]
+}

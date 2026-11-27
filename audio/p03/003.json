@@ -1,0 +1,63 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 3,
+  "audio": "audio/p03/003.mp3",
+  "duration": 5.688,
+  "words": [
+    {
+      "text": "In",
+      "start": 0.015,
+      "end": 0.16
+    },
+    {
+      "text": "steel",
+      "start": 0.16,
+      "end": 0.545
+    },
+    {
+      "text": "frames,",
+      "start": 0.545,
+      "end": 1.386
+    },
+    {
+      "text": "moment-resisting",
+      "start": 1.386,
+      "end": 2.253
+    },
+    {
+      "text": "connections",
+      "start": 2.253,
+      "end": 2.842
+    },
+    {
+      "text": "and",
+      "start": 2.842,
+      "end": 2.957
+    },
+    {
+      "text": "braced",
+      "start": 2.957,
+      "end": 3.323
+    },
+    {
+      "text": "frames",
+      "start": 3.323,
+      "end": 3.833
+    },
+    {
+      "text": "are",
+      "start": 3.833,
+      "end": 3.924
+    },
+    {
+      "text": "common",
+      "start": 3.924,
+      "end": 4.287
+    },
+    {
+      "text": "choices.",
+      "start": 4.287,
+      "end": 5.688
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 7,
+  "audio": "audio/p03/007.mp3",
+  "duration": 6.264,
+  "words": [
+    {
+      "text": "Decisions",
+      "start": 0.015,
+      "end": 0.646
+    },
+    {
+      "text": "about",
+      "start": 0.646,
+      "end": 0.882
+    },
+    {
+      "text": "plan",
+      "start": 0.882,
+      "end": 1.277
+    },
+    {
+      "text": "shape,",
+      "start": 1.277,
+      "end": 1.859
+    },
+    {
+      "text": "building",
+      "start": 1.859,
+      "end": 2.22
+    },
+    {
+      "text": "height,",
+      "start": 2.22,
+      "end": 2.675
+    },
+    {
+      "text": "and",
+      "start": 2.675,
+      "end": 2.743
+    },
+    {
+      "text": "material",
+      "start": 2.743,
+      "end": 3.224
+    },
+    {
+      "text": "choice",
+      "start": 3.224,
+      "end": 3.671
+    },
+    {
+      "text": "all",
+      "start": 3.671,
+      "end": 3.947
+    },
+    {
+      "text": "affect",
+      "start": 3.947,
+      "end": 4.306
+    },
+    {
+      "text": "seismic",
+      "start": 4.306,
+      "end": 4.771
+    },
+    {
+      "text": "performance.",
+      "start": 4.771,
+      "end": 6.264
+    }
+  ]
+}

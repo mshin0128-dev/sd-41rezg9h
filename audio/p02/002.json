@@ -1,0 +1,73 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 2,
+  "audio": "audio/p02/002.mp3",
+  "duration": 4.488,
+  "words": [
+    {
+      "text": "We",
+      "start": 0.015,
+      "end": 0.165
+    },
+    {
+      "text": "can",
+      "start": 0.165,
+      "end": 0.32
+    },
+    {
+      "text": "review",
+      "start": 0.32,
+      "end": 0.716
+    },
+    {
+      "text": "the",
+      "start": 0.716,
+      "end": 0.781
+    },
+    {
+      "text": "lecture",
+      "start": 0.781,
+      "end": 1.196
+    },
+    {
+      "text": "notes",
+      "start": 1.196,
+      "end": 1.521
+    },
+    {
+      "text": "together",
+      "start": 1.521,
+      "end": 1.985
+    },
+    {
+      "text": "and",
+      "start": 1.985,
+      "end": 2.095
+    },
+    {
+      "text": "go",
+      "start": 2.095,
+      "end": 2.31
+    },
+    {
+      "text": "over",
+      "start": 2.31,
+      "end": 2.536
+    },
+    {
+      "text": "the",
+      "start": 2.536,
+      "end": 2.611
+    },
+    {
+      "text": "practice",
+      "start": 2.611,
+      "end": 3.045
+    },
+    {
+      "text": "questions.",
+      "start": 3.045,
+      "end": 4.488
+    }
+  ]
+}

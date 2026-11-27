@@ -1,0 +1,93 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 2,
+  "audio": "audio/p05/002.mp3",
+  "duration": 5.856,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.145
+    },
+    {
+      "text": "developer",
+      "start": 0.145,
+      "end": 0.725
+    },
+    {
+      "text": "said",
+      "start": 0.725,
+      "end": 0.995
+    },
+    {
+      "text": "the",
+      "start": 0.995,
+      "end": 1.055
+    },
+    {
+      "text": "project",
+      "start": 1.055,
+      "end": 1.647
+    },
+    {
+      "text": "is",
+      "start": 1.647,
+      "end": 1.757
+    },
+    {
+      "text": "part",
+      "start": 1.757,
+      "end": 1.967
+    },
+    {
+      "text": "of",
+      "start": 1.967,
+      "end": 2.042
+    },
+    {
+      "text": "a",
+      "start": 2.042,
+      "end": 2.077
+    },
+    {
+      "text": "wider",
+      "start": 2.077,
+      "end": 2.523
+    },
+    {
+      "text": "effort",
+      "start": 2.523,
+      "end": 2.869
+    },
+    {
+      "text": "to",
+      "start": 2.869,
+      "end": 2.949
+    },
+    {
+      "text": "reduce",
+      "start": 2.949,
+      "end": 3.381
+    },
+    {
+      "text": "carbon",
+      "start": 3.381,
+      "end": 3.76
+    },
+    {
+      "text": "emissions",
+      "start": 3.76,
+      "end": 4.273
+    },
+    {
+      "text": "in",
+      "start": 4.273,
+      "end": 4.383
+    },
+    {
+      "text": "construction.",
+      "start": 4.383,
+      "end": 5.856
+    }
+  ]
+}

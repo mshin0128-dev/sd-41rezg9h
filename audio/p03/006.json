@@ -1,0 +1,78 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 6,
+  "audio": "audio/p03/006.mp3",
+  "duration": 5.184,
+  "words": [
+    {
+      "text": "Architects",
+      "start": 0.015,
+      "end": 0.61
+    },
+    {
+      "text": "and",
+      "start": 0.61,
+      "end": 0.715
+    },
+    {
+      "text": "structural",
+      "start": 0.715,
+      "end": 1.226
+    },
+    {
+      "text": "engineers",
+      "start": 1.226,
+      "end": 1.858
+    },
+    {
+      "text": "need",
+      "start": 1.858,
+      "end": 2.028
+    },
+    {
+      "text": "to",
+      "start": 2.028,
+      "end": 2.098
+    },
+    {
+      "text": "work",
+      "start": 2.098,
+      "end": 2.354
+    },
+    {
+      "text": "together",
+      "start": 2.354,
+      "end": 2.765
+    },
+    {
+      "text": "from",
+      "start": 2.765,
+      "end": 2.95
+    },
+    {
+      "text": "the",
+      "start": 2.95,
+      "end": 3.055
+    },
+    {
+      "text": "early",
+      "start": 3.055,
+      "end": 3.325
+    },
+    {
+      "text": "stages",
+      "start": 3.325,
+      "end": 3.791
+    },
+    {
+      "text": "of",
+      "start": 3.791,
+      "end": 3.866
+    },
+    {
+      "text": "design.",
+      "start": 3.866,
+      "end": 5.184
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 6,
+  "audio": "audio/p01/006.mp3",
+  "duration": 3.744,
+  "words": [
+    {
+      "text": "I",
+      "start": 0.015,
+      "end": 0.105
+    },
+    {
+      "text": "also",
+      "start": 0.105,
+      "end": 0.425
+    },
+    {
+      "text": "look",
+      "start": 0.425,
+      "end": 0.67
+    },
+    {
+      "text": "at",
+      "start": 0.67,
+      "end": 0.755
+    },
+    {
+      "text": "recent",
+      "start": 0.755,
+      "end": 1.133
+    },
+    {
+      "text": "case",
+      "start": 1.133,
+      "end": 1.421
+    },
+    {
+      "text": "studies",
+      "start": 1.421,
+      "end": 1.811
+    },
+    {
+      "text": "in",
+      "start": 1.811,
+      "end": 1.926
+    },
+    {
+      "text": "Japan",
+      "start": 1.926,
+      "end": 2.446
+    },
+    {
+      "text": "and",
+      "start": 2.446,
+      "end": 2.556
+    },
+    {
+      "text": "overseas.",
+      "start": 2.556,
+      "end": 3.744
+    }
+  ]
+}

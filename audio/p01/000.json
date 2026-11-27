@@ -1,0 +1,73 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 0,
+  "audio": "audio/p01/000.mp3",
+  "duration": 4.776,
+  "words": [
+    {
+      "text": "I",
+      "start": 0.015,
+      "end": 0.16
+    },
+    {
+      "text": "am",
+      "start": 0.16,
+      "end": 0.26
+    },
+    {
+      "text": "a",
+      "start": 0.26,
+      "end": 0.32
+    },
+    {
+      "text": "fourth-year",
+      "start": 0.32,
+      "end": 0.891
+    },
+    {
+      "text": "student",
+      "start": 0.891,
+      "end": 1.327
+    },
+    {
+      "text": "in",
+      "start": 1.327,
+      "end": 1.427
+    },
+    {
+      "text": "the",
+      "start": 1.427,
+      "end": 1.482
+    },
+    {
+      "text": "Department",
+      "start": 1.482,
+      "end": 1.992
+    },
+    {
+      "text": "of",
+      "start": 1.992,
+      "end": 2.082
+    },
+    {
+      "text": "Architecture",
+      "start": 2.082,
+      "end": 2.788
+    },
+    {
+      "text": "at",
+      "start": 2.788,
+      "end": 2.868
+    },
+    {
+      "text": "Kyoto",
+      "start": 2.868,
+      "end": 3.293
+    },
+    {
+      "text": "University.",
+      "start": 3.293,
+      "end": 4.776
+    }
+  ]
+}

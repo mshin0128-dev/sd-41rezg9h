@@ -1,0 +1,73 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 5,
+  "audio": "audio/p02/005.mp3",
+  "duration": 4.224,
+  "words": [
+    {
+      "text": "They",
+      "start": 0.015,
+      "end": 0.205
+    },
+    {
+      "text": "have",
+      "start": 0.205,
+      "end": 0.385
+    },
+    {
+      "text": "good",
+      "start": 0.385,
+      "end": 0.63
+    },
+    {
+      "text": "coffee,",
+      "start": 0.63,
+      "end": 1.285
+    },
+    {
+      "text": "and",
+      "start": 1.285,
+      "end": 1.4
+    },
+    {
+      "text": "it",
+      "start": 1.4,
+      "end": 1.48
+    },
+    {
+      "text": "is",
+      "start": 1.48,
+      "end": 1.621
+    },
+    {
+      "text": "usually",
+      "start": 1.621,
+      "end": 2.086
+    },
+    {
+      "text": "quiet",
+      "start": 2.086,
+      "end": 2.517
+    },
+    {
+      "text": "in",
+      "start": 2.517,
+      "end": 2.637
+    },
+    {
+      "text": "the",
+      "start": 2.637,
+      "end": 2.744
+    },
+    {
+      "text": "early",
+      "start": 2.744,
+      "end": 3.024
+    },
+    {
+      "text": "evening.",
+      "start": 3.024,
+      "end": 4.224
+    }
+  ]
+}

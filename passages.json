@@ -1,0 +1,241 @@
+[
+  {
+    "id": "p01",
+    "title": "自己紹介と研究紹介",
+    "level": "中級",
+    "sentences": [
+      {
+        "en": "I am a fourth-year student in the Department of Architecture at Kyoto University.",
+        "ja": "私は京都大学建築学科の4回生です。"
+      },
+      {
+        "en": "I have been studying architectural design and structural engineering, and I am now working on my graduation thesis.",
+        "ja": "これまで建築意匠と構造を学んできて、今は卒業論文に取り組んでいます。"
+      },
+      {
+        "en": "My research focuses on how timber structures can be used in mid-rise buildings in Japan.",
+        "ja": "研究のテーマは、日本の中層建築に木造をどのように使えるかです。"
+      },
+      {
+        "en": "Timber is a renewable material, and it can reduce the carbon footprint of construction.",
+        "ja": "木材は再生可能な材料で、建設による炭素排出を減らせます。"
+      },
+      {
+        "en": "However, it also raises questions about fire safety, seismic performance, and long-term durability.",
+        "ja": "一方で、防火、耐震性能、長期的な耐久性といった課題も出てきます。"
+      },
+      {
+        "en": "In my thesis, I compare several structural systems and examine how they behave under earthquake loads.",
+        "ja": "卒論では、いくつかの構造システムを比較し、地震荷重に対してどのように挙動するかを調べています。"
+      },
+      {
+        "en": "I also look at recent case studies in Japan and overseas.",
+        "ja": "日本と海外の最近の事例も取り上げています。"
+      },
+      {
+        "en": "After graduation, I hope to continue this work in graduate school or in an architectural office that values both design and engineering.",
+        "ja": "卒業後は、大学院か、デザインとエンジニアリングの両方を大切にする建築設計事務所で、この研究を続けたいと考えています。"
+      },
+      {
+        "en": "I would be grateful for the chance to discuss my research and to learn from your experience.",
+        "ja": "私の研究についてお話しし、皆さんの経験から学ぶ機会をいただけますと幸いです。"
+      }
+    ]
+  },
+  {
+    "id": "p02",
+    "title": "週末の勉強の約束",
+    "level": "中級",
+    "sentences": [
+      {
+        "en": "I have an exam next week, so I want to study this weekend.",
+        "ja": "来週試験があるので、今週末は勉強したいと思っています。"
+      },
+      {
+        "en": "Would you like to come over on Saturday afternoon?",
+        "ja": "土曜の午後、うちに来ませんか。"
+      },
+      {
+        "en": "We can review the lecture notes together and go over the practice questions.",
+        "ja": "講義ノートをいっしょに復習して、練習問題も確認できます。"
+      },
+      {
+        "en": "If we start at two, we should have enough time before dinner.",
+        "ja": "2時に始めれば、夕食までには十分な時間が取れるはずです。"
+      },
+      {
+        "en": "After we finish, we could walk down to the cafe near the station.",
+        "ja": "終わったあと、駅の近くのカフェまで歩いていくのもいいですね。"
+      },
+      {
+        "en": "They have good coffee, and it is usually quiet in the early evening.",
+        "ja": "あそこはコーヒーがおいしくて、夕方の早めの時間はだいたい静かです。"
+      },
+      {
+        "en": "I also need to buy a notebook, so we might stop at the bookstore on the way.",
+        "ja": "ノートも買う必要があるので、行きがけに本屋に寄るかもしれません。"
+      },
+      {
+        "en": "If the weather is nice, we can sit outside for a while.",
+        "ja": "天気がよければ、しばらく外に座ってもいいですね。"
+      },
+      {
+        "en": "Let me know if Saturday works for you.",
+        "ja": "土曜で大丈夫かどうか、教えてください。"
+      },
+      {
+        "en": "If you are busy, Sunday morning is also fine.",
+        "ja": "忙しいようであれば、日曜の午前でもかまいません。"
+      },
+      {
+        "en": "I will bring the handouts and a few extra pencils.",
+        "ja": "配布資料と予備の鉛筆を少し持っていきます。"
+      },
+      {
+        "en": "Looking forward to studying with you.",
+        "ja": "いっしょに勉強できるのを楽しみにしています。"
+      }
+    ]
+  },
+  {
+    "id": "p03",
+    "title": "日本の建物の耐震設計",
+    "level": "中上級",
+    "sentences": [
+      {
+        "en": "Japan is highly earthquake-prone, so seismic design is central to architectural practice here.",
+        "ja": "日本は地震が多い国なので、ここでの建築実務では耐震設計が中心になります。"
+      },
+      {
+        "en": "Buildings must be able to resist lateral forces without collapsing and, if possible, without suffering major structural damage.",
+        "ja": "建物は、倒壊せずに水平力に耐え、できれば主要な構造被害も出さないようにしなければなりません。"
+      },
+      {
+        "en": "Engineers often use base isolation or damping systems to reduce the motion that reaches the upper floors.",
+        "ja": "技術者は、免震や制振システムを使って、上階に伝わる揺れを抑えることがよくあります。"
+      },
+      {
+        "en": "In steel frames, moment-resisting connections and braced frames are common choices.",
+        "ja": "鉄骨造では、モーメント抵抗接合やブレース構造がよく選ばれます。"
+      },
+      {
+        "en": "In reinforced concrete, walls and cores can provide stiffness and strength.",
+        "ja": "鉄筋コンクリート造では、壁やコアが剛性と耐力を担います。"
+      },
+      {
+        "en": "The building code sets minimum requirements, but many projects go beyond those standards.",
+        "ja": "建築基準法は最低限の要件を定めていますが、多くのプロジェクトはその基準を上回る設計をしています。"
+      },
+      {
+        "en": "Architects and structural engineers need to work together from the early stages of design.",
+        "ja": "建築家と構造エンジニアは、設計の初期段階から協働する必要があります。"
+      },
+      {
+        "en": "Decisions about plan shape, building height, and material choice all affect seismic performance.",
+        "ja": "平面形状、建物の高さ、材料の選定は、いずれも耐震性能に影響します。"
+      },
+      {
+        "en": "A simple, regular structure is usually safer and more economical than a complex one.",
+        "ja": "単純で整形な構造は、複雑な構造よりも安全で、経済的でもある場合がほとんどです。"
+      },
+      {
+        "en": "Understanding these principles is essential for anyone who wants to practice architecture in Japan.",
+        "ja": "これらの原則を理解することは、日本で建築の実務に就きたい人にとって不可欠です。"
+      }
+    ]
+  },
+  {
+    "id": "p04",
+    "title": "面接後のお礼メール",
+    "level": "中級",
+    "sentences": [
+      {
+        "en": "Dear Mr. Yamada, thank you very much for taking the time to interview me yesterday.",
+        "ja": "山田様、昨日は面接のお時間をいただき、ありがとうございました。"
+      },
+      {
+        "en": "I enjoyed our conversation about the office's recent housing projects and the way your team works with structural consultants.",
+        "ja": "事務所の最近の住宅プロジェクトや、構造コンサルタントとのチームの進め方についてお話しでき、とても参考になりました。"
+      },
+      {
+        "en": "The discussion helped me understand how design ideas are tested and refined in practice.",
+        "ja": "その議論を通じて、設計のアイデアが実務の中でどのように検証され、洗練されていくのかがよく分かりました。"
+      },
+      {
+        "en": "I was especially interested in the timber housing scheme you described, because it relates closely to my own research.",
+        "ja": "ご説明いただいた木造住宅の企画は、私自身の研究とも深く関わるので、特に興味を持ちました。"
+      },
+      {
+        "en": "After the interview, I looked at the project page on your website and read the published article about the structural system.",
+        "ja": "面接のあと、ウェブサイトのプロジェクトページを拝見し、構造システムについての公開記事も読みました。"
+      },
+      {
+        "en": "I would be glad to contribute as an intern and learn from the daily work of the office.",
+        "ja": "インターンとして貢献し、事務所の日常の仕事から学ばせていただけると幸いです。"
+      },
+      {
+        "en": "Please let me know if you need any additional documents, such as a portfolio update or a transcript.",
+        "ja": "ポートフォリオの更新や成績証明書など、追加の書類が必要でしたらお知らせください。"
+      },
+      {
+        "en": "Thank you again for your time and consideration.",
+        "ja": "このたびはお時間をいただき、重ねて御礼申し上げます。"
+      },
+      {
+        "en": "I look forward to hearing from you.",
+        "ja": "ご連絡をお待ちしております。"
+      },
+      {
+        "en": "Sincerely, Shin Matsumoto.",
+        "ja": "敬具　松本紳"
+      }
+    ]
+  },
+  {
+    "id": "p05",
+    "title": "東京に新しい木造中層ビル",
+    "level": "中上級",
+    "sentences": [
+      {
+        "en": "A new mid-rise timber office building opened in central Tokyo this week.",
+        "ja": "東京の都心部で、新しい中層の木造オフィスビルが今週オープンしました。"
+      },
+      {
+        "en": "The eight-story structure uses a hybrid system of glued laminated timber and steel.",
+        "ja": "この8階建ての建物は、集成材（グルーラム）と鉄骨を組み合わせたハイブリッド構造です。"
+      },
+      {
+        "en": "The developer said the project is part of a wider effort to reduce carbon emissions in construction.",
+        "ja": "デベロッパーによると、このプロジェクトは建設分野の炭素排出を減らす、より広い取り組みの一環だといいます。"
+      },
+      {
+        "en": "Wood stores carbon, and a timber frame can be lighter than concrete.",
+        "ja": "木材は炭素を固定し、木造フレームはコンクリートより軽くできます。"
+      },
+      {
+        "en": "Officials said the building meets the latest fire safety and seismic standards.",
+        "ja": "関係者によると、この建物は最新の防火基準と耐震基準を満たしているとのことです。"
+      },
+      {
+        "en": "The lower floors contain shops and a lobby, while the upper floors are used as offices.",
+        "ja": "下階には店舗とロビーがあり、上階はオフィスとして使われています。"
+      },
+      {
+        "en": "The architects said they wanted to show that timber can work in a dense urban setting, not only in low-rise housing.",
+        "ja": "設計を担当した建築家は、木造は低層住宅だけでなく、密度の高い都市部でも使えることを示したかったと話しています。"
+      },
+      {
+        "en": "Visitors can tour the building during an open house next month.",
+        "ja": "来月のオープンハウスでは、建物を見学できます。"
+      },
+      {
+        "en": "Industry groups have praised the project, but some engineers want more long-term data on durability.",
+        "ja": "業界団体はこのプロジェクトを評価していますが、耐久性については、より長期的なデータを求める技術者もいます。"
+      },
+      {
+        "en": "The city plans to support similar projects over the next decade.",
+        "ja": "市は、今後10年で同様のプロジェクトを支援する方針です。"
+      }
+    ]
+  }
+]

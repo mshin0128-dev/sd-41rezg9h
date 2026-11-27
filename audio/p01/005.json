@@ -1,0 +1,88 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 5,
+  "audio": "audio/p01/005.mp3",
+  "duration": 6.336,
+  "words": [
+    {
+      "text": "In",
+      "start": 0.015,
+      "end": 0.13
+    },
+    {
+      "text": "my",
+      "start": 0.13,
+      "end": 0.32
+    },
+    {
+      "text": "thesis,",
+      "start": 0.32,
+      "end": 1.09
+    },
+    {
+      "text": "I",
+      "start": 1.09,
+      "end": 1.175
+    },
+    {
+      "text": "compare",
+      "start": 1.175,
+      "end": 1.59
+    },
+    {
+      "text": "several",
+      "start": 1.59,
+      "end": 1.985
+    },
+    {
+      "text": "structural",
+      "start": 1.985,
+      "end": 2.467
+    },
+    {
+      "text": "systems",
+      "start": 2.467,
+      "end": 2.997
+    },
+    {
+      "text": "and",
+      "start": 2.997,
+      "end": 3.077
+    },
+    {
+      "text": "examine",
+      "start": 3.077,
+      "end": 3.568
+    },
+    {
+      "text": "how",
+      "start": 3.568,
+      "end": 3.723
+    },
+    {
+      "text": "they",
+      "start": 3.723,
+      "end": 3.828
+    },
+    {
+      "text": "behave",
+      "start": 3.828,
+      "end": 4.349
+    },
+    {
+      "text": "under",
+      "start": 4.349,
+      "end": 4.594
+    },
+    {
+      "text": "earthquake",
+      "start": 4.594,
+      "end": 5.061
+    },
+    {
+      "text": "loads.",
+      "start": 5.061,
+      "end": 6.336
+    }
+  ]
+}

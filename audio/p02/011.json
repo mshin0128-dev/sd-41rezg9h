@@ -1,0 +1,38 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 11,
+  "audio": "audio/p02/011.mp3",
+  "duration": 2.208,
+  "words": [
+    {
+      "text": "Looking",
+      "start": 0.015,
+      "end": 0.365
+    },
+    {
+      "text": "forward",
+      "start": 0.365,
+      "end": 0.776
+    },
+    {
+      "text": "to",
+      "start": 0.776,
+      "end": 0.86
+    },
+    {
+      "text": "studying",
+      "start": 0.86,
+      "end": 1.32
+    },
+    {
+      "text": "with",
+      "start": 1.32,
+      "end": 1.51
+    },
+    {
+      "text": "you.",
+      "start": 1.51,
+      "end": 2.208
+    }
+  ]
+}

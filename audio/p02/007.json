@@ -1,0 +1,68 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 7,
+  "audio": "audio/p02/007.mp3",
+  "duration": 3.744,
+  "words": [
+    {
+      "text": "If",
+      "start": 0.015,
+      "end": 0.17
+    },
+    {
+      "text": "the",
+      "start": 0.17,
+      "end": 0.24
+    },
+    {
+      "text": "weather",
+      "start": 0.24,
+      "end": 0.63
+    },
+    {
+      "text": "is",
+      "start": 0.63,
+      "end": 0.765
+    },
+    {
+      "text": "nice,",
+      "start": 0.765,
+      "end": 1.358
+    },
+    {
+      "text": "we",
+      "start": 1.358,
+      "end": 1.488
+    },
+    {
+      "text": "can",
+      "start": 1.488,
+      "end": 1.623
+    },
+    {
+      "text": "sit",
+      "start": 1.623,
+      "end": 1.813
+    },
+    {
+      "text": "outside",
+      "start": 1.813,
+      "end": 2.318
+    },
+    {
+      "text": "for",
+      "start": 2.318,
+      "end": 2.516
+    },
+    {
+      "text": "a",
+      "start": 2.516,
+      "end": 2.521
+    },
+    {
+      "text": "while.",
+      "start": 2.521,
+      "end": 3.744
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 2,
+  "audio": "audio/p04/002.mp3",
+  "duration": 5.52,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.145
+    },
+    {
+      "text": "discussion",
+      "start": 0.145,
+      "end": 0.74
+    },
+    {
+      "text": "helped",
+      "start": 0.74,
+      "end": 1.01
+    },
+    {
+      "text": "me",
+      "start": 1.01,
+      "end": 1.175
+    },
+    {
+      "text": "understand",
+      "start": 1.175,
+      "end": 1.811
+    },
+    {
+      "text": "how",
+      "start": 1.811,
+      "end": 1.997
+    },
+    {
+      "text": "design",
+      "start": 1.997,
+      "end": 2.412
+    },
+    {
+      "text": "ideas",
+      "start": 2.412,
+      "end": 2.854
+    },
+    {
+      "text": "are",
+      "start": 2.854,
+      "end": 2.934
+    },
+    {
+      "text": "tested",
+      "start": 2.934,
+      "end": 3.36
+    },
+    {
+      "text": "and",
+      "start": 3.36,
+      "end": 3.455
+    },
+    {
+      "text": "refined",
+      "start": 3.455,
+      "end": 4.017
+    },
+    {
+      "text": "in",
+      "start": 4.017,
+      "end": 4.152
+    },
+    {
+      "text": "practice.",
+      "start": 4.152,
+      "end": 5.52
+    }
+  ]
+}

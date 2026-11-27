@@ -1,0 +1,63 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 7,
+  "audio": "audio/p05/007.mp3",
+  "duration": 3.576,
+  "words": [
+    {
+      "text": "Visitors",
+      "start": 0.015,
+      "end": 0.561
+    },
+    {
+      "text": "can",
+      "start": 0.561,
+      "end": 0.731
+    },
+    {
+      "text": "tour",
+      "start": 0.731,
+      "end": 1.034
+    },
+    {
+      "text": "the",
+      "start": 1.034,
+      "end": 1.114
+    },
+    {
+      "text": "building",
+      "start": 1.114,
+      "end": 1.54
+    },
+    {
+      "text": "during",
+      "start": 1.54,
+      "end": 1.794
+    },
+    {
+      "text": "an",
+      "start": 1.794,
+      "end": 1.884
+    },
+    {
+      "text": "open",
+      "start": 1.884,
+      "end": 2.173
+    },
+    {
+      "text": "house",
+      "start": 2.173,
+      "end": 2.524
+    },
+    {
+      "text": "next",
+      "start": 2.524,
+      "end": 2.806
+    },
+    {
+      "text": "month.",
+      "start": 2.806,
+      "end": 3.576
+    }
+  ]
+}

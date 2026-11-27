@@ -1,0 +1,83 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 2,
+  "audio": "audio/p01/002.mp3",
+  "duration": 5.568,
+  "words": [
+    {
+      "text": "My",
+      "start": 0.015,
+      "end": 0.195
+    },
+    {
+      "text": "research",
+      "start": 0.195,
+      "end": 0.671
+    },
+    {
+      "text": "focuses",
+      "start": 0.671,
+      "end": 1.207
+    },
+    {
+      "text": "on",
+      "start": 1.207,
+      "end": 1.322
+    },
+    {
+      "text": "how",
+      "start": 1.322,
+      "end": 1.487
+    },
+    {
+      "text": "timber",
+      "start": 1.487,
+      "end": 1.862
+    },
+    {
+      "text": "structures",
+      "start": 1.862,
+      "end": 2.419
+    },
+    {
+      "text": "can",
+      "start": 2.419,
+      "end": 2.549
+    },
+    {
+      "text": "be",
+      "start": 2.549,
+      "end": 2.649
+    },
+    {
+      "text": "used",
+      "start": 2.649,
+      "end": 3.05
+    },
+    {
+      "text": "in",
+      "start": 3.05,
+      "end": 3.156
+    },
+    {
+      "text": "mid-rise",
+      "start": 3.156,
+      "end": 3.716
+    },
+    {
+      "text": "buildings",
+      "start": 3.716,
+      "end": 4.14
+    },
+    {
+      "text": "in",
+      "start": 4.14,
+      "end": 4.255
+    },
+    {
+      "text": "Japan.",
+      "start": 4.255,
+      "end": 5.568
+    }
+  ]
+}

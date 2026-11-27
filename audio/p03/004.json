@@ -1,0 +1,63 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 4,
+  "audio": "audio/p03/004.mp3",
+  "duration": 5.04,
+  "words": [
+    {
+      "text": "In",
+      "start": 0.015,
+      "end": 0.165
+    },
+    {
+      "text": "reinforced",
+      "start": 0.165,
+      "end": 0.867
+    },
+    {
+      "text": "concrete,",
+      "start": 0.867,
+      "end": 1.573
+    },
+    {
+      "text": "walls",
+      "start": 1.573,
+      "end": 1.943
+    },
+    {
+      "text": "and",
+      "start": 1.943,
+      "end": 2.053
+    },
+    {
+      "text": "cores",
+      "start": 2.053,
+      "end": 2.51
+    },
+    {
+      "text": "can",
+      "start": 2.51,
+      "end": 2.645
+    },
+    {
+      "text": "provide",
+      "start": 2.645,
+      "end": 3.04
+    },
+    {
+      "text": "stiffness",
+      "start": 3.04,
+      "end": 3.625
+    },
+    {
+      "text": "and",
+      "start": 3.625,
+      "end": 3.735
+    },
+    {
+      "text": "strength.",
+      "start": 3.735,
+      "end": 5.04
+    }
+  ]
+}

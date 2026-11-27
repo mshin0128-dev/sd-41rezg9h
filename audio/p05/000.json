@@ -1,0 +1,68 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 0,
+  "audio": "audio/p05/000.mp3",
+  "duration": 4.728,
+  "words": [
+    {
+      "text": "A",
+      "start": 0.015,
+      "end": 0.085
+    },
+    {
+      "text": "new",
+      "start": 0.085,
+      "end": 0.36
+    },
+    {
+      "text": "mid-rise",
+      "start": 0.36,
+      "end": 0.962
+    },
+    {
+      "text": "timber",
+      "start": 0.962,
+      "end": 1.342
+    },
+    {
+      "text": "office",
+      "start": 1.342,
+      "end": 1.647
+    },
+    {
+      "text": "building",
+      "start": 1.647,
+      "end": 2.027
+    },
+    {
+      "text": "opened",
+      "start": 2.027,
+      "end": 2.353
+    },
+    {
+      "text": "in",
+      "start": 2.353,
+      "end": 2.468
+    },
+    {
+      "text": "central",
+      "start": 2.468,
+      "end": 2.842
+    },
+    {
+      "text": "Tokyo",
+      "start": 2.842,
+      "end": 3.363
+    },
+    {
+      "text": "this",
+      "start": 3.363,
+      "end": 3.624
+    },
+    {
+      "text": "week.",
+      "start": 3.624,
+      "end": 4.728
+    }
+  ]
+}

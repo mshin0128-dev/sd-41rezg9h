@@ -1,0 +1,83 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 8,
+  "audio": "audio/p05/008.mp3",
+  "duration": 6.024,
+  "words": [
+    {
+      "text": "Industry",
+      "start": 0.015,
+      "end": 0.51
+    },
+    {
+      "text": "groups",
+      "start": 0.51,
+      "end": 0.885
+    },
+    {
+      "text": "have",
+      "start": 0.885,
+      "end": 0.97
+    },
+    {
+      "text": "praised",
+      "start": 0.97,
+      "end": 1.405
+    },
+    {
+      "text": "the",
+      "start": 1.405,
+      "end": 1.47
+    },
+    {
+      "text": "project,",
+      "start": 1.47,
+      "end": 2.249
+    },
+    {
+      "text": "but",
+      "start": 2.249,
+      "end": 2.375
+    },
+    {
+      "text": "some",
+      "start": 2.375,
+      "end": 2.595
+    },
+    {
+      "text": "engineers",
+      "start": 2.595,
+      "end": 3.197
+    },
+    {
+      "text": "want",
+      "start": 3.197,
+      "end": 3.387
+    },
+    {
+      "text": "more",
+      "start": 3.387,
+      "end": 3.603
+    },
+    {
+      "text": "long-term",
+      "start": 3.603,
+      "end": 4.111
+    },
+    {
+      "text": "data",
+      "start": 4.111,
+      "end": 4.446
+    },
+    {
+      "text": "on",
+      "start": 4.446,
+      "end": 4.621
+    },
+    {
+      "text": "durability.",
+      "start": 4.621,
+      "end": 6.024
+    }
+  ]
+}

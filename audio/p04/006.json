@@ -1,0 +1,98 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 6,
+  "audio": "audio/p04/006.mp3",
+  "duration": 5.856,
+  "words": [
+    {
+      "text": "Please",
+      "start": 0.015,
+      "end": 0.345
+    },
+    {
+      "text": "let",
+      "start": 0.345,
+      "end": 0.5
+    },
+    {
+      "text": "me",
+      "start": 0.5,
+      "end": 0.645
+    },
+    {
+      "text": "know",
+      "start": 0.645,
+      "end": 0.956
+    },
+    {
+      "text": "if",
+      "start": 0.956,
+      "end": 1.081
+    },
+    {
+      "text": "you",
+      "start": 1.081,
+      "end": 1.166
+    },
+    {
+      "text": "need",
+      "start": 1.166,
+      "end": 1.391
+    },
+    {
+      "text": "any",
+      "start": 1.391,
+      "end": 1.616
+    },
+    {
+      "text": "additional",
+      "start": 1.616,
+      "end": 2.041
+    },
+    {
+      "text": "documents,",
+      "start": 2.041,
+      "end": 2.851
+    },
+    {
+      "text": "such",
+      "start": 2.851,
+      "end": 3.086
+    },
+    {
+      "text": "as",
+      "start": 3.086,
+      "end": 3.182
+    },
+    {
+      "text": "a",
+      "start": 3.182,
+      "end": 3.222
+    },
+    {
+      "text": "portfolio",
+      "start": 3.222,
+      "end": 3.892
+    },
+    {
+      "text": "update",
+      "start": 3.892,
+      "end": 4.289
+    },
+    {
+      "text": "or",
+      "start": 4.289,
+      "end": 4.407
+    },
+    {
+      "text": "a",
+      "start": 4.407,
+      "end": 4.432
+    },
+    {
+      "text": "transcript.",
+      "start": 4.432,
+      "end": 5.856
+    }
+  ]
+}

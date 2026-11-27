@@ -1,0 +1,68 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 3,
+  "audio": "audio/p05/003.mp3",
+  "duration": 4.344,
+  "words": [
+    {
+      "text": "Wood",
+      "start": 0.015,
+      "end": 0.27
+    },
+    {
+      "text": "stores",
+      "start": 0.27,
+      "end": 0.7
+    },
+    {
+      "text": "carbon,",
+      "start": 0.7,
+      "end": 1.33
+    },
+    {
+      "text": "and",
+      "start": 1.33,
+      "end": 1.455
+    },
+    {
+      "text": "a",
+      "start": 1.455,
+      "end": 1.505
+    },
+    {
+      "text": "timber",
+      "start": 1.505,
+      "end": 1.852
+    },
+    {
+      "text": "frame",
+      "start": 1.852,
+      "end": 2.212
+    },
+    {
+      "text": "can",
+      "start": 2.212,
+      "end": 2.362
+    },
+    {
+      "text": "be",
+      "start": 2.362,
+      "end": 2.467
+    },
+    {
+      "text": "lighter",
+      "start": 2.467,
+      "end": 2.858
+    },
+    {
+      "text": "than",
+      "start": 2.858,
+      "end": 3.003
+    },
+    {
+      "text": "concrete.",
+      "start": 3.003,
+      "end": 4.344
+    }
+  ]
+}

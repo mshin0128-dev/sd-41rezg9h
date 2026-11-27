@@ -1,0 +1,73 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 1,
+  "audio": "audio/p05/001.mp3",
+  "duration": 5.376,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.225
+    },
+    {
+      "text": "eight-story",
+      "start": 0.225,
+      "end": 0.803
+    },
+    {
+      "text": "structure",
+      "start": 0.803,
+      "end": 1.309
+    },
+    {
+      "text": "uses",
+      "start": 1.309,
+      "end": 1.659
+    },
+    {
+      "text": "a",
+      "start": 1.659,
+      "end": 1.719
+    },
+    {
+      "text": "hybrid",
+      "start": 1.719,
+      "end": 2.144
+    },
+    {
+      "text": "system",
+      "start": 2.144,
+      "end": 2.59
+    },
+    {
+      "text": "of",
+      "start": 2.59,
+      "end": 2.695
+    },
+    {
+      "text": "glued",
+      "start": 2.695,
+      "end": 3.015
+    },
+    {
+      "text": "laminated",
+      "start": 3.015,
+      "end": 3.617
+    },
+    {
+      "text": "timber",
+      "start": 3.617,
+      "end": 4.064
+    },
+    {
+      "text": "and",
+      "start": 4.064,
+      "end": 4.149
+    },
+    {
+      "text": "steel.",
+      "start": 4.149,
+      "end": 5.376
+    }
+  ]
+}

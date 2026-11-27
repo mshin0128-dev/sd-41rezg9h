@@ -1,0 +1,78 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 9,
+  "audio": "audio/p03/009.mp3",
+  "duration": 5.64,
+  "words": [
+    {
+      "text": "Understanding",
+      "start": 0.015,
+      "end": 0.736
+    },
+    {
+      "text": "these",
+      "start": 0.736,
+      "end": 0.966
+    },
+    {
+      "text": "principles",
+      "start": 0.966,
+      "end": 1.516
+    },
+    {
+      "text": "is",
+      "start": 1.516,
+      "end": 1.627
+    },
+    {
+      "text": "essential",
+      "start": 1.627,
+      "end": 2.113
+    },
+    {
+      "text": "for",
+      "start": 2.113,
+      "end": 2.308
+    },
+    {
+      "text": "anyone",
+      "start": 2.308,
+      "end": 2.683
+    },
+    {
+      "text": "who",
+      "start": 2.683,
+      "end": 2.769
+    },
+    {
+      "text": "wants",
+      "start": 2.769,
+      "end": 3.054
+    },
+    {
+      "text": "to",
+      "start": 3.054,
+      "end": 3.138
+    },
+    {
+      "text": "practice",
+      "start": 3.138,
+      "end": 3.573
+    },
+    {
+      "text": "architecture",
+      "start": 3.573,
+      "end": 4.237
+    },
+    {
+      "text": "in",
+      "start": 4.237,
+      "end": 4.337
+    },
+    {
+      "text": "Japan.",
+      "start": 4.337,
+      "end": 5.64
+    }
+  ]
+}

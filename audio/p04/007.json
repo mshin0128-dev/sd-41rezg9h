@@ -1,0 +1,48 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 7,
+  "audio": "audio/p04/007.mp3",
+  "duration": 2.856,
+  "words": [
+    {
+      "text": "Thank",
+      "start": 0.015,
+      "end": 0.295
+    },
+    {
+      "text": "you",
+      "start": 0.295,
+      "end": 0.435
+    },
+    {
+      "text": "again",
+      "start": 0.435,
+      "end": 0.826
+    },
+    {
+      "text": "for",
+      "start": 0.826,
+      "end": 0.956
+    },
+    {
+      "text": "your",
+      "start": 0.956,
+      "end": 1.081
+    },
+    {
+      "text": "time",
+      "start": 1.081,
+      "end": 1.478
+    },
+    {
+      "text": "and",
+      "start": 1.478,
+      "end": 1.614
+    },
+    {
+      "text": "consideration.",
+      "start": 1.614,
+      "end": 2.856
+    }
+  ]
+}

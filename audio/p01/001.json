@@ -1,0 +1,98 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 1,
+  "audio": "audio/p01/001.mp3",
+  "duration": 6.624,
+  "words": [
+    {
+      "text": "I",
+      "start": 0.015,
+      "end": 0.125
+    },
+    {
+      "text": "have",
+      "start": 0.125,
+      "end": 0.245
+    },
+    {
+      "text": "been",
+      "start": 0.245,
+      "end": 0.425
+    },
+    {
+      "text": "studying",
+      "start": 0.425,
+      "end": 0.89
+    },
+    {
+      "text": "architectural",
+      "start": 0.89,
+      "end": 1.561
+    },
+    {
+      "text": "design",
+      "start": 1.561,
+      "end": 2.067
+    },
+    {
+      "text": "and",
+      "start": 2.067,
+      "end": 2.177
+    },
+    {
+      "text": "structural",
+      "start": 2.177,
+      "end": 2.677
+    },
+    {
+      "text": "engineering,",
+      "start": 2.677,
+      "end": 3.44
+    },
+    {
+      "text": "and",
+      "start": 3.44,
+      "end": 3.555
+    },
+    {
+      "text": "I",
+      "start": 3.555,
+      "end": 3.68
+    },
+    {
+      "text": "am",
+      "start": 3.68,
+      "end": 3.77
+    },
+    {
+      "text": "now",
+      "start": 3.77,
+      "end": 4.02
+    },
+    {
+      "text": "working",
+      "start": 4.02,
+      "end": 4.377
+    },
+    {
+      "text": "on",
+      "start": 4.377,
+      "end": 4.477
+    },
+    {
+      "text": "my",
+      "start": 4.477,
+      "end": 4.607
+    },
+    {
+      "text": "graduation",
+      "start": 4.607,
+      "end": 5.289
+    },
+    {
+      "text": "thesis.",
+      "start": 5.289,
+      "end": 6.624
+    }
+  ]
+}

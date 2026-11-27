@@ -1,0 +1,68 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 3,
+  "audio": "audio/p02/003.mp3",
+  "duration": 3.912,
+  "words": [
+    {
+      "text": "If",
+      "start": 0.015,
+      "end": 0.18
+    },
+    {
+      "text": "we",
+      "start": 0.18,
+      "end": 0.31
+    },
+    {
+      "text": "start",
+      "start": 0.31,
+      "end": 0.674
+    },
+    {
+      "text": "at",
+      "start": 0.674,
+      "end": 0.794
+    },
+    {
+      "text": "two,",
+      "start": 0.794,
+      "end": 1.341
+    },
+    {
+      "text": "we",
+      "start": 1.341,
+      "end": 1.466
+    },
+    {
+      "text": "should",
+      "start": 1.466,
+      "end": 1.662
+    },
+    {
+      "text": "have",
+      "start": 1.662,
+      "end": 1.827
+    },
+    {
+      "text": "enough",
+      "start": 1.827,
+      "end": 2.108
+    },
+    {
+      "text": "time",
+      "start": 2.108,
+      "end": 2.478
+    },
+    {
+      "text": "before",
+      "start": 2.478,
+      "end": 2.749
+    },
+    {
+      "text": "dinner.",
+      "start": 2.749,
+      "end": 3.912
+    }
+  ]
+}

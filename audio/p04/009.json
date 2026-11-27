@@ -1,0 +1,23 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 9,
+  "audio": "audio/p04/009.mp3",
+  "duration": 2.304,
+  "words": [
+    {
+      "text": "Sincerely,",
+      "start": 0.015,
+      "end": 0.955
+    },
+    {
+      "text": "Shin",
+      "start": 0.955,
+      "end": 1.216
+    },
+    {
+      "text": "Matsumoto.",
+      "start": 1.216,
+      "end": 2.304
+    }
+  ]
+}

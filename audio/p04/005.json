@@ -1,0 +1,98 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 5,
+  "audio": "audio/p04/005.mp3",
+  "duration": 4.872,
+  "words": [
+    {
+      "text": "I",
+      "start": 0.015,
+      "end": 0.105
+    },
+    {
+      "text": "would",
+      "start": 0.105,
+      "end": 0.24
+    },
+    {
+      "text": "be",
+      "start": 0.24,
+      "end": 0.395
+    },
+    {
+      "text": "glad",
+      "start": 0.395,
+      "end": 0.803
+    },
+    {
+      "text": "to",
+      "start": 0.803,
+      "end": 0.903
+    },
+    {
+      "text": "contribute",
+      "start": 0.903,
+      "end": 1.453
+    },
+    {
+      "text": "as",
+      "start": 1.453,
+      "end": 1.589
+    },
+    {
+      "text": "an",
+      "start": 1.589,
+      "end": 1.664
+    },
+    {
+      "text": "intern",
+      "start": 1.664,
+      "end": 2.094
+    },
+    {
+      "text": "and",
+      "start": 2.094,
+      "end": 2.234
+    },
+    {
+      "text": "learn",
+      "start": 2.234,
+      "end": 2.529
+    },
+    {
+      "text": "from",
+      "start": 2.529,
+      "end": 2.689
+    },
+    {
+      "text": "the",
+      "start": 2.689,
+      "end": 2.756
+    },
+    {
+      "text": "daily",
+      "start": 2.756,
+      "end": 3.086
+    },
+    {
+      "text": "work",
+      "start": 3.086,
+      "end": 3.367
+    },
+    {
+      "text": "of",
+      "start": 3.367,
+      "end": 3.442
+    },
+    {
+      "text": "the",
+      "start": 3.442,
+      "end": 3.568
+    },
+    {
+      "text": "office.",
+      "start": 3.568,
+      "end": 4.872
+    }
+  ]
+}

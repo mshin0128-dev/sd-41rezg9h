@@ -1,0 +1,73 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 0,
+  "audio": "audio/p03/000.mp3",
+  "duration": 6.12,
+  "words": [
+    {
+      "text": "Japan",
+      "start": 0.015,
+      "end": 0.58
+    },
+    {
+      "text": "is",
+      "start": 0.58,
+      "end": 0.74
+    },
+    {
+      "text": "highly",
+      "start": 0.74,
+      "end": 1.111
+    },
+    {
+      "text": "earthquake-prone,",
+      "start": 1.111,
+      "end": 2.226
+    },
+    {
+      "text": "so",
+      "start": 2.226,
+      "end": 2.401
+    },
+    {
+      "text": "seismic",
+      "start": 2.401,
+      "end": 2.908
+    },
+    {
+      "text": "design",
+      "start": 2.908,
+      "end": 3.374
+    },
+    {
+      "text": "is",
+      "start": 3.374,
+      "end": 3.474
+    },
+    {
+      "text": "central",
+      "start": 3.474,
+      "end": 3.903
+    },
+    {
+      "text": "to",
+      "start": 3.903,
+      "end": 4.013
+    },
+    {
+      "text": "architectural",
+      "start": 4.013,
+      "end": 4.643
+    },
+    {
+      "text": "practice",
+      "start": 4.643,
+      "end": 5.122
+    },
+    {
+      "text": "here.",
+      "start": 5.122,
+      "end": 6.12
+    }
+  ]
+}

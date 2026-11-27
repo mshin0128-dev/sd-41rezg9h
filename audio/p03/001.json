@@ -1,0 +1,98 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 1,
+  "audio": "audio/p03/001.mp3",
+  "duration": 7.608,
+  "words": [
+    {
+      "text": "Buildings",
+      "start": 0.015,
+      "end": 0.565
+    },
+    {
+      "text": "must",
+      "start": 0.565,
+      "end": 0.829
+    },
+    {
+      "text": "be",
+      "start": 0.829,
+      "end": 0.999
+    },
+    {
+      "text": "able",
+      "start": 0.999,
+      "end": 1.23
+    },
+    {
+      "text": "to",
+      "start": 1.23,
+      "end": 1.325
+    },
+    {
+      "text": "resist",
+      "start": 1.325,
+      "end": 1.82
+    },
+    {
+      "text": "lateral",
+      "start": 1.82,
+      "end": 2.21
+    },
+    {
+      "text": "forces",
+      "start": 2.21,
+      "end": 2.695
+    },
+    {
+      "text": "without",
+      "start": 2.695,
+      "end": 2.962
+    },
+    {
+      "text": "collapsing",
+      "start": 2.962,
+      "end": 3.512
+    },
+    {
+      "text": "and,",
+      "start": 3.512,
+      "end": 3.891
+    },
+    {
+      "text": "if",
+      "start": 3.891,
+      "end": 4.002
+    },
+    {
+      "text": "possible,",
+      "start": 4.002,
+      "end": 4.75
+    },
+    {
+      "text": "without",
+      "start": 4.75,
+      "end": 5.045
+    },
+    {
+      "text": "suffering",
+      "start": 5.045,
+      "end": 5.496
+    },
+    {
+      "text": "major",
+      "start": 5.496,
+      "end": 5.831
+    },
+    {
+      "text": "structural",
+      "start": 5.831,
+      "end": 6.328
+    },
+    {
+      "text": "damage.",
+      "start": 6.328,
+      "end": 7.608
+    }
+  ]
+}

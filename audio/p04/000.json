@@ -1,0 +1,83 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 0,
+  "audio": "audio/p04/000.mp3",
+  "duration": 5.28,
+  "words": [
+    {
+      "text": "Dear",
+      "start": 0.015,
+      "end": 0.33
+    },
+    {
+      "text": "Mr.",
+      "start": 0.33,
+      "end": 0.705
+    },
+    {
+      "text": "Yamada,",
+      "start": 0.705,
+      "end": 1.497
+    },
+    {
+      "text": "thank",
+      "start": 1.497,
+      "end": 1.768
+    },
+    {
+      "text": "you",
+      "start": 1.768,
+      "end": 1.873
+    },
+    {
+      "text": "very",
+      "start": 1.873,
+      "end": 2.165
+    },
+    {
+      "text": "much",
+      "start": 2.165,
+      "end": 2.48
+    },
+    {
+      "text": "for",
+      "start": 2.48,
+      "end": 2.605
+    },
+    {
+      "text": "taking",
+      "start": 2.605,
+      "end": 2.934
+    },
+    {
+      "text": "the",
+      "start": 2.934,
+      "end": 2.979
+    },
+    {
+      "text": "time",
+      "start": 2.979,
+      "end": 3.324
+    },
+    {
+      "text": "to",
+      "start": 3.324,
+      "end": 3.419
+    },
+    {
+      "text": "interview",
+      "start": 3.419,
+      "end": 3.78
+    },
+    {
+      "text": "me",
+      "start": 3.78,
+      "end": 3.922
+    },
+    {
+      "text": "yesterday.",
+      "start": 3.922,
+      "end": 5.28
+    }
+  ]
+}

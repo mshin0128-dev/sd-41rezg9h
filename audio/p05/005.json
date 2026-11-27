@@ -1,0 +1,88 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 5,
+  "audio": "audio/p05/005.mp3",
+  "duration": 5.544,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.12
+    },
+    {
+      "text": "lower",
+      "start": 0.12,
+      "end": 0.486
+    },
+    {
+      "text": "floors",
+      "start": 0.486,
+      "end": 1.007
+    },
+    {
+      "text": "contain",
+      "start": 1.007,
+      "end": 1.412
+    },
+    {
+      "text": "shops",
+      "start": 1.412,
+      "end": 1.867
+    },
+    {
+      "text": "and",
+      "start": 1.867,
+      "end": 1.937
+    },
+    {
+      "text": "a",
+      "start": 1.937,
+      "end": 1.963
+    },
+    {
+      "text": "lobby,",
+      "start": 1.963,
+      "end": 2.606
+    },
+    {
+      "text": "while",
+      "start": 2.606,
+      "end": 2.773
+    },
+    {
+      "text": "the",
+      "start": 2.773,
+      "end": 2.908
+    },
+    {
+      "text": "upper",
+      "start": 2.908,
+      "end": 3.143
+    },
+    {
+      "text": "floors",
+      "start": 3.143,
+      "end": 3.608
+    },
+    {
+      "text": "are",
+      "start": 3.608,
+      "end": 3.678
+    },
+    {
+      "text": "used",
+      "start": 3.678,
+      "end": 4.004
+    },
+    {
+      "text": "as",
+      "start": 4.004,
+      "end": 4.134
+    },
+    {
+      "text": "offices.",
+      "start": 4.134,
+      "end": 5.544
+    }
+  ]
+}

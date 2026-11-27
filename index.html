@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<!-- シャドーイング PWA  APP_VERSION: v2026.11.27a -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>シャドーイング</title>
+<meta name="description" content="英語シャドーイング練習アプリ">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="シャドーイング">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#f6f6f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111314" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<style>
+:root{
+  --bg:#f6f6f3; --surface:#ffffff; --text:#1b1d1f; --muted:#5b6166; --line:#dcdedf;
+  --accent:#0d6b6b; --accent-text:#ffffff; --accent-soft:#e0efee;
+  --hl-bg:#ffd84d; --hl-text:#111111; --chip:#eceeed; --danger:#9a3412;
+  --overlay:rgba(0,0,0,.4);
+  --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
+  --safe-l:env(safe-area-inset-left,0px); --safe-r:env(safe-area-inset-right,0px);
+  --header-h:52px; --controls-h:184px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#111314; --surface:#1b1e20; --text:#eceeee; --muted:#a4abaf; --line:#2e3336;
+    --accent:#4fc1b8; --accent-text:#062322; --accent-soft:#163331;
+    --hl-bg:#f5c542; --hl-text:#111111; --chip:#262a2d; --danger:#fdba74;
+    --overlay:rgba(0,0,0,.6);
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);overflow-x:hidden;
+  -webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;
+  font-size:16px;line-height:1.6;min-height:100vh;min-height:100dvh;
+  -webkit-user-select:none;user-select:none;}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+svg.i{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
+[hidden]{display:none !important}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:10;background:var(--bg);
+  padding:var(--safe-t) max(8px,var(--safe-r)) 0 max(8px,var(--safe-l));
+  border-bottom:1px solid var(--line);}
+.hdr-in{height:var(--header-h);display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:4px}
+.hbtn{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.hbtn:active{background:var(--chip)}
+.hbtn.ghost{visibility:hidden}
+.htitle{margin:0;font-size:17px;font-weight:600;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+
+main{padding:16px max(16px,var(--safe-r)) calc(24px + var(--safe-b)) max(16px,var(--safe-l));max-width:640px;margin:0 auto}
+
+/* List */
+.lead{color:var(--muted);font-size:14px;margin:4px 2px 14px}
+.plist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.pitem{width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:14px 12px 14px 16px;display:flex;align-items:center;gap:10px}
+.pitem:active{background:var(--chip)}
+.pbody{flex:1;min-width:0}
+.ptitle{display:block;font-size:17px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.pmeta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:6px;font-size:13px;color:var(--muted)}
+.badge{display:inline-block;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--text);font-weight:600;font-size:12px}
+.pitem .chev{color:var(--muted)}
+.notice{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--muted);font-size:14px}
+.notice strong{color:var(--text);display:block;margin-bottom:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:12px;background:var(--accent);color:var(--accent-text);font-weight:600;margin-top:12px}
+
+/* Player */
+.player main{padding-bottom:calc(var(--controls-h) + var(--safe-b) + 16px)}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;color:var(--muted);margin:2px 2px 8px}
+.counter{font-variant-numeric:tabular-nums;font-weight:600}
+.progress{height:4px;background:var(--chip);border-radius:2px;overflow:hidden;margin-bottom:18px}
+.progress>div{height:100%;width:0;background:var(--accent);transition:width .2s}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 18px}
+.en{margin:0;font-size:22px;line-height:1.7;font-weight:500;overflow-wrap:anywhere;word-break:normal;-webkit-user-select:text;user-select:text}
+.ja{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--muted);overflow-wrap:anywhere}
+.w{border-radius:5px;padding:0 .12em;margin:0 -.12em;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-color .08s}
+.w.hl{background:var(--hl-bg);color:var(--hl-text);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.reveal{width:100%;min-height:52px;border:1.5px dashed var(--line);border-radius:12px;color:var(--muted);font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px}
+.reveal:active{background:var(--chip)}
+.ja-wrap{margin-top:16px}
+.ja-wrap .reveal{margin-top:0}
+
+.controls{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--bg);border-top:1px solid var(--line);
+  padding:8px max(16px,var(--safe-r)) calc(12px + var(--safe-b)) max(16px,var(--safe-l))}
+.controls-in{max-width:640px;margin:0 auto}
+.status{min-height:22px;font-size:13px;text-align:center;color:var(--muted);margin-bottom:6px;overflow-wrap:anywhere}
+.status.warn{color:var(--danger);font-weight:600}
+.quick{display:flex;gap:8px;margin-bottom:10px}
+.chip{flex:1 1 0;min-width:0;min-height:40px;border-radius:999px;background:var(--chip);display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:600;padding:0 8px;white-space:nowrap}
+.chip svg.i{width:18px;height:18px}
+.chip span{overflow:hidden;text-overflow:ellipsis}
+@media (max-width:359px){
+  .quick{gap:6px}
+  .chip{gap:4px;padding:0 4px;font-size:13px}
+  .chip svg.i{width:16px;height:16px}
+  .transport{gap:22px}
+}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-text)}
+.transport{display:flex;align-items:center;justify-content:center;gap:28px}
+.tbtn{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--chip)}
+.tbtn:disabled{opacity:.35}
+.tbtn svg.i{width:26px;height:26px}
+.play{width:76px;height:76px;border-radius:50%;background:var(--accent);color:var(--accent-text);display:flex;align-items:center;justify-content:center}
+.play svg.i{width:34px;height:34px;stroke-width:2.2}
+.play:disabled{background:var(--chip);color:var(--muted)}
+.play:not(:disabled):active,.tbtn:not(:disabled):active{transform:scale(.96)}
+
+/* Settings sheet */
+.overlay{position:fixed;inset:0;z-index:20;background:var(--overlay);display:flex;align-items:flex-end;justify-content:center}
+.sheet{width:100%;max-width:560px;max-height:88vh;max-height:88dvh;overflow-y:auto;background:var(--surface);border-radius:18px 18px 0 0;
+  padding:8px max(18px,var(--safe-r)) calc(20px + var(--safe-b)) max(18px,var(--safe-l));-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.sheet-h{display:grid;grid-template-columns:44px 1fr 44px;align-items:center}
+.sheet-h h2{margin:0;font-size:17px;text-align:center}
+.sec{padding:14px 0;border-top:1px solid var(--line)}
+.sec:first-of-type{border-top:0}
+.sec-t{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;margin-bottom:10px}
+.sec-t output{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
+.rates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.rate{min-height:42px;border-radius:10px;background:var(--chip);font-weight:600;font-variant-numeric:tabular-nums}
+.rate[aria-pressed="true"]{background:var(--accent);color:var(--accent-text)}
+.trow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;min-height:52px}
+.trow+.trow{border-top:1px solid var(--line)}
+.tlabel{flex:1;min-width:0}
+.tlabel b{display:block;font-weight:600}
+.tlabel small{display:block;color:var(--muted);font-size:12px;line-height:1.5}
+.sw{appearance:none;-webkit-appearance:none;flex:none;width:51px;height:31px;border-radius:999px;background:var(--line);position:relative;margin:0;cursor:pointer;transition:background .15s}
+.sw::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .15s}
+.sw:checked{background:var(--accent)}
+.sw:checked::after{transform:translateX(20px)}
+.ver{text-align:center;color:var(--muted);font-size:12px;margin-top:8px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-back" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><polygon points="7 4.5 19.5 12 7 19.5 7 4.5"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><line x1="9" y1="5" x2="9" y2="19"/><line x1="15" y1="5" x2="15" y2="19"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
+    <symbol id="i-cont" viewBox="0 0 24 24"><polyline points="13 17 18 12 13 7"/><polyline points="6 17 11 12 6 7"/></symbol>
+    <symbol id="i-speed" viewBox="0 0 24 24"><path d="M3.34 19a10 10 0 1 1 17.32 0"/><line x1="12" y1="15" x2="16" y2="10"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+  </defs>
+</svg>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <button class="hbtn ghost" id="backBtn" type="button" aria-label="戻る"><svg class="i"><use href="#i-back"/></svg></button>
+    <h1 class="htitle" id="title">シャドーイング</h1>
+    <button class="hbtn" id="gearBtn" type="button" aria-label="設定" aria-haspopup="dialog"><svg class="i"><use href="#i-gear"/></svg></button>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<div class="controls" id="controls" hidden>
+  <div class="controls-in">
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="quick">
+      <button class="chip" id="speedChip" type="button" aria-label="再生速度を変更"><svg class="i"><use href="#i-speed"/></svg><span id="speedLabel">1.0倍</span></button>
+      <button class="chip" id="repeatChip" type="button" aria-pressed="false"><svg class="i"><use href="#i-repeat"/></svg><span>リピート</span></button>
+      <button class="chip" id="contChip" type="button" aria-pressed="false"><svg class="i"><use href="#i-cont"/></svg><span>連続</span></button>
+    </div>
+    <div class="transport">
+      <button class="tbtn" id="prevBtn" type="button" aria-label="前の文"><svg class="i"><use href="#i-prev"/></svg></button>
+      <button class="play" id="playBtn" type="button" aria-label="再生" disabled><svg class="i" id="playIcon"><use href="#i-play"/></svg></button>
+      <button class="tbtn" id="nextBtn" type="button" aria-label="次の文"><svg class="i"><use href="#i-next"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-h">
+      <span></span>
+      <h2 id="sheetTitle">設定</h2>
+      <button class="hbtn" id="closeBtn" type="button" aria-label="閉じる"><svg class="i"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="sec">
+      <div class="sec-t"><span>再生速度</span><output id="rateOut">1.0倍</output></div>
+      <div class="rates" id="rates"></div>
+    </div>
+    <div class="sec">
+      <label class="trow"><span class="tlabel"><b>和訳を隠す</b><small>英文だけを見てシャドーイングします</small></span><input class="sw" type="checkbox" role="switch" id="optHideJa"></label>
+      <label class="trow"><span class="tlabel"><b>英文を隠す</b><small>音だけを聞くリスニング練習に使います</small></span><input class="sw" type="checkbox" role="switch" id="optHideEn"></label>
+      <label class="trow"><span class="tlabel"><b>1文リピート</b><small>今の文を繰り返し再生します</small></span><input class="sw" type="checkbox" role="switch" id="optRepeat"></label>
+      <label class="trow"><span class="tlabel"><b>連続再生</b><small>文と文の間に短い間を入れて次へ進みます。1文リピートがオンのときはリピートを優先します</small></span><input class="sw" type="checkbox" role="switch" id="optCont"></label>
+    </div>
+    <div class="ver" id="ver"></div>
+  </div>
+</div>
+
+<audio id="audio" preload="auto" playsinline></audio>
+
+<script>
+(function(){
+'use strict';
+
+/* ===== 定数 ===== */
+var APP_VERSION = 'v2026.11.27a';
+var PASSAGES_URL = 'passages.json';
+var RATES = [0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2];
+var GAP_MS = 800;              // 連続再生・リピート時の文と文の間
+var LS_SETTINGS = 'shadowing.settings';
+var LS_POS = 'shadowing.pos';
+var MSG_NO_AUDIO = 'この文の音声はまだありません';
+
+/* ===== 要素 ===== */
+function $(id){ return document.getElementById(id); }
+var el = {
+  main:$('main'), title:$('title'), back:$('backBtn'), gear:$('gearBtn'),
+  controls:$('controls'), status:$('status'), play:$('playBtn'), playIcon:$('playIcon'),
+  prev:$('prevBtn'), next:$('nextBtn'), speedChip:$('speedChip'), speedLabel:$('speedLabel'),
+  repeatChip:$('repeatChip'), contChip:$('contChip'),
+  overlay:$('overlay'), close:$('closeBtn'), rates:$('rates'), rateOut:$('rateOut'),
+  optHideJa:$('optHideJa'), optHideEn:$('optHideEn'), optRepeat:$('optRepeat'), optCont:$('optCont'),
+  ver:$('ver'), audio:$('audio')
+};
+var audio = el.audio;
+
+/* ===== 保存 ===== */
+function loadJSON(key, fallback){
+  try{ var v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }catch(e){ return fallback; }
+}
+function saveJSON(key, val){
+  try{ localStorage.setItem(key, JSON.stringify(val)); }catch(e){ /* 保存できない環境では無視 */ }
+}
+var defaults = { rate:1.0, hideJa:false, hideEn:false, repeat:false, continuous:false };
+var settings = Object.assign({}, defaults, loadJSON(LS_SETTINGS, {}));
+if (RATES.indexOf(Number(settings.rate)) < 0) settings.rate = 1.0;
+settings.rate = Number(settings.rate);
+var positions = loadJSON(LS_POS, {}) || {};
+function saveSettings(){ saveJSON(LS_SETTINGS, settings); }
+
+/* ===== 状態 ===== */
+var passages = null;
+var state = {
+  view:'list', passage:null, index:0,
+  info:null,          // 現在の文の音声情報 {src, words} または null
+  checking:false,
+  active:false,       // 再生セッション中（再生中または文間の待ち）
+  loadToken:0, gapTimer:0, raf:0, hlIndex:-1,
+  revealEn:false, revealJa:false, cameFromList:false,
+  wordEls:[]
+};
+var audioCache = new Map();
+
+/* ===== ユーティリティ ===== */
+function pad3(n){ return String(n).padStart(3,'0'); }
+function tokens(s){ return String(s).trim().split(/\s+/).filter(Boolean); }
+function countWords(p){ return p.sentences.reduce(function(a,s){ return a + tokens(s.en).length; }, 0); }
+function rateText(r){ return r.toFixed(1) + '倍'; }
+function svgIcon(id){
+  var ns='http://www.w3.org/2000/svg';
+  var s=document.createElementNS(ns,'svg'); s.setAttribute('class','i'); s.setAttribute('aria-hidden','true');
+  var u=document.createElementNS(ns,'use'); u.setAttribute('href','#'+id); s.appendChild(u); return s;
+}
+function h(tag, cls, text){
+  var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e;
+}
+
+/* ===== 教材読み込み ===== */
+function loadPassages(){
+  return fetch(PASSAGES_URL, {cache:'no-cache'})
+    .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+    .then(function(data){
+      if(!Array.isArray(data)) throw new Error('形式が正しくありません');
+      passages = data.filter(function(p){ return p && p.id && Array.isArray(p.sentences) && p.sentences.length; });
+      return passages;
+    });
+}
+
+/* ===== 音声の有無を確認（文ごとのJSONを正とする） ===== */
+function normalizeWords(data){
+  if(!data || !Array.isArray(data.words)) return null;
+  var out=[];
+  for(var i=0;i<data.words.length;i++){
+    var w=data.words[i];
+    if(!w) continue;
+    var s=Number(w.start), e=Number(w.end);
+    if(!isFinite(s)) continue;
+    if(!isFinite(e) || e<s) e=s;
+    out.push({ text:String(w.text==null?'':w.text), start:s, end:e });
+  }
+  out.sort(function(a,b){ return a.start-b.start; });
+  return out;
+}
+function checkAudio(pid, idx){
+  var key = pid+'/'+idx;
+  if(audioCache.has(key)) return audioCache.get(key);
+  var base = 'audio/'+encodeURIComponent(pid)+'/'+pad3(idx);
+  var p = fetch(base+'.json', {cache:'no-cache'})
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(data){
+      var words = normalizeWords(data);
+      if(!words) return null;
+      return fetch(base+'.mp3', {method:'HEAD', cache:'no-cache'})
+        .then(function(r){
+          // HEAD 非対応のサーバー（405/501）は、実際の読み込み時のエラーで判定する
+          if(r.ok || r.status===405 || r.status===501) return { src: base+'.mp3', words: words };
+          return null;
+        });
+    })
+    .catch(function(){ return null; });
+  audioCache.set(key, p);
+  return p;
+}
+
+/* ===== ルーティング ===== */
+function parseHash(){
+  var m = location.hash.match(/^#\/p\/([^/]+)$/);
+  return m ? decodeURIComponent(m[1]) : null;
+}
+function route(){
+  if(!passages) return;
+  var pid = parseHash();
+  var p = pid && passages.find(function(x){ return x.id===pid; });
+  if(p) showPlayer(p); else showList();
+}
+
+/* ===== 一覧画面 ===== */
+function showList(){
+  stopAll();
+  state.view='list'; state.passage=null;
+  document.body.classList.remove('player');
+  el.controls.hidden = true;
+  el.back.classList.add('ghost'); el.back.tabIndex=-1;
+  el.title.textContent = 'シャドーイング';
+  document.title = 'シャドーイング';
+  var m = el.main; m.textContent='';
+  m.appendChild(h('p','lead','教材を選んでください。1文ずつ聞いて、声に出してまねします。'));
+  var ul = h('ul','plist');
+  passages.forEach(function(p){
+    var li = h('li');
+    var b = h('button','pitem'); b.type='button';
+    var body = h('span','pbody');
+    body.appendChild(h('span','ptitle', p.title || p.id));
+    var meta = h('span','pmeta');
+    if(p.level) meta.appendChild(h('span','badge', p.level));
+    meta.appendChild(h('span', null, p.sentences.length+'文'));
+    meta.appendChild(h('span', null, countWords(p)+'語'));
+    var pos = Number(positions[p.id]||0);
+    if(pos>0 && pos<p.sentences.length) meta.appendChild(h('span', null, '続きから '+(pos+1)+' / '+p.sentences.length));
+    body.appendChild(meta);
+    b.appendChild(body);
+    var chev = svgIcon('i-chev'); chev.classList.add('chev'); b.appendChild(chev);
+    b.addEventListener('click', function(){
+      state.cameFromList = true;
+      location.hash = '#/p/'+encodeURIComponent(p.id);
+    });
+    li.appendChild(b); ul.appendChild(li);
+  });
+  m.appendChild(ul);
+  window.scrollTo(0,0);
+}
+
+function showLoadError(){
+  el.main.textContent='';
+  var n = h('div','notice');
+  n.appendChild(h('strong',null,'教材を読み込めませんでした'));
+  n.appendChild(h('span',null,'「passages.json」が同じフォルダにあるか確認してください。ファイルを直接開いた場合は読み込めないことがあります。Webサーバー経由で開いてください。'));
+  var r = h('button','btn','もう一度読み込む'); r.type='button';
+  r.addEventListener('click', init);
+  n.appendChild(h('br')); n.appendChild(r);
+  el.main.appendChild(n);
+}
+
+/* ===== 再生画面 ===== */
+var pv = {}; // 再生画面の要素
+function showPlayer(p){
+  stopAll();
+  state.view='player'; state.passage=p;
+  var saved = Number(positions[p.id]||0);
+  state.index = (saved>=0 && saved<p.sentences.length) ? saved : 0;
+  document.body.classList.add('player');
+  el.controls.hidden = false;
+  el.back.classList.remove('ghost'); el.back.tabIndex=0;
+  el.title.textContent = p.title || p.id;
+  document.title = (p.title || p.id) + ' - シャドーイング';
+
+  var m = el.main; m.textContent='';
+  var row = h('div','prow');
+  pv.counter = h('span','counter');
+  pv.level = h('span', null, p.level || '');
+  row.appendChild(pv.counter); row.appendChild(pv.level);
+  m.appendChild(row);
+  var prog = h('div','progress'); pv.bar = h('div'); prog.appendChild(pv.bar); m.appendChild(prog);
+  var card = h('section','card'); card.setAttribute('aria-live','polite');
+  pv.enWrap = h('div'); pv.jaWrap = h('div','ja-wrap');
+  card.appendChild(pv.enWrap); card.appendChild(pv.jaWrap);
+  m.appendChild(card);
+  window.scrollTo(0,0);
+  loadSentence(state.index, false);
+}
+
+function renderSentence(){
+  var p = state.passage, s = p.sentences[state.index];
+  pv.counter.textContent = (state.index+1)+' / '+p.sentences.length;
+  pv.bar.style.width = ((state.index+1)/p.sentences.length*100)+'%';
+  el.prev.disabled = state.index<=0;
+  el.next.disabled = state.index>=p.sentences.length-1;
+
+  // 英文
+  pv.enWrap.textContent=''; state.wordEls=[]; state.hlIndex=-1;
+  if(settings.hideEn && !state.revealEn){
+    var rb = h('button','reveal'); rb.type='button';
+    rb.appendChild(svgIcon('i-eye')); rb.appendChild(h('span',null,'英文は非表示です（タップで表示）'));
+    rb.addEventListener('click', function(){ state.revealEn=true; renderSentence(); });
+    pv.enWrap.appendChild(rb);
+  } else {
+    var pEn = h('p','en'); pEn.lang='en';
+    var toks = tokens(s.en);
+    var words = state.info && state.info.words;
+    // 単語JSONと語数が一致しない場合はJSONの表示用テキストを使う
+    var disp = (words && words.length && words.length!==toks.length) ? words.map(function(w){ return w.text; }) : toks;
+    disp.forEach(function(t,i){
+      if(i>0) pEn.appendChild(document.createTextNode(' '));
+      var sp = h('span','w',t); sp.dataset.i = i;
+      pEn.appendChild(sp); state.wordEls.push(sp);
+    });
+    pEn.addEventListener('click', onWordTap);
+    pv.enWrap.appendChild(pEn);
+  }
+
+  // 和訳
+  pv.jaWrap.textContent='';
+  if(settings.hideJa && !state.revealJa){
+    var rj = h('button','reveal'); rj.type='button';
+    rj.appendChild(svgIcon('i-eye')); rj.appendChild(h('span',null,'和訳は非表示です（タップで表示）'));
+    rj.addEventListener('click', function(){ state.revealJa=true; renderSentence(); });
+    pv.jaWrap.appendChild(rj);
+  } else {
+    var pJa = h('p','ja', s.ja || ''); pJa.lang='ja';
+    pJa.style.marginTop='0';
+    pv.jaWrap.appendChild(pJa);
+  }
+  updateHighlight();
+}
+
+function setStatus(msg, warn){
+  el.status.textContent = msg || '';
+  el.status.classList.toggle('warn', !!warn);
+}
+
+function loadSentence(idx, autoplay){
+  var p = state.passage; if(!p) return;
+  clearGap();
+  stopRaf();
+  try{ audio.pause(); }catch(e){}
+  state.index = idx;
+  state.info = null;
+  state.revealEn = false; state.revealJa = false;
+  positions[p.id] = idx; saveJSON(LS_POS, positions);
+  var token = ++state.loadToken;
+  detachSrc();
+  state.checking = true;
+  el.play.disabled = true;
+  setStatus('音声を確認しています');
+  renderSentence();
+  updatePlayBtn();
+
+  checkAudio(p.id, idx).then(function(info){
+    if(token!==state.loadToken) return;
+    state.checking = false;
+    if(!info){
+      state.active = false;
+      el.play.disabled = true;
+      setStatus(MSG_NO_AUDIO, true);
+      updatePlayBtn();
+      return;
+    }
+    state.info = info;
+    audio.src = info.src;
+    applyRate();
+    el.play.disabled = false;
+    setStatus('');
+    renderSentence();
+    if(autoplay && state.active) playAudio(); else { state.active=false; updatePlayBtn(); }
+  });
+  // 次の文を先に確認しておく
+  if(idx+1 < p.sentences.length) checkAudio(p.id, idx+1);
+}
+
+function detachSrc(){
+  if(audio.getAttribute('src')){
+    audio.removeAttribute('src');
+    try{ audio.load(); }catch(e){}
+  }
+}
+
+function applyRate(){
+  try{ audio.defaultPlaybackRate = settings.rate; audio.playbackRate = settings.rate; }catch(e){}
+  el.speedLabel.textContent = rateText(settings.rate);
+}
+
+function playAudio(){
+  if(!state.info) return;
+  clearGap();
+  applyRate();
+  if(audio.ended || (audio.duration && audio.currentTime >= audio.duration - 0.02)){
+    try{ audio.currentTime = 0; }catch(e){}
+  }
+  state.active = true;
+  updatePlayBtn();
+  var pr;
+  try{ pr = audio.play(); }catch(e){ onPlayFail(e); return; }
+  if(pr && typeof pr.catch==='function') pr.catch(onPlayFail);
+}
+function onPlayFail(err){
+  if(err && err.name==='AbortError') return; // 文の切り替えで中断された
+  state.active = false;
+  updatePlayBtn();
+  setStatus(err && err.name==='NotAllowedError' ? 'もう一度再生ボタンを押してください' : '音声を再生できませんでした', true);
+}
+function pauseAudio(){
+  state.active = false;
+  clearGap();
+  try{ audio.pause(); }catch(e){}
+  updatePlayBtn();
+}
+function stopAll(){
+  state.loadToken++;
+  state.active = false;
+  clearGap();
+  stopRaf();
+  try{ audio.pause(); }catch(e){}
+  detachSrc();
+  state.info = null;
+  setStatus('');
+}
+function clearGap(){ if(state.gapTimer){ clearTimeout(state.gapTimer); state.gapTimer=0; } }
+
+function updatePlayBtn(){
+  var playing = state.active;
+  el.playIcon.firstElementChild.setAttribute('href', playing ? '#i-pause' : '#i-play');
+  el.play.setAttribute('aria-label', playing ? '一時停止' : '再生');
+}
+
+/* ===== 単語ハイライト ===== */
+function currentWordIndex(t){
+  var words = state.info && state.info.words; if(!words || !words.length) return -1;
+  if(t < words[0].start) return -1;
+  // start <= t の最後の単語（単語間の無音も直前の単語を保つ）
+  var lo=0, hi=words.length-1, ans=-1;
+  while(lo<=hi){ var mid=(lo+hi)>>1; if(words[mid].start<=t){ ans=mid; lo=mid+1; } else hi=mid-1; }
+  return ans;
+}
+function setHighlight(i){
+  if(i===state.hlIndex) return;
+  var prev = state.wordEls[state.hlIndex]; if(prev) prev.classList.remove('hl');
+  var cur = state.wordEls[i]; if(cur) cur.classList.add('hl');
+  state.hlIndex = i;
+}
+function updateHighlight(){
+  if(!state.info || audio.paused && !state.active && audio.currentTime===0){ setHighlight(-1); return; }
+  if(audio.ended){ setHighlight(-1); return; }
+  setHighlight(currentWordIndex(audio.currentTime));
+}
+function tick(){ updateHighlight(); state.raf = requestAnimationFrame(tick); }
+function startRaf(){ if(!state.raf) state.raf = requestAnimationFrame(tick); }
+function stopRaf(){ if(state.raf){ cancelAnimationFrame(state.raf); state.raf=0; } }
+
+function onWordTap(ev){
+  var t = ev.target; if(!t || !t.dataset || t.dataset.i==null) return;
+  var words = state.info && state.info.words; if(!words) return;
+  var w = words[Number(t.dataset.i)]; if(!w) return;
+  try{ audio.currentTime = w.start; }catch(e){ return; }
+  setHighlight(Number(t.dataset.i));
+}
+
+/* ===== audio イベント ===== */
+audio.addEventListener('play', startRaf);
+audio.addEventListener('pause', function(){ stopRaf(); updateHighlight(); });
+audio.addEventListener('timeupdate', updateHighlight);
+audio.addEventListener('loadedmetadata', applyRate);
+audio.addEventListener('ended', function(){
+  stopRaf(); setHighlight(-1);
+  if(!state.active) { updatePlayBtn(); return; }
+  var p = state.passage;
+  if(settings.repeat){
+    state.gapTimer = setTimeout(function(){ state.gapTimer=0; if(!state.active) return; try{ audio.currentTime=0; }catch(e){} playAudio(); }, GAP_MS);
+  } else if(settings.continuous && p && state.index < p.sentences.length-1){
+    state.gapTimer = setTimeout(function(){ state.gapTimer=0; if(!state.active) return; loadSentence(state.index+1, true); }, GAP_MS);
+  } else {
+    state.active = false; updatePlayBtn();
+  }
+});
+audio.addEventListener('error', function(){
+  // src を外したときのエラーは無視する
+  if(!audio.getAttribute('src') || !state.info) return;
+  var p = state.passage;
+  if(p) audioCache.set(p.id+'/'+state.index, Promise.resolve(null));
+  state.info = null; state.active = false;
+  el.play.disabled = true;
+  updatePlayBtn();
+  setStatus(MSG_NO_AUDIO, true);
+  renderSentence();
+});
+
+/* ===== 操作 ===== */
+el.play.addEventListener('click', function(){
+  if(el.play.disabled) return;
+  if(state.active) pauseAudio(); else playAudio();
+});
+el.prev.addEventListener('click', function(){ if(state.index>0) loadSentence(state.index-1, state.active); });
+el.next.addEventListener('click', function(){ var p=state.passage; if(p && state.index<p.sentences.length-1) loadSentence(state.index+1, state.active); });
+el.back.addEventListener('click', function(){
+  if(state.view!=='player') return;
+  if(state.cameFromList){ state.cameFromList=false; history.back(); }
+  else { location.replace(location.pathname + location.search + '#'); route(); }
+});
+el.speedChip.addEventListener('click', openSettings);
+el.repeatChip.addEventListener('click', function(){ settings.repeat=!settings.repeat; saveSettings(); syncSettingsUI(); });
+el.contChip.addEventListener('click', function(){ settings.continuous=!settings.continuous; saveSettings(); syncSettingsUI(); });
+
+/* ===== 設定 ===== */
+RATES.forEach(function(r){
+  var b = h('button','rate', r.toFixed(1)); b.type='button'; b.dataset.rate = r;
+  b.setAttribute('aria-label', rateText(r));
+  b.addEventListener('click', function(){ settings.rate=r; saveSettings(); applyRate(); syncSettingsUI(); });
+  el.rates.appendChild(b);
+});
+function syncSettingsUI(){
+  el.rateOut.textContent = rateText(settings.rate);
+  el.speedLabel.textContent = rateText(settings.rate);
+  Array.prototype.forEach.call(el.rates.children, function(b){ b.setAttribute('aria-pressed', String(Number(b.dataset.rate)===settings.rate)); });
+  el.optHideJa.checked = !!settings.hideJa;
+  el.optHideEn.checked = !!settings.hideEn;
+  el.optRepeat.checked = !!settings.repeat;
+  el.optCont.checked = !!settings.continuous;
+  el.repeatChip.setAttribute('aria-pressed', String(!!settings.repeat));
+  el.contChip.setAttribute('aria-pressed', String(!!settings.continuous));
+}
+function bindToggle(input, key, rerender){
+  input.addEventListener('change', function(){
+    settings[key] = input.checked; saveSettings(); syncSettingsUI();
+    if(rerender && state.view==='player'){
+      if(key==='hideEn') state.revealEn=false;
+      if(key==='hideJa') state.revealJa=false;
+      renderSentence();
+    }
+  });
+}
+bindToggle(el.optHideJa, 'hideJa', true);
+bindToggle(el.optHideEn, 'hideEn', true);
+bindToggle(el.optRepeat, 'repeat', false);
+bindToggle(el.optCont, 'continuous', false);
+
+var lastFocus = null;
+function openSettings(){
+  syncSettingsUI();
+  lastFocus = document.activeElement;
+  el.overlay.hidden = false;
+  el.close.focus();
+}
+function closeSettings(){
+  el.overlay.hidden = true;
+  if(lastFocus && lastFocus.focus) lastFocus.focus();
+}
+el.gear.addEventListener('click', openSettings);
+el.close.addEventListener('click', closeSettings);
+el.overlay.addEventListener('click', function(e){ if(e.target===el.overlay) closeSettings(); });
+document.addEventListener('keydown', function(e){
+  if(e.key==='Escape' && !el.overlay.hidden) closeSettings();
+});
+el.ver.textContent = APP_VERSION;
+
+/* ===== ズーム抑制（iOS） ===== */
+['gesturestart','gesturechange','gestureend'].forEach(function(t){
+  document.addEventListener(t, function(e){ e.preventDefault(); }, {passive:false});
+});
+// ダブルタップズームは viewport と CSS の touch-action: manipulation で抑制（連打操作は妨げない）
+document.addEventListener('dblclick', function(e){ e.preventDefault(); }, {passive:false});
+
+/* ===== 起動 ===== */
+window.addEventListener('hashchange', route);
+
+function init(){
+  syncSettingsUI();
+  applyRate();
+  el.main.textContent='';
+  el.main.appendChild(h('p','lead','読み込み中'));
+  loadPassages().then(route).catch(showLoadError);
+}
+init();
+
+if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('sw.js').catch(function(){ /* 登録できなくても動作は続ける */ });
+  });
+}
+})();
+</script>
+</body>
+</html>

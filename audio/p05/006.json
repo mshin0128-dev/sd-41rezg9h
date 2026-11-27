@@ -1,0 +1,113 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 6,
+  "audio": "audio/p05/006.mp3",
+  "duration": 6.648,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.21
+    },
+    {
+      "text": "architects",
+      "start": 0.21,
+      "end": 0.817
+    },
+    {
+      "text": "said",
+      "start": 0.817,
+      "end": 1.097
+    },
+    {
+      "text": "they",
+      "start": 1.097,
+      "end": 1.197
+    },
+    {
+      "text": "wanted",
+      "start": 1.197,
+      "end": 1.507
+    },
+    {
+      "text": "to",
+      "start": 1.507,
+      "end": 1.594
+    },
+    {
+      "text": "show",
+      "start": 1.594,
+      "end": 1.914
+    },
+    {
+      "text": "that",
+      "start": 1.914,
+      "end": 2.064
+    },
+    {
+      "text": "timber",
+      "start": 2.064,
+      "end": 2.45
+    },
+    {
+      "text": "can",
+      "start": 2.45,
+      "end": 2.595
+    },
+    {
+      "text": "work",
+      "start": 2.595,
+      "end": 2.896
+    },
+    {
+      "text": "in",
+      "start": 2.896,
+      "end": 2.971
+    },
+    {
+      "text": "a",
+      "start": 2.971,
+      "end": 3.026
+    },
+    {
+      "text": "dense",
+      "start": 3.026,
+      "end": 3.371
+    },
+    {
+      "text": "urban",
+      "start": 3.371,
+      "end": 3.641
+    },
+    {
+      "text": "setting,",
+      "start": 3.641,
+      "end": 4.213
+    },
+    {
+      "text": "not",
+      "start": 4.213,
+      "end": 4.419
+    },
+    {
+      "text": "only",
+      "start": 4.419,
+      "end": 4.739
+    },
+    {
+      "text": "in",
+      "start": 4.739,
+      "end": 4.834
+    },
+    {
+      "text": "low-rise",
+      "start": 4.834,
+      "end": 5.389
+    },
+    {
+      "text": "housing.",
+      "start": 5.389,
+      "end": 6.648
+    }
+  ]
+}

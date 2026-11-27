@@ -1,0 +1,78 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 8,
+  "audio": "audio/p03/008.mp3",
+  "duration": 5.64,
+  "words": [
+    {
+      "text": "A",
+      "start": 0.015,
+      "end": 0.075
+    },
+    {
+      "text": "simple,",
+      "start": 0.075,
+      "end": 0.736
+    },
+    {
+      "text": "regular",
+      "start": 0.736,
+      "end": 1.132
+    },
+    {
+      "text": "structure",
+      "start": 1.132,
+      "end": 1.701
+    },
+    {
+      "text": "is",
+      "start": 1.701,
+      "end": 1.816
+    },
+    {
+      "text": "usually",
+      "start": 1.816,
+      "end": 2.266
+    },
+    {
+      "text": "safer",
+      "start": 2.266,
+      "end": 2.814
+    },
+    {
+      "text": "and",
+      "start": 2.814,
+      "end": 2.894
+    },
+    {
+      "text": "more",
+      "start": 2.894,
+      "end": 3.135
+    },
+    {
+      "text": "economical",
+      "start": 3.135,
+      "end": 3.754
+    },
+    {
+      "text": "than",
+      "start": 3.754,
+      "end": 3.874
+    },
+    {
+      "text": "a",
+      "start": 3.874,
+      "end": 3.922
+    },
+    {
+      "text": "complex",
+      "start": 3.922,
+      "end": 4.501
+    },
+    {
+      "text": "one.",
+      "start": 4.501,
+      "end": 5.64
+    }
+  ]
+}

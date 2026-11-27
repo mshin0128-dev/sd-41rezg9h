@@ -1,0 +1,73 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 4,
+  "audio": "audio/p02/004.mp3",
+  "duration": 4.128,
+  "words": [
+    {
+      "text": "After",
+      "start": 0.015,
+      "end": 0.32
+    },
+    {
+      "text": "we",
+      "start": 0.32,
+      "end": 0.47
+    },
+    {
+      "text": "finish,",
+      "start": 0.47,
+      "end": 1.075
+    },
+    {
+      "text": "we",
+      "start": 1.075,
+      "end": 1.195
+    },
+    {
+      "text": "could",
+      "start": 1.195,
+      "end": 1.32
+    },
+    {
+      "text": "walk",
+      "start": 1.32,
+      "end": 1.58
+    },
+    {
+      "text": "down",
+      "start": 1.58,
+      "end": 1.84
+    },
+    {
+      "text": "to",
+      "start": 1.84,
+      "end": 1.915
+    },
+    {
+      "text": "the",
+      "start": 1.915,
+      "end": 1.997
+    },
+    {
+      "text": "cafe",
+      "start": 1.997,
+      "end": 2.537
+    },
+    {
+      "text": "near",
+      "start": 2.537,
+      "end": 2.697
+    },
+    {
+      "text": "the",
+      "start": 2.697,
+      "end": 2.77
+    },
+    {
+      "text": "station.",
+      "start": 2.77,
+      "end": 4.128
+    }
+  ]
+}
