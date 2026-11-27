@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- シャドーイング PWA  APP_VERSION: v2026.11.27a -->
+<!-- シャドーイング PWA  APP_VERSION: v2026.11.27b -->
 <html lang="ja">
 <head>
 <meta charset="utf-8">
@@ -22,7 +22,8 @@
   --bg:#f6f6f3; --surface:#ffffff; --text:#1b1d1f; --muted:#5b6166; --line:#dcdedf;
   --accent:#0d6b6b; --accent-text:#ffffff; --accent-soft:#e0efee;
   --hl-bg:#ffd84d; --hl-text:#111111; --chip:#eceeed; --danger:#9a3412;
-  --overlay:rgba(0,0,0,.4);
+  --overlay:rgba(0,0,0,.4); --overlay-soft:rgba(0,0,0,.14);
+  --mark-bg:#d5ebe9; --mark-line:#0d6b6b; --clip-bg:#a9d6d1;
   --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
   --safe-l:env(safe-area-inset-left,0px); --safe-r:env(safe-area-inset-right,0px);
   --header-h:52px; --controls-h:184px;
@@ -32,7 +33,8 @@
     --bg:#111314; --surface:#1b1e20; --text:#eceeee; --muted:#a4abaf; --line:#2e3336;
     --accent:#4fc1b8; --accent-text:#062322; --accent-soft:#163331;
     --hl-bg:#f5c542; --hl-text:#111111; --chip:#262a2d; --danger:#fdba74;
-    --overlay:rgba(0,0,0,.6);
+    --overlay:rgba(0,0,0,.6); --overlay-soft:rgba(0,0,0,.32);
+    --mark-bg:#1d3f3c; --mark-line:#4fc1b8; --clip-bg:#2a5a55;
   }
 }
 *{box-sizing:border-box}
@@ -85,8 +87,17 @@ main{padding:16px max(16px,var(--safe-r)) calc(24px + var(--safe-b)) max(16px,va
 .en{margin:0;font-size:22px;line-height:1.7;font-weight:500;overflow-wrap:anywhere;word-break:normal;-webkit-user-select:text;user-select:text}
 .ja{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--muted);overflow-wrap:anywhere}
 .w{border-radius:5px;padding:0 .12em;margin:0 -.12em;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-color .08s}
-.w.hl{background:var(--hl-bg);color:var(--hl-text);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
-.reveal{width:100%;min-height:52px;border:1.5px dashed var(--line);border-radius:12px;color:var(--muted);font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px}
+.w{cursor:pointer}
+.w:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+/* タップ中の熟語（from〜to、間の語と空白も含む）: 背景＋太い下線 */
+.w.ph,.sp.ph{background:var(--mark-bg);text-decoration:underline;text-decoration-color:var(--mark-line);text-decoration-thickness:3px;text-underline-offset:6px}
+.sp.ph{border-radius:0}
+/* タップした語: 枠線 */
+.w.sel{background:var(--mark-bg);box-shadow:inset 0 0 0 2px var(--mark-line)}
+/* クリップ再生中の区間 */
+.w.clip,.sp.clip{background:var(--clip-bg)}
+/* 再生中ハイライトは常に最優先（背景）。選択の枠線・下線は残る */
+.w.hl{background:var(--hl-bg);color:var(--hl-text);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}.reveal{width:100%;min-height:52px;border:1.5px dashed var(--line);border-radius:12px;color:var(--muted);font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px}
 .reveal:active{background:var(--chip)}
 .ja-wrap{margin-top:16px}
 .ja-wrap .reveal{margin-top:0}
@@ -139,6 +150,35 @@ main{padding:16px max(16px,var(--safe-r)) calc(24px + var(--safe-b)) max(16px,va
 .sw:checked{background:var(--accent)}
 .sw:checked::after{transform:translateX(20px)}
 .ver{text-align:center;color:var(--muted);font-size:12px;margin-top:8px}
+
+/* Word sheet（単語・熟語の解説） */
+/* 英文の印が見えるよう、背景は薄め・高さは控えめ（中が長ければシート内スクロール） */
+#wOverlay{background:var(--overlay-soft)}
+.wsheet{max-height:60vh;max-height:60dvh;-webkit-user-select:text;user-select:text;box-shadow:0 -6px 24px rgba(0,0,0,.18)}
+body.wopen.player main{padding-bottom:calc(60vh + 24px);padding-bottom:calc(60dvh + 24px)}
+.wsheet .sheet-h{position:sticky;top:0;background:var(--surface);z-index:1}
+.wsheet .sheet-h h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.gsec{padding:14px 0 16px;border-top:1px solid var(--line);min-width:0}
+.gsec:first-of-type{border-top:0;padding-top:6px}
+.gkind{display:inline-block;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.04em;margin-bottom:4px}
+.ghead{margin:0;font-size:22px;font-weight:700;line-height:1.35;overflow-wrap:anywhere;word-break:normal}
+.gsub{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-top:4px;font-size:15px;color:var(--muted);min-width:0}
+.gipa{font-family:"Lucida Grande","Arial Unicode MS","Segoe UI",system-ui,sans-serif;overflow-wrap:anywhere;min-width:0}
+.gpos{display:inline-block;padding:1px 8px;border-radius:999px;background:var(--chip);color:var(--text);font-size:12px;font-weight:600}
+.gdl{margin:12px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.gdl div{min-width:0}
+.gdl dt{font-size:12px;font-weight:700;color:var(--muted);margin:0 0 1px}
+.gdl dd{margin:0;font-size:16px;line-height:1.65;overflow-wrap:anywhere}
+.gdl dd.gnote{font-size:14px;color:var(--muted)}
+.gact{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:14px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:12px;background:var(--accent);color:var(--accent-text);font-weight:600;font-size:15px;max-width:100%}
+.lbtn svg.i{width:20px;height:20px}
+.lbtn:disabled{background:var(--chip);color:var(--muted)}
+.lbtn:not(:disabled):active{transform:scale(.97)}
+.ext{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 4px;color:var(--accent);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;max-width:100%;min-width:0}
+.ext svg.i{width:16px;height:16px}
+.gmsg{margin:8px 0 0;font-size:14px;color:var(--muted)}
+.gmsg.warn{color:var(--danger);font-weight:600}
 </style>
 </head>
 <body>
@@ -156,6 +196,9 @@ main{padding:16px max(16px,var(--safe-r)) calc(24px + var(--safe-b)) max(16px,va
     <symbol id="i-close" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
     <symbol id="i-chev" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
     <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
   </defs>
 </svg>
 
@@ -206,6 +249,17 @@ main{padding:16px max(16px,var(--safe-r)) calc(24px + var(--safe-b)) max(16px,va
   </div>
 </div>
 
+<div class="overlay" id="wOverlay" hidden>
+  <div class="sheet wsheet" id="wSheet" role="dialog" aria-modal="true" aria-labelledby="wTitle">
+    <div class="sheet-h">
+      <span></span>
+      <h2 id="wTitle">語の解説</h2>
+      <button class="hbtn" id="wCloseBtn" type="button" aria-label="閉じる"><svg class="i"><use href="#i-close"/></svg></button>
+    </div>
+    <div id="wBody"></div>
+  </div>
+</div>
+
 <audio id="audio" preload="auto" playsinline></audio>
 
 <script>
@@ -213,13 +267,16 @@ main{padding:16px max(16px,var(--safe-r)) calc(24px + var(--safe-b)) max(16px,va
 'use strict';
 
 /* ===== 定数 ===== */
-var APP_VERSION = 'v2026.11.27a';
+var APP_VERSION = 'v2026.11.27b';
 var PASSAGES_URL = 'passages.json';
+var GLOSSARY_URL = 'glossary.json';
+var WEBLIO = 'https://ejje.weblio.jp/content/';
 var RATES = [0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2];
 var GAP_MS = 800;              // 連続再生・リピート時の文と文の間
 var LS_SETTINGS = 'shadowing.settings';
 var LS_POS = 'shadowing.pos';
 var MSG_NO_AUDIO = 'この文の音声はまだありません';
+var MSG_NO_GLOSS = 'この語の解説はまだありません';
 
 /* ===== 要素 ===== */
 function $(id){ return document.getElementById(id); }
@@ -230,7 +287,8 @@ var el = {
   repeatChip:$('repeatChip'), contChip:$('contChip'),
   overlay:$('overlay'), close:$('closeBtn'), rates:$('rates'), rateOut:$('rateOut'),
   optHideJa:$('optHideJa'), optHideEn:$('optHideEn'), optRepeat:$('optRepeat'), optCont:$('optCont'),
-  ver:$('ver'), audio:$('audio')
+  ver:$('ver'), audio:$('audio'),
+  wOverlay:$('wOverlay'), wSheet:$('wSheet'), wTitle:$('wTitle'), wClose:$('wCloseBtn'), wBody:$('wBody')
 };
 var audio = el.audio;
 
@@ -257,9 +315,13 @@ var state = {
   active:false,       // 再生セッション中（再生中または文間の待ち）
   loadToken:0, gapTimer:0, raf:0, hlIndex:-1,
   revealEn:false, revealJa:false, cameFromList:false,
-  wordEls:[]
+  wordEls:[], spaceEls:[],
+  sel:null,           // 単語シートで選んでいる語 {i, from, to}（from〜to は熟語の区間。熟語なしは i〜i）
+  clip:null           // クリップ再生中 {kind, start, end, from, to, restore, started, timer}
 };
 var audioCache = new Map();
+var glossary = null;            // 読めたら {lemmas, tokens, phrases}
+var glossaryState = 'loading';  // 'loading' | 'ok' | 'fail'
 
 /* ===== ユーティリティ ===== */
 function pad3(n){ return String(n).padStart(3,'0'); }
@@ -284,6 +346,20 @@ function loadPassages(){
       passages = data.filter(function(p){ return p && p.id && Array.isArray(p.sentences) && p.sentences.length; });
       return passages;
     });
+}
+
+/* ===== 辞書読み込み（失敗してもアプリは動く） ===== */
+function loadGlossary(){
+  glossaryState = 'loading';
+  return fetch(GLOSSARY_URL, {cache:'no-cache'})
+    .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+    .then(function(data){
+      if(!data || typeof data!=='object' || !data.lemmas || !data.tokens) throw new Error('形式が正しくありません');
+      glossary = { lemmas:data.lemmas||{}, tokens:data.tokens||{}, phrases:data.phrases||{} };
+      glossaryState = 'ok';
+    })
+    .catch(function(){ glossary = null; glossaryState = 'fail'; })
+    .then(function(){ if(state.sel && !el.wOverlay.hidden) renderWordSheet(); });
 }
 
 /* ===== 音声の有無を確認（文ごとのJSONを正とする） ===== */
@@ -417,7 +493,7 @@ function renderSentence(){
   el.next.disabled = state.index>=p.sentences.length-1;
 
   // 英文
-  pv.enWrap.textContent=''; state.wordEls=[]; state.hlIndex=-1;
+  pv.enWrap.textContent=''; state.wordEls=[]; state.spaceEls=[]; state.hlIndex=-1;
   if(settings.hideEn && !state.revealEn){
     var rb = h('button','reveal'); rb.type='button';
     rb.appendChild(svgIcon('i-eye')); rb.appendChild(h('span',null,'英文は非表示です（タップで表示）'));
@@ -429,14 +505,21 @@ function renderSentence(){
     var words = state.info && state.info.words;
     // 単語JSONと語数が一致しない場合はJSONの表示用テキストを使う
     var disp = (words && words.length && words.length!==toks.length) ? words.map(function(w){ return w.text; }) : toks;
+    state.disp = disp;
     disp.forEach(function(t,i){
-      if(i>0) pEn.appendChild(document.createTextNode(' '));
+      // 語と語の間の空白も要素にして、熟語の下線を途切れさせない（spaceEls[i] は語 i の直前の空白）
+      if(i>0){ var gap = h('span','sp',' '); pEn.appendChild(gap); state.spaceEls[i] = gap; }
       var sp = h('span','w',t); sp.dataset.i = i;
+      sp.setAttribute('role','button'); sp.tabIndex = 0;
       pEn.appendChild(sp); state.wordEls.push(sp);
     });
     pEn.addEventListener('click', onWordTap);
+    pEn.addEventListener('keydown', function(e){
+      if(e.key==='Enter' || e.key===' '){ e.preventDefault(); onWordTap(e); }
+    });
     pv.enWrap.appendChild(pEn);
   }
+  applyMarks();
 
   // 和訳
   pv.jaWrap.textContent='';
@@ -460,6 +543,8 @@ function setStatus(msg, warn){
 
 function loadSentence(idx, autoplay){
   var p = state.passage; if(!p) return;
+  closeWordSheet(true);
+  endClip(false);
   clearGap();
   stopRaf();
   try{ audio.pause(); }catch(e){}
@@ -483,6 +568,7 @@ function loadSentence(idx, autoplay){
       el.play.disabled = true;
       setStatus(MSG_NO_AUDIO, true);
       updatePlayBtn();
+      updateListenBtns();
       return;
     }
     state.info = info;
@@ -491,6 +577,7 @@ function loadSentence(idx, autoplay){
     el.play.disabled = false;
     setStatus('');
     renderSentence();
+    updateListenBtns();
     if(autoplay && state.active) playAudio(); else { state.active=false; updatePlayBtn(); }
   });
   // 次の文を先に確認しておく
@@ -535,6 +622,8 @@ function pauseAudio(){
   updatePlayBtn();
 }
 function stopAll(){
+  closeWordSheet(true);
+  endClip(false);
   state.loadToken++;
   state.active = false;
   clearGap();
@@ -572,24 +661,284 @@ function updateHighlight(){
   if(audio.ended){ setHighlight(-1); return; }
   setHighlight(currentWordIndex(audio.currentTime));
 }
-function tick(){ updateHighlight(); state.raf = requestAnimationFrame(tick); }
+function tick(){ checkClip(); updateHighlight(); state.raf = requestAnimationFrame(tick); }
 function startRaf(){ if(!state.raf) state.raf = requestAnimationFrame(tick); }
 function stopRaf(){ if(state.raf){ cancelAnimationFrame(state.raf); state.raf=0; } }
 
+/* ===== 辞書の参照 ===== */
+// いまの文の glossary tokens。表示語と件数・表記が一致するときだけ使う
+function glossTokens(){
+  if(!glossary || !state.passage) return null;
+  var list = glossary.tokens[state.passage.id];
+  var g = list && list[state.index];
+  var disp = state.disp;
+  if(!Array.isArray(g) || !disp || g.length!==disp.length) return null;
+  for(var i=0;i<g.length;i++){ if(!g[i] || String(g[i].w)!==String(disp[i])) return null; }
+  return g;
+}
+function phraseSize(ph){ return Array.isArray(ph.idx) && ph.idx.length ? ph.idx.length : (ph.to - ph.from + 1); }
+function phraseHas(ph, i){
+  if(Array.isArray(ph.idx) && ph.idx.length) return ph.idx.indexOf(i) >= 0;
+  return i >= ph.from && i <= ph.to;
+}
+// 語 i を含む熟語を1つ選ぶ: 語数が多い → 区間が狭い → from が小さい
+function findPhrase(i, count){
+  if(!glossary || !state.passage) return null;
+  var list = glossary.phrases && glossary.phrases[state.passage.id];
+  if(!Array.isArray(list)) return null;
+  var c = list.filter(function(ph){
+    return ph && ph.s===state.index && isFinite(ph.from) && isFinite(ph.to) &&
+      ph.from>=0 && ph.to<count && ph.from<=ph.to && phraseHas(ph, i);
+  });
+  c.sort(function(a,b){
+    return (phraseSize(b)-phraseSize(a)) || ((a.to-a.from)-(b.to-b.from)) || (a.from-b.from);
+  });
+  return c[0] || null;
+}
+// 見出し用: 末尾の句読点を外す（Mr. などの略語のピリオド、所有格の 's は残す）
+var ABBR = /^(mr|mrs|ms|dr|prof|jr|sr|st)\.$/i;
+function headWord(w){
+  w = String(w||'');
+  if(ABBR.test(w)) return w;
+  return w.replace(/^[“‘"(\[]+/, '').replace(/[.,!?;:”")\]…]+$/, '') || w;
+}
+function weblioLink(q, label){
+  var a = h('a','ext');
+  a.href = WEBLIO + encodeURIComponent(q);
+  a.target = '_blank'; a.rel = 'noopener';
+  a.appendChild(h('span', null, label));
+  a.appendChild(svgIcon('i-ext'));
+  a.setAttribute('aria-label', label + '（新しいタブで開きます）');
+  return a;
+}
+function defList(rows){
+  var dl = h('dl','gdl');
+  rows.forEach(function(r){
+    if(r[1]==null || String(r[1]).trim()==='') return;
+    var d = h('div'); d.appendChild(h('dt', null, r[0]));
+    var dd = h('dd', r[2]||null, String(r[1])); d.appendChild(dd); dl.appendChild(d);
+  });
+  return dl;
+}
+function listenBtn(kind, label){
+  var b = h('button','lbtn'); b.type='button'; b.dataset.kind = kind; b.dataset.label = label;
+  b.appendChild(svgIcon('i-sound')); b.appendChild(h('span', null, label));
+  b.addEventListener('click', function(){ onListen(kind); });
+  return b;
+}
+
+/* ===== 単語シート ===== */
 function onWordTap(ev){
-  var t = ev.target; if(!t || !t.dataset || t.dataset.i==null) return;
-  var words = state.info && state.info.words; if(!words) return;
-  var w = words[Number(t.dataset.i)]; if(!w) return;
-  try{ audio.currentTime = w.start; }catch(e){ return; }
-  setHighlight(Number(t.dataset.i));
+  var t = ev.target && ev.target.closest ? ev.target.closest('.w') : null;
+  if(!t || t.dataset.i==null) return;
+  var i = Number(t.dataset.i);
+  if(!state.disp || !(i>=0 && i<state.disp.length)) return;
+  // 再生中なら一時停止（位置は変えない）。文間の待ちも止める
+  endClip(true);
+  if(state.active || !audio.paused) pauseAudio();
+  closeSettings(true);
+  var ph = findPhrase(i, state.disp.length);
+  state.sel = { i:i, phrase:ph, from: ph ? ph.from : i, to: ph ? ph.to : i };
+  applyMarks();
+  renderWordSheet();
+  openWordSheet(t);
+}
+
+function renderWordSheet(){
+  var sel = state.sel; if(!sel) return;
+  var body = el.wBody; body.textContent = '';
+  var i = sel.i, disp = state.disp || [];
+  var raw = disp[i] || '';
+  var head = headWord(raw);
+  var g = glossTokens();
+  var tok = g ? g[i] : null;
+  // 辞書の読み込み後に熟語が決まることがあるので、ここで取り直す
+  var ph = g ? findPhrase(i, disp.length) : null;
+  if((ph ? ph.from : i)!==sel.from || (ph ? ph.to : i)!==sel.to || ph!==sel.phrase){
+    sel.phrase = ph; sel.from = ph ? ph.from : i; sel.to = ph ? ph.to : i; applyMarks();
+  }
+  el.wTitle.textContent = ph ? '熟語と単語' : '単語';
+
+  // 熟語（先）
+  if(ph){
+    var s1 = h('section','gsec'); s1.lang='ja';
+    s1.appendChild(h('span','gkind','熟語'));
+    var hd = h('p','ghead', ph.text); hd.lang='en'; s1.appendChild(hd);
+    s1.appendChild(defList([['訳', ph.ja], ['この文での意味', ph.ctx], ['メモ', ph.note, 'gnote']]));
+    var a1 = h('div','gact');
+    a1.appendChild(listenBtn('phrase','この熟語を聞く'));
+    a1.appendChild(weblioLink(String(ph.text||'').replace(/\s*(\.\.\.|…)\s*/g,' ').trim(), 'Weblioで熟語を調べる'));
+    s1.appendChild(a1);
+    body.appendChild(s1);
+  }
+
+  // 単語
+  var s2 = h('section','gsec'); s2.lang='ja';
+  s2.appendChild(h('span','gkind','単語'));
+  var wh = h('p','ghead', head); wh.lang='en'; s2.appendChild(wh);
+  var lemmaKey = tok && tok.lemma ? String(tok.lemma) : head.toLowerCase();
+  var lem = (tok && glossary && glossary.lemmas[lemmaKey]) || null;
+  if(tok){
+    if(lem && (lem.ipa || lem.pos)){
+      var sub = h('div','gsub');
+      if(lem.ipa){ var ipa = h('span','gipa', lem.ipa); ipa.setAttribute('aria-label','発音記号 '+lem.ipa); sub.appendChild(ipa); }
+      if(lem.pos) sub.appendChild(h('span','gpos', lem.pos));
+      s2.appendChild(sub);
+    }
+    var rows = [['この文での意味', tok.ctx], ['主な意味', lem && lem.ja]];
+    if(lemmaKey && lemmaKey.toLowerCase()!==head.toLowerCase()) rows.push(['見出し語', lemmaKey]);
+    rows.push(['メモ', tok.note, 'gnote']);
+    s2.appendChild(defList(rows));
+  } else if(glossaryState==='loading'){
+    s2.appendChild(h('p','gmsg','解説を読み込んでいます'));
+  } else {
+    s2.appendChild(h('p','gmsg', MSG_NO_GLOSS));
+  }
+  var a2 = h('div','gact');
+  a2.appendChild(listenBtn('word','この単語を聞く'));
+  if(lemmaKey) a2.appendChild(weblioLink(lemmaKey, 'Weblioで調べる'));
+  s2.appendChild(a2);
+  body.appendChild(s2);
+
+  var na = h('p','gmsg warn', MSG_NO_AUDIO); na.id = 'wNoAudio'; na.hidden = true;
+  body.appendChild(na);
+  updateListenBtns();
+}
+
+// 聞くボタンの状態: 音声が無い文では押せない＋案内。クリップ再生中は「止める」
+function updateListenBtns(){
+  if(el.wOverlay.hidden) return;
+  var has = !!(state.info && state.info.words && state.disp && state.info.words.length===state.disp.length);
+  var btns = el.wBody.querySelectorAll('.lbtn');
+  Array.prototype.forEach.call(btns, function(b){
+    var playing = !!(state.clip && state.clip.kind===b.dataset.kind);
+    b.disabled = !has;
+    b.firstElementChild.firstElementChild.setAttribute('href', playing ? '#i-stop' : '#i-sound');
+    b.lastElementChild.textContent = playing ? '止める' : b.dataset.label;
+    b.setAttribute('aria-label', playing ? '再生を止める' : b.dataset.label);
+  });
+  var na = document.getElementById('wNoAudio');
+  if(na) na.hidden = has || state.checking;
+}
+
+var wLastFocus = null;
+function openWordSheet(from){
+  wLastFocus = from || document.activeElement;
+  document.body.classList.add('wopen');
+  el.wOverlay.hidden = false;
+  el.wSheet.scrollTop = 0;
+  updateListenBtns();
+  try{ el.wClose.focus({preventScroll:true}); }catch(e){ el.wClose.focus(); }
+  revealSelection();
+}
+// 選んだ語・熟語が、ヘッダーとシートの間に見えるようにページをスクロールする
+function revealSelection(){
+  var sel = state.sel; if(!sel) return;
+  var a = state.wordEls[sel.from], b = state.wordEls[sel.to]; if(!a || !b) return;
+  var top = a.getBoundingClientRect().top, bottom = b.getBoundingClientRect().bottom;
+  var hdr = document.querySelector('.hdr').getBoundingClientRect().bottom + 8;
+  var limit = el.wSheet.getBoundingClientRect().top - 12;
+  if(top >= hdr && bottom <= limit) return;
+  var d = bottom - limit;
+  if(top - d < hdr) d = top - hdr;
+  window.scrollBy(0, d);
+}
+function closeWordSheet(silent){
+  var wasOpen = !el.wOverlay.hidden;
+  endClip(!silent);
+  el.wOverlay.hidden = true;
+  document.body.classList.remove('wopen');
+  state.sel = null;
+  applyMarks();
+  if(wasOpen && !silent && wLastFocus && wLastFocus.isConnected && wLastFocus.focus){
+    try{ wLastFocus.focus({preventScroll:true}); }catch(e){}
+  }
+  wLastFocus = null;
+}
+
+// 英文上の印（選択語・熟語の区間・クリップ区間）。再生ハイライト .hl とは別クラス
+function applyMarks(){
+  var sel = state.sel, clip = state.clip;
+  state.wordEls.forEach(function(e, k){
+    var inPh = !!(sel && sel.phrase && k>=sel.from && k<=sel.to);
+    var inClip = !!(clip && k>=clip.from && k<=clip.to);
+    e.classList.toggle('ph', inPh);
+    e.classList.toggle('sel', !!(sel && k===sel.i));
+    e.classList.toggle('clip', inClip);
+  });
+  state.spaceEls.forEach(function(e, k){
+    if(!e) return;
+    e.classList.toggle('ph', !!(sel && sel.phrase && k>sel.from && k<=sel.to));
+    e.classList.toggle('clip', !!(clip && k>clip.from && k<=clip.to));
+  });
+}
+
+/* ===== クリップ再生（単語・熟語だけ） ===== */
+function onListen(kind){
+  var sel = state.sel; if(!sel) return;
+  if(state.clip && state.clip.kind===kind){ endClip(true); return; }
+  if(kind==='phrase' && sel.phrase) playClip(kind, sel.phrase.from, sel.phrase.to);
+  else playClip('word', sel.i, sel.i);
+}
+function playClip(kind, from, to){
+  var words = state.info && state.info.words;
+  if(!words || !state.disp || words.length!==state.disp.length || !words[from] || !words[to]) return;
+  var s = words[from].start, e = words[to].end;
+  if(!(e > s)) e = s + 0.3;
+  // すでにクリップ中なら、最初のクリップ前の位置を引き継ぐ
+  var restore = state.clip ? state.clip.restore : (audio.ended ? 0 : (audio.currentTime || 0));
+  if(state.clip) clearTimeout(state.clip.timer);
+  state.active = false; clearGap();
+  var c = { kind:kind, start:s, end:e, from:from, to:to, restore:restore, started:false, timer:0 };
+  state.clip = c;
+  // 念のための打ち切り（シークできない環境で終わらなくならないように）
+  c.timer = setTimeout(function(){ if(state.clip===c) endClip(true); }, ((e - s) / (settings.rate||1)) * 1000 + 5000);
+  applyRate();
+  try{ audio.currentTime = s; }catch(err){}
+  applyMarks(); updatePlayBtn(); updateListenBtns();
+  var pr;
+  try{ pr = audio.play(); }catch(err){ clipFail(c, err); return; }
+  if(pr && typeof pr.catch==='function') pr.catch(function(err){ clipFail(c, err); });
+  startRaf();
+}
+function clipFail(c, err){
+  if(state.clip!==c) return;
+  if(err && err.name==='AbortError') return;
+  endClip(true);
+  setStatus(err && err.name==='NotAllowedError' ? 'もう一度ボタンを押してください' : '音声を再生できませんでした', true);
+}
+function checkClip(){
+  var c = state.clip; if(!c) return;
+  var t = audio.currentTime;
+  if(!c.started){
+    // シークが反映されるまでは終了判定しない
+    if(t >= c.start - 0.15 && t < c.end) c.started = true; else return;
+  }
+  if(t >= c.end - 0.01) endClip(true);
+}
+// クリップを終える。restore=true なら開始前の位置に戻して一時停止
+function endClip(restore){
+  var c = state.clip; if(!c) return;
+  state.clip = null;
+  clearTimeout(c.timer);
+  try{ audio.pause(); }catch(e){}
+  if(restore && state.info){ try{ audio.currentTime = c.restore; }catch(e){} }
+  applyMarks(); updatePlayBtn(); updateListenBtns(); updateHighlight();
 }
 
 /* ===== audio イベント ===== */
 audio.addEventListener('play', startRaf);
-audio.addEventListener('pause', function(){ stopRaf(); updateHighlight(); });
-audio.addEventListener('timeupdate', updateHighlight);
+audio.addEventListener('pause', function(){
+  // クリップ中に外部から止められた（イヤホンを外した等）ときは、クリップを終えて元の位置へ
+  if(state.clip && state.clip.started){ endClip(true); }
+  if(!state.clip) stopRaf();
+  updateHighlight();
+});
+audio.addEventListener('timeupdate', function(){ checkClip(); updateHighlight(); });
 audio.addEventListener('loadedmetadata', applyRate);
 audio.addEventListener('ended', function(){
+  // クリップ再生中（最後の語の end が音声の長さと同じとき）は、リピート・連続再生を走らせない
+  if(state.clip){ endClip(true); return; }
   stopRaf(); setHighlight(-1);
   if(!state.active) { updatePlayBtn(); return; }
   var p = state.passage;
@@ -604,6 +953,7 @@ audio.addEventListener('ended', function(){
 audio.addEventListener('error', function(){
   // src を外したときのエラーは無視する
   if(!audio.getAttribute('src') || !state.info) return;
+  endClip(false);
   var p = state.passage;
   if(p) audioCache.set(p.id+'/'+state.index, Promise.resolve(null));
   state.info = null; state.active = false;
@@ -611,11 +961,13 @@ audio.addEventListener('error', function(){
   updatePlayBtn();
   setStatus(MSG_NO_AUDIO, true);
   renderSentence();
+  updateListenBtns();
 });
 
 /* ===== 操作 ===== */
 el.play.addEventListener('click', function(){
   if(el.play.disabled) return;
+  if(state.clip){ endClip(true); closeWordSheet(); }
   if(state.active) pauseAudio(); else playAudio();
 });
 el.prev.addEventListener('click', function(){ if(state.index>0) loadSentence(state.index-1, state.active); });
@@ -664,20 +1016,35 @@ bindToggle(el.optCont, 'continuous', false);
 
 var lastFocus = null;
 function openSettings(){
+  closeWordSheet(true);
   syncSettingsUI();
   lastFocus = document.activeElement;
   el.overlay.hidden = false;
   el.close.focus();
 }
-function closeSettings(){
+function closeSettings(silent){
+  if(el.overlay.hidden) return;
   el.overlay.hidden = true;
-  if(lastFocus && lastFocus.focus) lastFocus.focus();
+  if(!silent && lastFocus && lastFocus.focus) lastFocus.focus();
 }
 el.gear.addEventListener('click', openSettings);
-el.close.addEventListener('click', closeSettings);
+el.close.addEventListener('click', function(){ closeSettings(); });
+el.wClose.addEventListener('click', function(){ closeWordSheet(); });
+el.wOverlay.addEventListener('click', function(e){
+  if(e.target!==el.wOverlay) return;
+  // 背景越しに見えている別の語をタップしたら、その語に切り替える。それ以外は閉じる
+  var under = document.elementsFromPoint ? document.elementsFromPoint(e.clientX, e.clientY) : [];
+  for(var k=0;k<under.length;k++){
+    var w = under[k];
+    if(w.classList && w.classList.contains('w') && w.closest('.en')){ onWordTap({ target:w }); return; }
+  }
+  closeWordSheet();
+});
 el.overlay.addEventListener('click', function(e){ if(e.target===el.overlay) closeSettings(); });
 document.addEventListener('keydown', function(e){
-  if(e.key==='Escape' && !el.overlay.hidden) closeSettings();
+  if(e.key!=='Escape') return;
+  if(!el.wOverlay.hidden) closeWordSheet();
+  else if(!el.overlay.hidden) closeSettings();
 });
 el.ver.textContent = APP_VERSION;
 
@@ -696,6 +1063,7 @@ function init(){
   applyRate();
   el.main.textContent='';
   el.main.appendChild(h('p','lead','読み込み中'));
+  if(glossaryState!=='ok') loadGlossary();
   loadPassages().then(route).catch(showLoadError);
 }
 init();

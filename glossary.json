@@ -1,0 +1,7033 @@
+{
+  "lemmas": {
+    "a": {
+      "pos": "冠詞",
+      "ja": "1つの、ある（不定冠詞）",
+      "ipa": "/ə/"
+    },
+    "able": {
+      "pos": "形容詞",
+      "ja": "できる、可能な",
+      "ipa": "/ˈeɪbəl/"
+    },
+    "about": {
+      "pos": "前置詞",
+      "ja": "～について、およそ",
+      "ipa": "/əˈbaʊt/"
+    },
+    "additional": {
+      "pos": "形容詞",
+      "ja": "追加の、さらなる",
+      "ipa": "/əˈdɪʃənəl/"
+    },
+    "affect": {
+      "pos": "動詞",
+      "ja": "影響する",
+      "ipa": "/əˈfɛkt/"
+    },
+    "after": {
+      "pos": "前置詞",
+      "ja": "～のあとで",
+      "ipa": "/ˈæftər/"
+    },
+    "afternoon": {
+      "pos": "名詞",
+      "ja": "午後",
+      "ipa": "/ˌæftərˈnun/"
+    },
+    "again": {
+      "pos": "副詞",
+      "ja": "再び、重ねて",
+      "ipa": "/əˈɡɛn/"
+    },
+    "all": {
+      "pos": "代名詞",
+      "ja": "すべて、どれも",
+      "ipa": "/ɔl/"
+    },
+    "also": {
+      "pos": "副詞",
+      "ja": "～もまた、さらに",
+      "ipa": "/ˈɔlsoʊ/"
+    },
+    "an": {
+      "pos": "冠詞",
+      "ja": "1つの、ある（不定冠詞、母音の前）",
+      "ipa": "/ən/"
+    },
+    "and": {
+      "pos": "接続詞",
+      "ja": "そして、～と",
+      "ipa": "/ənd/"
+    },
+    "any": {
+      "pos": "限定詞",
+      "ja": "何かの、いくらかの、どんな～でも",
+      "ipa": "/ˈɛni/"
+    },
+    "anyone": {
+      "pos": "代名詞",
+      "ja": "だれでも、だれか",
+      "ipa": "/ˈɛniˌwʌn/"
+    },
+    "architect": {
+      "pos": "名詞",
+      "ja": "建築家",
+      "ipa": "/ˈɑrkɪtɛkt/"
+    },
+    "architectural": {
+      "pos": "形容詞",
+      "ja": "建築の、建築的な",
+      "ipa": "/ˌɑrkɪˈtɛktʃərəl/"
+    },
+    "architecture": {
+      "pos": "名詞",
+      "ja": "建築、建築学",
+      "ipa": "/ˈɑrkɪˌtɛktʃər/"
+    },
+    "article": {
+      "pos": "名詞",
+      "ja": "記事、論文",
+      "ipa": "/ˈɑrtɪkəl/"
+    },
+    "as": {
+      "pos": "前置詞",
+      "ja": "～として、～のように",
+      "ipa": "/æz/"
+    },
+    "at": {
+      "pos": "前置詞",
+      "ja": "～で、～に（場所・時刻・所属）",
+      "ipa": "/æt/"
+    },
+    "base": {
+      "pos": "名詞",
+      "ja": "基礎、基部、ベース",
+      "ipa": "/beɪs/"
+    },
+    "be": {
+      "pos": "動詞",
+      "ja": "～である、いる（be動詞）",
+      "ipa": "/bi/"
+    },
+    "because": {
+      "pos": "接続詞",
+      "ja": "なぜなら、～ので",
+      "ipa": "/bɪˈkɔz/"
+    },
+    "before": {
+      "pos": "前置詞",
+      "ja": "～の前に",
+      "ipa": "/bɪˈfɔr/"
+    },
+    "behave": {
+      "pos": "動詞",
+      "ja": "挙動する、振る舞う",
+      "ipa": "/bɪˈheɪv/"
+    },
+    "beyond": {
+      "pos": "前置詞",
+      "ja": "～を超えて、～以上に",
+      "ipa": "/bɪˈɑnd/"
+    },
+    "bookstore": {
+      "pos": "名詞",
+      "ja": "本屋、書店",
+      "ipa": "/ˈbʊkˌstɔr/"
+    },
+    "both": {
+      "pos": "限定詞",
+      "ja": "両方の、どちらも",
+      "ipa": "/boʊθ/"
+    },
+    "braced": {
+      "pos": "形容詞",
+      "ja": "ブレース付きの、筋かいのある",
+      "ipa": "/breɪst/"
+    },
+    "bring": {
+      "pos": "動詞",
+      "ja": "持ってくる、持っていく",
+      "ipa": "/brɪŋ/"
+    },
+    "building": {
+      "pos": "名詞",
+      "ja": "建物、ビル",
+      "ipa": "/ˈbɪldɪŋ/"
+    },
+    "busy": {
+      "pos": "形容詞",
+      "ja": "忙しい",
+      "ipa": "/ˈbɪzi/"
+    },
+    "but": {
+      "pos": "接続詞",
+      "ja": "しかし、～だが",
+      "ipa": "/bʌt/"
+    },
+    "buy": {
+      "pos": "動詞",
+      "ja": "買う",
+      "ipa": "/baɪ/"
+    },
+    "cafe": {
+      "pos": "名詞",
+      "ja": "カフェ、喫茶店",
+      "ipa": "/kæˈfeɪ/"
+    },
+    "can": {
+      "pos": "助動詞",
+      "ja": "～できる、～してもよい",
+      "ipa": "/kæn/"
+    },
+    "carbon": {
+      "pos": "名詞",
+      "ja": "炭素",
+      "ipa": "/ˈkɑrbən/"
+    },
+    "case": {
+      "pos": "名詞",
+      "ja": "事例、場合、ケース",
+      "ipa": "/keɪs/"
+    },
+    "central": {
+      "pos": "形容詞",
+      "ja": "中心的な、都心の",
+      "ipa": "/ˈsɛntrəl/"
+    },
+    "chance": {
+      "pos": "名詞",
+      "ja": "機会、チャンス",
+      "ipa": "/tʃæns/"
+    },
+    "choice": {
+      "pos": "名詞",
+      "ja": "選択、選定、選択肢",
+      "ipa": "/tʃɔɪs/"
+    },
+    "city": {
+      "pos": "名詞",
+      "ja": "市、都市",
+      "ipa": "/ˈsɪti/"
+    },
+    "closely": {
+      "pos": "副詞",
+      "ja": "密接に、近く",
+      "ipa": "/ˈkloʊsli/"
+    },
+    "code": {
+      "pos": "名詞",
+      "ja": "法規、基準、規定",
+      "ipa": "/koʊd/"
+    },
+    "coffee": {
+      "pos": "名詞",
+      "ja": "コーヒー",
+      "ipa": "/ˈkɔfi/"
+    },
+    "collapse": {
+      "pos": "動詞",
+      "ja": "倒壊する、崩壊する",
+      "ipa": "/kəˈlæps/"
+    },
+    "come": {
+      "pos": "動詞",
+      "ja": "来る",
+      "ipa": "/kʌm/"
+    },
+    "common": {
+      "pos": "形容詞",
+      "ja": "よくある、一般的な、共通の",
+      "ipa": "/ˈkɑmən/"
+    },
+    "compare": {
+      "pos": "動詞",
+      "ja": "比較する",
+      "ipa": "/kəmˈpɛr/"
+    },
+    "complex": {
+      "pos": "形容詞",
+      "ja": "複雑な、入り組んだ",
+      "ipa": "/kəmˈplɛks/"
+    },
+    "concrete": {
+      "pos": "名詞",
+      "ja": "コンクリート",
+      "ipa": "/ˈkɑnkrit/"
+    },
+    "connection": {
+      "pos": "名詞",
+      "ja": "接合、接合部、つながり",
+      "ipa": "/kəˈnɛkʃən/"
+    },
+    "consideration": {
+      "pos": "名詞",
+      "ja": "配慮、検討、考慮",
+      "ipa": "/kənˌsɪdəˈreɪʃən/"
+    },
+    "construction": {
+      "pos": "名詞",
+      "ja": "建設、工事、施工",
+      "ipa": "/kənˈstrʌkʃən/"
+    },
+    "consultant": {
+      "pos": "名詞",
+      "ja": "コンサルタント、顧問",
+      "ipa": "/kənˈsʌltənt/"
+    },
+    "contain": {
+      "pos": "動詞",
+      "ja": "含む、入っている",
+      "ipa": "/kənˈteɪn/"
+    },
+    "continue": {
+      "pos": "動詞",
+      "ja": "続ける、継続する",
+      "ipa": "/kənˈtɪnju/"
+    },
+    "contribute": {
+      "pos": "動詞",
+      "ja": "貢献する、寄与する",
+      "ipa": "/kənˈtrɪbjut/"
+    },
+    "conversation": {
+      "pos": "名詞",
+      "ja": "会話、話し合い",
+      "ipa": "/ˌkɑnvərˈseɪʃən/"
+    },
+    "core": {
+      "pos": "名詞",
+      "ja": "コア（建物中央の耐力壁・階段まわり）",
+      "ipa": "/kɔr/"
+    },
+    "could": {
+      "pos": "助動詞",
+      "ja": "～できるだろう、～してもよい（can の過去・丁寧）",
+      "ipa": "/kʊd/"
+    },
+    "daily": {
+      "pos": "形容詞",
+      "ja": "毎日の、日常の",
+      "ipa": "/ˈdeɪli/"
+    },
+    "damage": {
+      "pos": "名詞",
+      "ja": "被害、損傷",
+      "ipa": "/ˈdæmɪdʒ/"
+    },
+    "damping": {
+      "pos": "名詞",
+      "ja": "制振、減衰",
+      "ipa": "/ˈdæmpɪŋ/"
+    },
+    "data": {
+      "pos": "名詞",
+      "ja": "データ、資料",
+      "ipa": "/ˈdætə/"
+    },
+    "dear": {
+      "pos": "形容詞",
+      "ja": "拝啓（手紙の書き出し）",
+      "ipa": "/dɪr/"
+    },
+    "decade": {
+      "pos": "名詞",
+      "ja": "10年、10年間",
+      "ipa": "/ˈdɛkeɪd/"
+    },
+    "decision": {
+      "pos": "名詞",
+      "ja": "判断、決定",
+      "ipa": "/dɪˈsɪʒən/"
+    },
+    "dense": {
+      "pos": "形容詞",
+      "ja": "密度の高い、密な",
+      "ipa": "/dɛns/"
+    },
+    "department": {
+      "pos": "名詞",
+      "ja": "学科、学部、部門",
+      "ipa": "/dɪˈpɑrtmənt/"
+    },
+    "describe": {
+      "pos": "動詞",
+      "ja": "説明する、述べる",
+      "ipa": "/dɪˈskraɪb/"
+    },
+    "design": {
+      "pos": "名詞",
+      "ja": "設計、意匠、デザイン",
+      "ipa": "/dɪˈzaɪn/"
+    },
+    "developer": {
+      "pos": "名詞",
+      "ja": "デベロッパー、開発事業者",
+      "ipa": "/dɪˈvɛləpər/"
+    },
+    "dinner": {
+      "pos": "名詞",
+      "ja": "夕食、ディナー",
+      "ipa": "/ˈdɪnər/"
+    },
+    "discuss": {
+      "pos": "動詞",
+      "ja": "話し合う、議論する",
+      "ipa": "/dɪˈskʌs/"
+    },
+    "discussion": {
+      "pos": "名詞",
+      "ja": "議論、話し合い",
+      "ipa": "/dɪˈskʌʃən/"
+    },
+    "document": {
+      "pos": "名詞",
+      "ja": "書類、文書",
+      "ipa": "/ˈdɑkjəmənt/"
+    },
+    "down": {
+      "pos": "副詞",
+      "ja": "下へ、～の方へ",
+      "ipa": "/daʊn/"
+    },
+    "durability": {
+      "pos": "名詞",
+      "ja": "耐久性",
+      "ipa": "/ˌdʊrəˈbɪləti/"
+    },
+    "during": {
+      "pos": "前置詞",
+      "ja": "～の間に、～中に",
+      "ipa": "/ˈdʊrɪŋ/"
+    },
+    "early": {
+      "pos": "形容詞",
+      "ja": "早い、初期の",
+      "ipa": "/ˈɜrli/"
+    },
+    "earthquake": {
+      "pos": "名詞",
+      "ja": "地震",
+      "ipa": "/ˈɜrθkweɪk/"
+    },
+    "earthquake-prone": {
+      "pos": "形容詞",
+      "ja": "地震が多い、地震が起きやすい",
+      "ipa": "/ˈɜrθkweɪk ˌproʊn/"
+    },
+    "economical": {
+      "pos": "形容詞",
+      "ja": "経済的な、費用対効果の良い",
+      "ipa": "/ˌɛkəˈnɑmɪkəl/"
+    },
+    "effort": {
+      "pos": "名詞",
+      "ja": "取り組み、努力",
+      "ipa": "/ˈɛfərt/"
+    },
+    "eight-story": {
+      "pos": "形容詞",
+      "ja": "8階建ての",
+      "ipa": "/ˈeɪt ˌstɔri/"
+    },
+    "emission": {
+      "pos": "名詞",
+      "ja": "排出、排出量",
+      "ipa": "/ɪˈmɪʃən/"
+    },
+    "engineer": {
+      "pos": "名詞",
+      "ja": "エンジニア、技術者",
+      "ipa": "/ˌɛndʒəˈnɪr/"
+    },
+    "engineering": {
+      "pos": "名詞",
+      "ja": "工学、エンジニアリング",
+      "ipa": "/ˌɛndʒəˈnɪrɪŋ/"
+    },
+    "enjoy": {
+      "pos": "動詞",
+      "ja": "楽しむ、～してよかったと思う",
+      "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "enough": {
+      "pos": "形容詞",
+      "ja": "十分な",
+      "ipa": "/ɪˈnʌf/"
+    },
+    "especially": {
+      "pos": "副詞",
+      "ja": "特に、とりわけ",
+      "ipa": "/ɪˈspɛʃəli/"
+    },
+    "essential": {
+      "pos": "形容詞",
+      "ja": "不可欠な、本質的な",
+      "ipa": "/ɪˈsɛnʃəl/"
+    },
+    "evening": {
+      "pos": "名詞",
+      "ja": "夕方、晩",
+      "ipa": "/ˈivnɪŋ/"
+    },
+    "exam": {
+      "pos": "名詞",
+      "ja": "試験、テスト",
+      "ipa": "/ɪɡˈzæm/"
+    },
+    "examine": {
+      "pos": "動詞",
+      "ja": "調べる、検討する",
+      "ipa": "/ɪɡˈzæmɪn/"
+    },
+    "experience": {
+      "pos": "名詞",
+      "ja": "経験、体験",
+      "ipa": "/ɪkˈspɪriəns/"
+    },
+    "extra": {
+      "pos": "形容詞",
+      "ja": "予備の、追加の",
+      "ipa": "/ˈɛkstrə/"
+    },
+    "few": {
+      "pos": "限定詞",
+      "ja": "いくつかの、少しの",
+      "ipa": "/fju/"
+    },
+    "fine": {
+      "pos": "形容詞",
+      "ja": "よい、問題ない、だいじょうぶ",
+      "ipa": "/faɪn/"
+    },
+    "finish": {
+      "pos": "動詞",
+      "ja": "終える、終わる",
+      "ipa": "/ˈfɪnɪʃ/"
+    },
+    "fire": {
+      "pos": "名詞",
+      "ja": "火、火災",
+      "ipa": "/faɪr/"
+    },
+    "floor": {
+      "pos": "名詞",
+      "ja": "階、床",
+      "ipa": "/flɔr/"
+    },
+    "focus": {
+      "pos": "動詞",
+      "ja": "焦点を当てる、集中する",
+      "ipa": "/ˈfoʊkəs/"
+    },
+    "footprint": {
+      "pos": "名詞",
+      "ja": "足跡、フットプリント（影響の大きさ）",
+      "ipa": "/ˈfʊtˌprɪnt/"
+    },
+    "for": {
+      "pos": "前置詞",
+      "ja": "～のために、～にとって、～の間",
+      "ipa": "/fɔr/"
+    },
+    "force": {
+      "pos": "名詞",
+      "ja": "力、外力",
+      "ipa": "/fɔrs/"
+    },
+    "forward": {
+      "pos": "副詞",
+      "ja": "前へ、先へ",
+      "ipa": "/ˈfɔrwərd/"
+    },
+    "fourth-year": {
+      "pos": "形容詞",
+      "ja": "4年目の、4回生の",
+      "ipa": "/ˈfɔrθ ˌjɪr/"
+    },
+    "frame": {
+      "pos": "名詞",
+      "ja": "フレーム、骨組",
+      "ipa": "/freɪm/"
+    },
+    "from": {
+      "pos": "前置詞",
+      "ja": "～から",
+      "ipa": "/frʌm/"
+    },
+    "glad": {
+      "pos": "形容詞",
+      "ja": "うれしい、喜んで",
+      "ipa": "/ɡlæd/"
+    },
+    "glued": {
+      "pos": "形容詞",
+      "ja": "接着された、張り合わせた",
+      "ipa": "/ɡlud/"
+    },
+    "go": {
+      "pos": "動詞",
+      "ja": "行く、進む",
+      "ipa": "/ɡoʊ/"
+    },
+    "good": {
+      "pos": "形容詞",
+      "ja": "良い、おいしい",
+      "ipa": "/ɡʊd/"
+    },
+    "graduate": {
+      "pos": "形容詞",
+      "ja": "大学院の、卒業した",
+      "ipa": "/ˈɡrædʒuət/"
+    },
+    "graduation": {
+      "pos": "名詞",
+      "ja": "卒業",
+      "ipa": "/ˌɡrædʒuˈeɪʃən/"
+    },
+    "grateful": {
+      "pos": "形容詞",
+      "ja": "感謝している、ありがたく思う",
+      "ipa": "/ˈɡreɪtfəl/"
+    },
+    "group": {
+      "pos": "名詞",
+      "ja": "団体、グループ",
+      "ipa": "/ɡrup/"
+    },
+    "handout": {
+      "pos": "名詞",
+      "ja": "配布資料、プリント",
+      "ipa": "/ˈhændˌaʊt/"
+    },
+    "have": {
+      "pos": "動詞",
+      "ja": "持っている、～してしまっている（完了）",
+      "ipa": "/hæv/"
+    },
+    "hear": {
+      "pos": "動詞",
+      "ja": "聞く、聞こえる",
+      "ipa": "/hɪr/"
+    },
+    "height": {
+      "pos": "名詞",
+      "ja": "高さ、高さ制限の「高さ」",
+      "ipa": "/haɪt/"
+    },
+    "help": {
+      "pos": "動詞",
+      "ja": "助ける、役立つ",
+      "ipa": "/hɛlp/"
+    },
+    "here": {
+      "pos": "副詞",
+      "ja": "ここで、ここに",
+      "ipa": "/hɪr/"
+    },
+    "highly": {
+      "pos": "副詞",
+      "ja": "非常に、大いに",
+      "ipa": "/ˈhaɪli/"
+    },
+    "hope": {
+      "pos": "動詞",
+      "ja": "望む、～したいと思う",
+      "ipa": "/hoʊp/"
+    },
+    "house": {
+      "pos": "名詞",
+      "ja": "家、ハウス",
+      "ipa": "/haʊs/"
+    },
+    "housing": {
+      "pos": "名詞",
+      "ja": "住宅、住宅供給",
+      "ipa": "/ˈhaʊzɪŋ/"
+    },
+    "how": {
+      "pos": "副詞",
+      "ja": "どのように、どう",
+      "ipa": "/haʊ/"
+    },
+    "however": {
+      "pos": "副詞",
+      "ja": "しかし、一方で",
+      "ipa": "/haʊˈɛvər/"
+    },
+    "hybrid": {
+      "pos": "形容詞",
+      "ja": "ハイブリッドの、複合の",
+      "ipa": "/ˈhaɪbrɪd/"
+    },
+    "i": {
+      "pos": "代名詞",
+      "ja": "私は、私が",
+      "ipa": "/aɪ/"
+    },
+    "idea": {
+      "pos": "名詞",
+      "ja": "考え、アイデア",
+      "ipa": "/aɪˈdiə/"
+    },
+    "if": {
+      "pos": "接続詞",
+      "ja": "もし～なら、～かどうか",
+      "ipa": "/ɪf/"
+    },
+    "in": {
+      "pos": "前置詞",
+      "ja": "～で、～に、～において",
+      "ipa": "/ɪn/"
+    },
+    "industry": {
+      "pos": "名詞",
+      "ja": "業界、産業",
+      "ipa": "/ˈɪndəstri/"
+    },
+    "interested": {
+      "pos": "形容詞",
+      "ja": "興味がある",
+      "ipa": "/ˈɪntrəstɪd/"
+    },
+    "intern": {
+      "pos": "名詞",
+      "ja": "インターン、実習生",
+      "ipa": "/ˈɪntɜrn/"
+    },
+    "interview": {
+      "pos": "名詞",
+      "ja": "面接、インタビュー",
+      "ipa": "/ˈɪntərvju/"
+    },
+    "isolation": {
+      "pos": "名詞",
+      "ja": "免震、分離、孤立",
+      "ipa": "/ˌaɪsəˈleɪʃən/"
+    },
+    "it": {
+      "pos": "代名詞",
+      "ja": "それ、それは",
+      "ipa": "/ɪt/"
+    },
+    "japan": {
+      "pos": "固有名詞",
+      "ja": "日本",
+      "ipa": "/dʒəˈpæn/"
+    },
+    "know": {
+      "pos": "動詞",
+      "ja": "知る、分かる、知らせる",
+      "ipa": "/noʊ/"
+    },
+    "kyoto": {
+      "pos": "固有名詞",
+      "ja": "京都",
+      "ipa": "/ˈkjoʊtoʊ/"
+    },
+    "laminated": {
+      "pos": "形容詞",
+      "ja": "集成された、積層された",
+      "ipa": "/ˈlæməˌneɪtɪd/"
+    },
+    "lateral": {
+      "pos": "形容詞",
+      "ja": "水平の、横方向の",
+      "ipa": "/ˈlætərəl/"
+    },
+    "latest": {
+      "pos": "形容詞",
+      "ja": "最新の",
+      "ipa": "/ˈleɪtɪst/"
+    },
+    "learn": {
+      "pos": "動詞",
+      "ja": "学ぶ、知る",
+      "ipa": "/lɜrn/"
+    },
+    "lecture": {
+      "pos": "名詞",
+      "ja": "講義、授業",
+      "ipa": "/ˈlɛktʃər/"
+    },
+    "let": {
+      "pos": "動詞",
+      "ja": "～させる、許す",
+      "ipa": "/lɛt/"
+    },
+    "light": {
+      "pos": "形容詞",
+      "ja": "軽い",
+      "ipa": "/laɪt/"
+    },
+    "like": {
+      "pos": "動詞",
+      "ja": "好む、したい",
+      "ipa": "/laɪk/"
+    },
+    "load": {
+      "pos": "名詞",
+      "ja": "荷重、負荷",
+      "ipa": "/loʊd/"
+    },
+    "lobby": {
+      "pos": "名詞",
+      "ja": "ロビー、玄関ホール",
+      "ipa": "/ˈlɑbi/"
+    },
+    "long-term": {
+      "pos": "形容詞",
+      "ja": "長期的な、長期の",
+      "ipa": "/ˈlɔŋ ˌtɜrm/"
+    },
+    "look": {
+      "pos": "動詞",
+      "ja": "見る、取り上げる、様子である",
+      "ipa": "/lʊk/"
+    },
+    "low-rise": {
+      "pos": "形容詞",
+      "ja": "低層の",
+      "ipa": "/ˈloʊ ˌraɪz/"
+    },
+    "lower": {
+      "pos": "形容詞",
+      "ja": "下の、下部の、より低い",
+      "ipa": "/ˈloʊər/"
+    },
+    "major": {
+      "pos": "形容詞",
+      "ja": "主要な、大きな",
+      "ipa": "/ˈmeɪdʒər/"
+    },
+    "many": {
+      "pos": "限定詞",
+      "ja": "多くの",
+      "ipa": "/ˈmɛni/"
+    },
+    "material": {
+      "pos": "名詞",
+      "ja": "材料、素材",
+      "ipa": "/məˈtɪriəl/"
+    },
+    "matsumoto": {
+      "pos": "固有名詞",
+      "ja": "松本（姓）",
+      "ipa": "/ˌmɑtsuˈmoʊtoʊ/"
+    },
+    "me": {
+      "pos": "代名詞",
+      "ja": "私を、私に",
+      "ipa": "/mi/"
+    },
+    "meet": {
+      "pos": "動詞",
+      "ja": "満たす、会う、迎えられる",
+      "ipa": "/mit/"
+    },
+    "mid-rise": {
+      "pos": "形容詞",
+      "ja": "中層の",
+      "ipa": "/ˈmɪd ˌraɪz/"
+    },
+    "might": {
+      "pos": "助動詞",
+      "ja": "～かもしれない",
+      "ipa": "/maɪt/"
+    },
+    "minimum": {
+      "pos": "形容詞",
+      "ja": "最低限の、最小の",
+      "ipa": "/ˈmɪnəməm/"
+    },
+    "moment-resisting": {
+      "pos": "形容詞",
+      "ja": "モーメント抵抗の、剛接の",
+      "ipa": "/ˈmoʊmənt rɪˌzɪstɪŋ/"
+    },
+    "month": {
+      "pos": "名詞",
+      "ja": "月、1か月",
+      "ipa": "/mʌnθ/"
+    },
+    "more": {
+      "pos": "副詞",
+      "ja": "より多く、さらに",
+      "ipa": "/mɔr/"
+    },
+    "morning": {
+      "pos": "名詞",
+      "ja": "朝、午前",
+      "ipa": "/ˈmɔrnɪŋ/"
+    },
+    "motion": {
+      "pos": "名詞",
+      "ja": "揺れ、動き、運動",
+      "ipa": "/ˈmoʊʃən/"
+    },
+    "mr": {
+      "pos": "名詞",
+      "ja": "～氏、様（男性への敬称）",
+      "ipa": "/ˈmɪstər/"
+    },
+    "much": {
+      "pos": "副詞",
+      "ja": "大いに、とても",
+      "ipa": "/mʌtʃ/"
+    },
+    "must": {
+      "pos": "助動詞",
+      "ja": "～しなければならない",
+      "ipa": "/mʌst/"
+    },
+    "my": {
+      "pos": "代名詞",
+      "ja": "私の",
+      "ipa": "/maɪ/"
+    },
+    "near": {
+      "pos": "前置詞",
+      "ja": "～の近くに",
+      "ipa": "/nɪr/"
+    },
+    "need": {
+      "pos": "動詞",
+      "ja": "必要とする",
+      "ipa": "/nid/"
+    },
+    "new": {
+      "pos": "形容詞",
+      "ja": "新しい",
+      "ipa": "/nu/"
+    },
+    "next": {
+      "pos": "形容詞",
+      "ja": "次の、来～の",
+      "ipa": "/nɛkst/"
+    },
+    "nice": {
+      "pos": "形容詞",
+      "ja": "よい、気持ちのよい、きれいな",
+      "ipa": "/naɪs/"
+    },
+    "not": {
+      "pos": "副詞",
+      "ja": "～ない、～ではない",
+      "ipa": "/nɑt/"
+    },
+    "note": {
+      "pos": "名詞",
+      "ja": "ノート、メモ、注記",
+      "ipa": "/noʊt/"
+    },
+    "notebook": {
+      "pos": "名詞",
+      "ja": "ノート、手帳",
+      "ipa": "/ˈnoʊtˌbʊk/"
+    },
+    "now": {
+      "pos": "副詞",
+      "ja": "今、現在",
+      "ipa": "/naʊ/"
+    },
+    "of": {
+      "pos": "前置詞",
+      "ja": "～の、～という",
+      "ipa": "/əv/"
+    },
+    "office": {
+      "pos": "名詞",
+      "ja": "事務所、オフィス",
+      "ipa": "/ˈɔfɪs/"
+    },
+    "official": {
+      "pos": "名詞",
+      "ja": "関係者、当局者、公務員",
+      "ipa": "/əˈfɪʃəl/"
+    },
+    "often": {
+      "pos": "副詞",
+      "ja": "よく、しばしば",
+      "ipa": "/ˈɔfən/"
+    },
+    "on": {
+      "pos": "前置詞",
+      "ja": "～に、～の上で、～について",
+      "ipa": "/ɑn/"
+    },
+    "one": {
+      "pos": "代名詞",
+      "ja": "それ、あるもの（前に出た名詞の代わり）",
+      "ipa": "/wʌn/"
+    },
+    "only": {
+      "pos": "副詞",
+      "ja": "だけ、のみ",
+      "ipa": "/ˈoʊnli/"
+    },
+    "open": {
+      "pos": "動詞",
+      "ja": "開く、オープンする",
+      "ipa": "/ˈoʊpən/"
+    },
+    "or": {
+      "pos": "接続詞",
+      "ja": "または、あるいは",
+      "ipa": "/ɔr/"
+    },
+    "our": {
+      "pos": "代名詞",
+      "ja": "私たちの",
+      "ipa": "/aʊər/"
+    },
+    "outside": {
+      "pos": "副詞",
+      "ja": "外で、屋外に",
+      "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "over": {
+      "pos": "前置詞",
+      "ja": "～を越えて、～にわたって、～を",
+      "ipa": "/ˈoʊvər/"
+    },
+    "overseas": {
+      "pos": "副詞",
+      "ja": "海外で、海外に",
+      "ipa": "/ˌoʊvərˈsiz/"
+    },
+    "own": {
+      "pos": "形容詞",
+      "ja": "自身の、自分の",
+      "ipa": "/oʊn/"
+    },
+    "page": {
+      "pos": "名詞",
+      "ja": "ページ",
+      "ipa": "/peɪdʒ/"
+    },
+    "part": {
+      "pos": "名詞",
+      "ja": "一部、部分",
+      "ipa": "/pɑrt/"
+    },
+    "pencil": {
+      "pos": "名詞",
+      "ja": "鉛筆",
+      "ipa": "/ˈpɛnsəl/"
+    },
+    "performance": {
+      "pos": "名詞",
+      "ja": "性能、挙動、遂行",
+      "ipa": "/pərˈfɔrməns/"
+    },
+    "plan": {
+      "pos": "名詞",
+      "ja": "平面、計画、プラン",
+      "ipa": "/plæn/"
+    },
+    "please": {
+      "pos": "副詞",
+      "ja": "どうか、どうぞ（依頼）",
+      "ipa": "/pliz/"
+    },
+    "portfolio": {
+      "pos": "名詞",
+      "ja": "作品集、ポートフォリオ",
+      "ipa": "/pɔrtˈfoʊlioʊ/"
+    },
+    "possible": {
+      "pos": "形容詞",
+      "ja": "可能な、できればの",
+      "ipa": "/ˈpɑsəbəl/"
+    },
+    "practice": {
+      "pos": "名詞",
+      "ja": "実務、練習、慣行",
+      "ipa": "/ˈpræktɪs/"
+    },
+    "praise": {
+      "pos": "動詞",
+      "ja": "評価する、称賛する",
+      "ipa": "/preɪz/"
+    },
+    "principle": {
+      "pos": "名詞",
+      "ja": "原則、原理",
+      "ipa": "/ˈprɪnsəpəl/"
+    },
+    "project": {
+      "pos": "名詞",
+      "ja": "プロジェクト、案件、事業",
+      "ipa": "/ˈprɑdʒɛkt/"
+    },
+    "provide": {
+      "pos": "動詞",
+      "ja": "提供する、もたらす、担う",
+      "ipa": "/prəˈvaɪd/"
+    },
+    "published": {
+      "pos": "形容詞",
+      "ja": "公表された、掲載された、出版された",
+      "ipa": "/ˈpʌblɪʃt/"
+    },
+    "question": {
+      "pos": "名詞",
+      "ja": "問題、疑問、質問",
+      "ipa": "/ˈkwɛstʃən/"
+    },
+    "quiet": {
+      "pos": "形容詞",
+      "ja": "静かな",
+      "ipa": "/ˈkwaɪət/"
+    },
+    "raise": {
+      "pos": "動詞",
+      "ja": "提起する、上げる、生じさせる",
+      "ipa": "/reɪz/"
+    },
+    "reach": {
+      "pos": "動詞",
+      "ja": "届く、達する",
+      "ipa": "/ritʃ/"
+    },
+    "read": {
+      "pos": "動詞",
+      "ja": "読む（現在 /rid/、過去・過去分詞 /rɛd/）",
+      "ipa": "/rid, rɛd/"
+    },
+    "recent": {
+      "pos": "形容詞",
+      "ja": "最近の",
+      "ipa": "/ˈrisənt/"
+    },
+    "reduce": {
+      "pos": "動詞",
+      "ja": "減らす、低減する",
+      "ipa": "/rɪˈdus/"
+    },
+    "refine": {
+      "pos": "動詞",
+      "ja": "洗練する、練り直す",
+      "ipa": "/rɪˈfaɪn/"
+    },
+    "regular": {
+      "pos": "形容詞",
+      "ja": "整形の、規則的な、通常の",
+      "ipa": "/ˈrɛɡjələr/"
+    },
+    "reinforced": {
+      "pos": "形容詞",
+      "ja": "補強された、鉄筋の",
+      "ipa": "/ˌriɪnˈfɔrst/"
+    },
+    "relate": {
+      "pos": "動詞",
+      "ja": "関係する、関連する",
+      "ipa": "/rɪˈleɪt/"
+    },
+    "renewable": {
+      "pos": "形容詞",
+      "ja": "再生可能な",
+      "ipa": "/rɪˈnuəbəl/"
+    },
+    "requirement": {
+      "pos": "名詞",
+      "ja": "要件、規定、必要条件",
+      "ipa": "/rɪˈkwaɪrmənt/"
+    },
+    "research": {
+      "pos": "名詞",
+      "ja": "研究",
+      "ipa": "/rɪˈsɜrtʃ, ˈrisɜrtʃ/"
+    },
+    "resist": {
+      "pos": "動詞",
+      "ja": "耐える、抵抗する",
+      "ipa": "/rɪˈzɪst/"
+    },
+    "review": {
+      "pos": "動詞",
+      "ja": "復習する、見直す、検討する",
+      "ipa": "/rɪˈvju/"
+    },
+    "safe": {
+      "pos": "形容詞",
+      "ja": "安全な",
+      "ipa": "/seɪf/"
+    },
+    "safety": {
+      "pos": "名詞",
+      "ja": "安全、安全性",
+      "ipa": "/ˈseɪfti/"
+    },
+    "saturday": {
+      "pos": "固有名詞",
+      "ja": "土曜日",
+      "ipa": "/ˈsætərdeɪ/"
+    },
+    "say": {
+      "pos": "動詞",
+      "ja": "言う、述べる",
+      "ipa": "/seɪ/"
+    },
+    "scheme": {
+      "pos": "名詞",
+      "ja": "企画、計画、案",
+      "ipa": "/skim/"
+    },
+    "school": {
+      "pos": "名詞",
+      "ja": "学校、大学院（graduate school）",
+      "ipa": "/skul/"
+    },
+    "seismic": {
+      "pos": "形容詞",
+      "ja": "地震の、耐震の",
+      "ipa": "/ˈsaɪzmɪk/"
+    },
+    "set": {
+      "pos": "動詞",
+      "ja": "定める、設ける、置く",
+      "ipa": "/sɛt/"
+    },
+    "setting": {
+      "pos": "名詞",
+      "ja": "環境、状況、立地",
+      "ipa": "/ˈsɛtɪŋ/"
+    },
+    "several": {
+      "pos": "限定詞",
+      "ja": "いくつかの",
+      "ipa": "/ˈsɛvərəl/"
+    },
+    "shape": {
+      "pos": "名詞",
+      "ja": "形状、形",
+      "ipa": "/ʃeɪp/"
+    },
+    "shin": {
+      "pos": "固有名詞",
+      "ja": "紳（人名）",
+      "ipa": "/ʃɪn/"
+    },
+    "shop": {
+      "pos": "名詞",
+      "ja": "店、店舗",
+      "ipa": "/ʃɑp/"
+    },
+    "should": {
+      "pos": "助動詞",
+      "ja": "～のはずだ、～すべき",
+      "ipa": "/ʃʊd/"
+    },
+    "show": {
+      "pos": "動詞",
+      "ja": "示す、見せる",
+      "ipa": "/ʃoʊ/"
+    },
+    "similar": {
+      "pos": "形容詞",
+      "ja": "同様の、似た",
+      "ipa": "/ˈsɪmələr/"
+    },
+    "simple": {
+      "pos": "形容詞",
+      "ja": "単純な、シンプルな",
+      "ipa": "/ˈsɪmpəl/"
+    },
+    "sincerely": {
+      "pos": "副詞",
+      "ja": "敬具、心から（手紙の結び）",
+      "ipa": "/sɪnˈsɪrli/"
+    },
+    "sit": {
+      "pos": "動詞",
+      "ja": "座る",
+      "ipa": "/sɪt/"
+    },
+    "so": {
+      "pos": "接続詞",
+      "ja": "だから、それで",
+      "ipa": "/soʊ/"
+    },
+    "some": {
+      "pos": "限定詞",
+      "ja": "一部の、いくつかの",
+      "ipa": "/sʌm/"
+    },
+    "stage": {
+      "pos": "名詞",
+      "ja": "段階、ステージ",
+      "ipa": "/steɪdʒ/"
+    },
+    "standard": {
+      "pos": "名詞",
+      "ja": "基準、規格",
+      "ipa": "/ˈstændərd/"
+    },
+    "start": {
+      "pos": "動詞",
+      "ja": "始める、始まる",
+      "ipa": "/stɑrt/"
+    },
+    "station": {
+      "pos": "名詞",
+      "ja": "駅",
+      "ipa": "/ˈsteɪʃən/"
+    },
+    "steel": {
+      "pos": "名詞",
+      "ja": "鉄骨、鋼",
+      "ipa": "/stil/"
+    },
+    "stiffness": {
+      "pos": "名詞",
+      "ja": "剛性",
+      "ipa": "/ˈstɪfnəs/"
+    },
+    "stop": {
+      "pos": "動詞",
+      "ja": "止まる、立ち寄る、やめる",
+      "ipa": "/stɑp/"
+    },
+    "store": {
+      "pos": "動詞",
+      "ja": "蓄える、固定する、貯蔵する",
+      "ipa": "/stɔr/"
+    },
+    "strength": {
+      "pos": "名詞",
+      "ja": "耐力、強度、強さ",
+      "ipa": "/strɛŋkθ/"
+    },
+    "structural": {
+      "pos": "形容詞",
+      "ja": "構造の、構造上の",
+      "ipa": "/ˈstrʌktʃərəl/"
+    },
+    "structure": {
+      "pos": "名詞",
+      "ja": "構造、建物、構造物",
+      "ipa": "/ˈstrʌktʃər/"
+    },
+    "student": {
+      "pos": "名詞",
+      "ja": "学生",
+      "ipa": "/ˈstudnt/"
+    },
+    "study": {
+      "pos": "動詞",
+      "ja": "勉強する、研究する、調べる",
+      "ipa": "/ˈstʌdi/"
+    },
+    "such": {
+      "pos": "限定詞",
+      "ja": "そのような、～のような",
+      "ipa": "/sʌtʃ/"
+    },
+    "suffer": {
+      "pos": "動詞",
+      "ja": "受ける、苦しむ",
+      "ipa": "/ˈsʌfər/"
+    },
+    "sunday": {
+      "pos": "固有名詞",
+      "ja": "日曜日",
+      "ipa": "/ˈsʌndeɪ/"
+    },
+    "support": {
+      "pos": "動詞",
+      "ja": "支援する、支持する、支える",
+      "ipa": "/səˈpɔrt/"
+    },
+    "system": {
+      "pos": "名詞",
+      "ja": "システム、方式、体系",
+      "ipa": "/ˈsɪstəm/"
+    },
+    "take": {
+      "pos": "動詞",
+      "ja": "取る、かかる、使う",
+      "ipa": "/teɪk/"
+    },
+    "team": {
+      "pos": "名詞",
+      "ja": "チーム、班",
+      "ipa": "/tim/"
+    },
+    "test": {
+      "pos": "動詞",
+      "ja": "検証する、試す、試験する",
+      "ipa": "/tɛst/"
+    },
+    "than": {
+      "pos": "前置詞",
+      "ja": "～より（比較）",
+      "ipa": "/ðæn/"
+    },
+    "thank": {
+      "pos": "動詞",
+      "ja": "感謝する",
+      "ipa": "/θæŋk/"
+    },
+    "that": {
+      "pos": "接続詞",
+      "ja": "～ということ、～する（関係詞・指示）",
+      "ipa": "/ðæt/"
+    },
+    "the": {
+      "pos": "冠詞",
+      "ja": "その（定冠詞）",
+      "ipa": "/ðə, ði/"
+    },
+    "these": {
+      "pos": "代名詞",
+      "ja": "これらの、これら",
+      "ipa": "/ðiz/"
+    },
+    "thesis": {
+      "pos": "名詞",
+      "ja": "論文、学位論文、卒論",
+      "ipa": "/ˈθisɪs/"
+    },
+    "they": {
+      "pos": "代名詞",
+      "ja": "彼らは、それらは",
+      "ipa": "/ðeɪ/"
+    },
+    "this": {
+      "pos": "代名詞",
+      "ja": "この、これ",
+      "ipa": "/ðɪs/"
+    },
+    "those": {
+      "pos": "代名詞",
+      "ja": "それらの、それら",
+      "ipa": "/ðoʊz/"
+    },
+    "timber": {
+      "pos": "名詞",
+      "ja": "木材、木造",
+      "ipa": "/ˈtɪmbər/"
+    },
+    "time": {
+      "pos": "名詞",
+      "ja": "時間、時、回",
+      "ipa": "/taɪm/"
+    },
+    "to": {
+      "pos": "前置詞",
+      "ja": "～へ、～するために（不定詞）",
+      "ipa": "/tu, tə/"
+    },
+    "together": {
+      "pos": "副詞",
+      "ja": "いっしょに、まとめて",
+      "ipa": "/təˈɡɛðər/"
+    },
+    "tokyo": {
+      "pos": "固有名詞",
+      "ja": "東京",
+      "ipa": "/ˈtoʊkioʊ/"
+    },
+    "tour": {
+      "pos": "動詞",
+      "ja": "見学する、ツアーする",
+      "ipa": "/tʊr/"
+    },
+    "transcript": {
+      "pos": "名詞",
+      "ja": "成績証明書、書き起こし",
+      "ipa": "/ˈtrænskrɪpt/"
+    },
+    "two": {
+      "pos": "数詞",
+      "ja": "2、2時",
+      "ipa": "/tu/"
+    },
+    "under": {
+      "pos": "前置詞",
+      "ja": "～のもとで、～を受けて、～の下で",
+      "ipa": "/ˈʌndər/"
+    },
+    "understand": {
+      "pos": "動詞",
+      "ja": "理解する、分かる",
+      "ipa": "/ˌʌndərˈstænd/"
+    },
+    "university": {
+      "pos": "名詞",
+      "ja": "大学",
+      "ipa": "/ˌjunɪˈvɜrsəti/"
+    },
+    "update": {
+      "pos": "名詞",
+      "ja": "更新、最新版",
+      "ipa": "/ˈʌpdeɪt/"
+    },
+    "upper": {
+      "pos": "形容詞",
+      "ja": "上の、上部の、上階の",
+      "ipa": "/ˈʌpər/"
+    },
+    "urban": {
+      "pos": "形容詞",
+      "ja": "都市の、都会の",
+      "ipa": "/ˈɜrbən/"
+    },
+    "use": {
+      "pos": "動詞",
+      "ja": "使う、用いられる",
+      "ipa": "/juz/"
+    },
+    "usually": {
+      "pos": "副詞",
+      "ja": "ふつう、たいてい",
+      "ipa": "/ˈjuʒuəli/"
+    },
+    "value": {
+      "pos": "動詞",
+      "ja": "大切にする、評価する",
+      "ipa": "/ˈvælju/"
+    },
+    "very": {
+      "pos": "副詞",
+      "ja": "とても、非常に",
+      "ipa": "/ˈvɛri/"
+    },
+    "visitor": {
+      "pos": "名詞",
+      "ja": "来場者、見学者、訪問者",
+      "ipa": "/ˈvɪzɪtər/"
+    },
+    "walk": {
+      "pos": "動詞",
+      "ja": "歩く",
+      "ipa": "/wɔk/"
+    },
+    "wall": {
+      "pos": "名詞",
+      "ja": "壁、耐力壁",
+      "ipa": "/wɔl/"
+    },
+    "want": {
+      "pos": "動詞",
+      "ja": "欲しい、したい、求める",
+      "ipa": "/wɑnt/"
+    },
+    "way": {
+      "pos": "名詞",
+      "ja": "方法、やり方、道",
+      "ipa": "/weɪ/"
+    },
+    "we": {
+      "pos": "代名詞",
+      "ja": "私たちは、私たちが",
+      "ipa": "/wi/"
+    },
+    "weather": {
+      "pos": "名詞",
+      "ja": "天気、天候",
+      "ipa": "/ˈwɛðər/"
+    },
+    "website": {
+      "pos": "名詞",
+      "ja": "ウェブサイト、ホームページ",
+      "ipa": "/ˈwɛbˌsaɪt/"
+    },
+    "week": {
+      "pos": "名詞",
+      "ja": "週、1週間",
+      "ipa": "/wik/"
+    },
+    "weekend": {
+      "pos": "名詞",
+      "ja": "週末",
+      "ipa": "/ˈwikˌɛnd/"
+    },
+    "while": {
+      "pos": "接続詞",
+      "ja": "一方、～の間、しばらく",
+      "ipa": "/waɪl/"
+    },
+    "who": {
+      "pos": "代名詞",
+      "ja": "～する人（関係代名詞）、だれ",
+      "ipa": "/hu/"
+    },
+    "wide": {
+      "pos": "形容詞",
+      "ja": "広い、幅広い",
+      "ipa": "/waɪd/"
+    },
+    "will": {
+      "pos": "助動詞",
+      "ja": "～するつもり、～だろう",
+      "ipa": "/wɪl/"
+    },
+    "with": {
+      "pos": "前置詞",
+      "ja": "～と、～といっしょに、～を用いて",
+      "ipa": "/wɪð/"
+    },
+    "without": {
+      "pos": "前置詞",
+      "ja": "～なしに、～せずに",
+      "ipa": "/wɪˈðaʊt/"
+    },
+    "wood": {
+      "pos": "名詞",
+      "ja": "木材、木",
+      "ipa": "/wʊd/"
+    },
+    "work": {
+      "pos": "動詞",
+      "ja": "働く、機能する、うまくいく、仕事",
+      "ipa": "/wɜrk/"
+    },
+    "would": {
+      "pos": "助動詞",
+      "ja": "～だろう、～したい（丁寧）",
+      "ipa": "/wʊd/"
+    },
+    "yamada": {
+      "pos": "固有名詞",
+      "ja": "山田（姓）",
+      "ipa": "/jɑˈmɑdə/"
+    },
+    "yesterday": {
+      "pos": "副詞",
+      "ja": "昨日",
+      "ipa": "/ˈjɛstərdeɪ/"
+    },
+    "you": {
+      "pos": "代名詞",
+      "ja": "あなた、あなたたち",
+      "ipa": "/ju/"
+    },
+    "your": {
+      "pos": "代名詞",
+      "ja": "あなたの、あなたたちの",
+      "ipa": "/jʊr/"
+    }
+  },
+  "tokens": {
+    "p01": [
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "am",
+          "lemma": "be",
+          "ctx": "～です",
+          "note": "am は be 動詞の現在形（一人称）"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1人の（不定冠詞）"
+        },
+        {
+          "w": "fourth-year",
+          "lemma": "fourth-year",
+          "ctx": "4回生の、4年目の",
+          "note": "ハイフン語。日本の大学の「4回生」に当たる"
+        },
+        {
+          "w": "student",
+          "lemma": "student",
+          "ctx": "学生"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～に（所属）"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その（学科名の一部）"
+        },
+        {
+          "w": "Department",
+          "lemma": "department",
+          "ctx": "学科",
+          "note": "Department of Architecture で「建築学科」"
+        },
+        {
+          "w": "of",
+          "lemma": "of",
+          "ctx": "～の"
+        },
+        {
+          "w": "Architecture",
+          "lemma": "architecture",
+          "ctx": "建築",
+          "note": "学科名の一部。ここでは「建築学科」"
+        },
+        {
+          "w": "at",
+          "lemma": "at",
+          "ctx": "～で（在籍）"
+        },
+        {
+          "w": "Kyoto",
+          "lemma": "kyoto",
+          "ctx": "京都",
+          "note": "固有名詞"
+        },
+        {
+          "w": "University.",
+          "lemma": "university",
+          "ctx": "大学",
+          "note": "Kyoto University で「京都大学」。文末のピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "have",
+          "lemma": "have",
+          "ctx": "～してきた（現在完了）",
+          "note": "have been studying の have"
+        },
+        {
+          "w": "been",
+          "lemma": "be",
+          "ctx": "～してきた（完了の been）",
+          "note": "have been studying（現在完了進行形）"
+        },
+        {
+          "w": "studying",
+          "lemma": "study",
+          "ctx": "学んできて",
+          "note": "study の現在分詞"
+        },
+        {
+          "w": "architectural",
+          "lemma": "architectural",
+          "ctx": "建築の、建築的な"
+        },
+        {
+          "w": "design",
+          "lemma": "design",
+          "ctx": "意匠、設計",
+          "note": "architectural design で「建築意匠・設計」"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "structural",
+          "lemma": "structural",
+          "ctx": "構造の"
+        },
+        {
+          "w": "engineering,",
+          "lemma": "engineering",
+          "ctx": "工学",
+          "note": "structural engineering で「構造（工学）」。読点付き"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして（文をつなぐ）"
+        },
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "am",
+          "lemma": "be",
+          "ctx": "～です",
+          "note": "am は be 動詞の現在形"
+        },
+        {
+          "w": "now",
+          "lemma": "now",
+          "ctx": "今は"
+        },
+        {
+          "w": "working",
+          "lemma": "work",
+          "ctx": "取り組んで",
+          "note": "work on で「取り組む」。work の現在分詞"
+        },
+        {
+          "w": "on",
+          "lemma": "on",
+          "ctx": "～に（取り組む対象）",
+          "note": "句動詞 work on の一部"
+        },
+        {
+          "w": "my",
+          "lemma": "my",
+          "ctx": "私の"
+        },
+        {
+          "w": "graduation",
+          "lemma": "graduation",
+          "ctx": "卒業"
+        },
+        {
+          "w": "thesis.",
+          "lemma": "thesis",
+          "ctx": "論文、卒論",
+          "note": "graduation thesis で「卒業論文」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "My",
+          "lemma": "my",
+          "ctx": "私の"
+        },
+        {
+          "w": "research",
+          "lemma": "research",
+          "ctx": "研究"
+        },
+        {
+          "w": "focuses",
+          "lemma": "focus",
+          "ctx": "焦点を当てている",
+          "note": "focus の三人称単数。focus on で「～をテーマにする」"
+        },
+        {
+          "w": "on",
+          "lemma": "on",
+          "ctx": "～を（焦点）",
+          "note": "句動詞 focus on の一部"
+        },
+        {
+          "w": "how",
+          "lemma": "how",
+          "ctx": "どのように"
+        },
+        {
+          "w": "timber",
+          "lemma": "timber",
+          "ctx": "木造、木材の",
+          "note": "ここでは「木造（構造）」"
+        },
+        {
+          "w": "structures",
+          "lemma": "structure",
+          "ctx": "構造、構造物",
+          "note": "timber structures で「木造構造」"
+        },
+        {
+          "w": "can",
+          "lemma": "can",
+          "ctx": "～できる"
+        },
+        {
+          "w": "be",
+          "lemma": "be",
+          "ctx": "～される（受身）",
+          "note": "can be used の be"
+        },
+        {
+          "w": "used",
+          "lemma": "use",
+          "ctx": "使われる",
+          "note": "use の過去分詞"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～の中で"
+        },
+        {
+          "w": "mid-rise",
+          "lemma": "mid-rise",
+          "ctx": "中層の",
+          "note": "おおよそ地上4〜12階程度の建物を指すことが多い"
+        },
+        {
+          "w": "buildings",
+          "lemma": "building",
+          "ctx": "建物"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～で"
+        },
+        {
+          "w": "Japan.",
+          "lemma": "japan",
+          "ctx": "日本",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Timber",
+          "lemma": "timber",
+          "ctx": "木材、木造",
+          "note": "文頭。材料としての木材"
+        },
+        {
+          "w": "is",
+          "lemma": "be",
+          "ctx": "～である"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1つの（不定冠詞）"
+        },
+        {
+          "w": "renewable",
+          "lemma": "renewable",
+          "ctx": "再生可能な"
+        },
+        {
+          "w": "material,",
+          "lemma": "material",
+          "ctx": "材料",
+          "note": "読点付き"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "it",
+          "lemma": "it",
+          "ctx": "それは（木材は）"
+        },
+        {
+          "w": "can",
+          "lemma": "can",
+          "ctx": "～できる"
+        },
+        {
+          "w": "reduce",
+          "lemma": "reduce",
+          "ctx": "減らす"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その（炭素フットプリントの）"
+        },
+        {
+          "w": "carbon",
+          "lemma": "carbon",
+          "ctx": "炭素"
+        },
+        {
+          "w": "footprint",
+          "lemma": "footprint",
+          "ctx": "フットプリント、排出量",
+          "note": "carbon footprint で「炭素排出（量）」"
+        },
+        {
+          "w": "of",
+          "lemma": "of",
+          "ctx": "～の（建設の）"
+        },
+        {
+          "w": "construction.",
+          "lemma": "construction",
+          "ctx": "建設",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "However,",
+          "lemma": "however",
+          "ctx": "一方で、しかし",
+          "note": "逆接の副詞。読点付き"
+        },
+        {
+          "w": "it",
+          "lemma": "it",
+          "ctx": "それは（木材の利用は）"
+        },
+        {
+          "w": "also",
+          "lemma": "also",
+          "ctx": "また、同時に"
+        },
+        {
+          "w": "raises",
+          "lemma": "raise",
+          "ctx": "提起する、生じさせる",
+          "note": "raise の三人称単数。raise questions で「課題を提起する」"
+        },
+        {
+          "w": "questions",
+          "lemma": "question",
+          "ctx": "問題、課題"
+        },
+        {
+          "w": "about",
+          "lemma": "about",
+          "ctx": "～についての"
+        },
+        {
+          "w": "fire",
+          "lemma": "fire",
+          "ctx": "火災、防火の",
+          "note": "fire safety で「防火」"
+        },
+        {
+          "w": "safety,",
+          "lemma": "safety",
+          "ctx": "安全",
+          "note": "読点付き"
+        },
+        {
+          "w": "seismic",
+          "lemma": "seismic",
+          "ctx": "地震の、耐震の"
+        },
+        {
+          "w": "performance,",
+          "lemma": "performance",
+          "ctx": "性能",
+          "note": "seismic performance で「耐震性能」。読点付き"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "long-term",
+          "lemma": "long-term",
+          "ctx": "長期的な"
+        },
+        {
+          "w": "durability.",
+          "lemma": "durability",
+          "ctx": "耐久性",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "In",
+          "lemma": "in",
+          "ctx": "～では（卒論では）"
+        },
+        {
+          "w": "my",
+          "lemma": "my",
+          "ctx": "私の"
+        },
+        {
+          "w": "thesis,",
+          "lemma": "thesis",
+          "ctx": "卒論、論文",
+          "note": "読点付き"
+        },
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "compare",
+          "lemma": "compare",
+          "ctx": "比較する"
+        },
+        {
+          "w": "several",
+          "lemma": "several",
+          "ctx": "いくつかの"
+        },
+        {
+          "w": "structural",
+          "lemma": "structural",
+          "ctx": "構造の"
+        },
+        {
+          "w": "systems",
+          "lemma": "system",
+          "ctx": "システム、方式",
+          "note": "structural systems で「構造システム」"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "examine",
+          "lemma": "examine",
+          "ctx": "調べる、検討する"
+        },
+        {
+          "w": "how",
+          "lemma": "how",
+          "ctx": "どのように"
+        },
+        {
+          "w": "they",
+          "lemma": "they",
+          "ctx": "それらが（構造システムが）"
+        },
+        {
+          "w": "behave",
+          "lemma": "behave",
+          "ctx": "挙動するか"
+        },
+        {
+          "w": "under",
+          "lemma": "under",
+          "ctx": "～のもとで、～を受けて"
+        },
+        {
+          "w": "earthquake",
+          "lemma": "earthquake",
+          "ctx": "地震"
+        },
+        {
+          "w": "loads.",
+          "lemma": "load",
+          "ctx": "荷重",
+          "note": "earthquake loads で「地震荷重」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私も"
+        },
+        {
+          "w": "also",
+          "lemma": "also",
+          "ctx": "また"
+        },
+        {
+          "w": "look",
+          "lemma": "look",
+          "ctx": "取り上げる、見る",
+          "note": "look at で「取り上げる」"
+        },
+        {
+          "w": "at",
+          "lemma": "at",
+          "ctx": "～を（対象）",
+          "note": "句動詞 look at の一部"
+        },
+        {
+          "w": "recent",
+          "lemma": "recent",
+          "ctx": "最近の"
+        },
+        {
+          "w": "case",
+          "lemma": "case",
+          "ctx": "事例、ケース"
+        },
+        {
+          "w": "studies",
+          "lemma": "study",
+          "ctx": "研究、事例",
+          "note": "case studies で「事例研究」。study の複数"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～の"
+        },
+        {
+          "w": "Japan",
+          "lemma": "japan",
+          "ctx": "日本"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "overseas.",
+          "lemma": "overseas",
+          "ctx": "海外の、海外で",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "After",
+          "lemma": "after",
+          "ctx": "～のあと"
+        },
+        {
+          "w": "graduation,",
+          "lemma": "graduation",
+          "ctx": "卒業",
+          "note": "After graduation で「卒業後」。読点付き"
+        },
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "hope",
+          "lemma": "hope",
+          "ctx": "望んでいる、したい"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～することを（不定詞）",
+          "note": "hope to の to"
+        },
+        {
+          "w": "continue",
+          "lemma": "continue",
+          "ctx": "続ける"
+        },
+        {
+          "w": "this",
+          "lemma": "this",
+          "ctx": "この"
+        },
+        {
+          "w": "work",
+          "lemma": "work",
+          "ctx": "研究、取り組み",
+          "note": "ここでは「この研究・仕事」"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～で（場所）"
+        },
+        {
+          "w": "graduate",
+          "lemma": "graduate",
+          "ctx": "大学院の",
+          "note": "graduate school で「大学院」。形容詞用法、発音は /ˈɡrædʒuət/"
+        },
+        {
+          "w": "school",
+          "lemma": "school",
+          "ctx": "学校、大学院"
+        },
+        {
+          "w": "or",
+          "lemma": "or",
+          "ctx": "または"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～で"
+        },
+        {
+          "w": "an",
+          "lemma": "an",
+          "ctx": "1つの（母音の前）"
+        },
+        {
+          "w": "architectural",
+          "lemma": "architectural",
+          "ctx": "建築の"
+        },
+        {
+          "w": "office",
+          "lemma": "office",
+          "ctx": "事務所",
+          "note": "architectural office で「建築設計事務所」"
+        },
+        {
+          "w": "that",
+          "lemma": "that",
+          "ctx": "～する（関係代名詞、事務所を修飾）"
+        },
+        {
+          "w": "values",
+          "lemma": "value",
+          "ctx": "大切にする",
+          "note": "value の三人称単数。主語は office"
+        },
+        {
+          "w": "both",
+          "lemma": "both",
+          "ctx": "両方の",
+          "note": "both A and B"
+        },
+        {
+          "w": "design",
+          "lemma": "design",
+          "ctx": "デザイン、設計"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "engineering.",
+          "lemma": "engineering",
+          "ctx": "工学",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "would",
+          "lemma": "would",
+          "ctx": "～でしょう（丁寧）",
+          "note": "would be grateful の would"
+        },
+        {
+          "w": "be",
+          "lemma": "be",
+          "ctx": "～です",
+          "note": "would be grateful の be"
+        },
+        {
+          "w": "grateful",
+          "lemma": "grateful",
+          "ctx": "ありがたく思う"
+        },
+        {
+          "w": "for",
+          "lemma": "for",
+          "ctx": "～に対して（感謝の対象）",
+          "note": "be grateful for の for"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "chance",
+          "lemma": "chance",
+          "ctx": "機会",
+          "note": "the chance to で「～する機会」"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～するための（不定詞）"
+        },
+        {
+          "w": "discuss",
+          "lemma": "discuss",
+          "ctx": "話し合う、説明する"
+        },
+        {
+          "w": "my",
+          "lemma": "my",
+          "ctx": "私の"
+        },
+        {
+          "w": "research",
+          "lemma": "research",
+          "ctx": "研究"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～するために"
+        },
+        {
+          "w": "learn",
+          "lemma": "learn",
+          "ctx": "学ぶ"
+        },
+        {
+          "w": "from",
+          "lemma": "from",
+          "ctx": "～から",
+          "note": "learn from で「～から学ぶ」"
+        },
+        {
+          "w": "your",
+          "lemma": "your",
+          "ctx": "あなた方の、皆さんの"
+        },
+        {
+          "w": "experience.",
+          "lemma": "experience",
+          "ctx": "経験",
+          "note": "ピリオド付き"
+        }
+      ]
+    ],
+    "p02": [
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "have",
+          "lemma": "have",
+          "ctx": "持っている、控えている"
+        },
+        {
+          "w": "an",
+          "lemma": "an",
+          "ctx": "1つの（母音の前）"
+        },
+        {
+          "w": "exam",
+          "lemma": "exam",
+          "ctx": "試験"
+        },
+        {
+          "w": "next",
+          "lemma": "next",
+          "ctx": "来たる、次の",
+          "note": "next week で「来週」"
+        },
+        {
+          "w": "week,",
+          "lemma": "week",
+          "ctx": "週",
+          "note": "読点付き"
+        },
+        {
+          "w": "so",
+          "lemma": "so",
+          "ctx": "だから"
+        },
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "want",
+          "lemma": "want",
+          "ctx": "したい"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～することを",
+          "note": "want to の to"
+        },
+        {
+          "w": "study",
+          "lemma": "study",
+          "ctx": "勉強する"
+        },
+        {
+          "w": "this",
+          "lemma": "this",
+          "ctx": "この"
+        },
+        {
+          "w": "weekend.",
+          "lemma": "weekend",
+          "ctx": "週末",
+          "note": "this weekend で「今週末」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Would",
+          "lemma": "would",
+          "ctx": "～しませんか（丁寧な誘い）",
+          "note": "Would you like to の Would"
+        },
+        {
+          "w": "you",
+          "lemma": "you",
+          "ctx": "あなたは"
+        },
+        {
+          "w": "like",
+          "lemma": "like",
+          "ctx": "したい",
+          "note": "Would you like to で「～しませんか」"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～することを"
+        },
+        {
+          "w": "come",
+          "lemma": "come",
+          "ctx": "来る"
+        },
+        {
+          "w": "over",
+          "lemma": "over",
+          "ctx": "遊びに、こちらへ",
+          "note": "come over で「（家に）遊びに来る」"
+        },
+        {
+          "w": "on",
+          "lemma": "on",
+          "ctx": "～に（曜日）"
+        },
+        {
+          "w": "Saturday",
+          "lemma": "saturday",
+          "ctx": "土曜日"
+        },
+        {
+          "w": "afternoon?",
+          "lemma": "afternoon",
+          "ctx": "午後",
+          "note": "疑問符付き"
+        }
+      ],
+      [
+        {
+          "w": "We",
+          "lemma": "we",
+          "ctx": "私たちは"
+        },
+        {
+          "w": "can",
+          "lemma": "can",
+          "ctx": "～できる"
+        },
+        {
+          "w": "review",
+          "lemma": "review",
+          "ctx": "復習する"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "lecture",
+          "lemma": "lecture",
+          "ctx": "講義の"
+        },
+        {
+          "w": "notes",
+          "lemma": "note",
+          "ctx": "ノート、メモ",
+          "note": "lecture notes で「講義ノート」。複数形"
+        },
+        {
+          "w": "together",
+          "lemma": "together",
+          "ctx": "いっしょに"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "go",
+          "lemma": "go",
+          "ctx": "進む、取りかかる",
+          "note": "go over で「確認する、見直す」"
+        },
+        {
+          "w": "over",
+          "lemma": "over",
+          "ctx": "～を（確認対象）",
+          "note": "句動詞 go over の一部。ここは「渡る」ではない"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "practice",
+          "lemma": "practice",
+          "ctx": "練習の、演習の"
+        },
+        {
+          "w": "questions.",
+          "lemma": "question",
+          "ctx": "問題、質問",
+          "note": "practice questions で「練習問題」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "If",
+          "lemma": "if",
+          "ctx": "もし～なら"
+        },
+        {
+          "w": "we",
+          "lemma": "we",
+          "ctx": "私たちが"
+        },
+        {
+          "w": "start",
+          "lemma": "start",
+          "ctx": "始める"
+        },
+        {
+          "w": "at",
+          "lemma": "at",
+          "ctx": "～に（時刻）",
+          "note": "start at two で「2時に始める」"
+        },
+        {
+          "w": "two,",
+          "lemma": "two",
+          "ctx": "2時、2",
+          "note": "ここでは「2時」。読点付き"
+        },
+        {
+          "w": "we",
+          "lemma": "we",
+          "ctx": "私たちは"
+        },
+        {
+          "w": "should",
+          "lemma": "should",
+          "ctx": "～のはずだ"
+        },
+        {
+          "w": "have",
+          "lemma": "have",
+          "ctx": "取れる、持てる",
+          "note": "have enough time で「十分な時間がある」"
+        },
+        {
+          "w": "enough",
+          "lemma": "enough",
+          "ctx": "十分な"
+        },
+        {
+          "w": "time",
+          "lemma": "time",
+          "ctx": "時間"
+        },
+        {
+          "w": "before",
+          "lemma": "before",
+          "ctx": "～の前に"
+        },
+        {
+          "w": "dinner.",
+          "lemma": "dinner",
+          "ctx": "夕食",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "After",
+          "lemma": "after",
+          "ctx": "～のあと",
+          "note": "After we finish で「終わったあと」"
+        },
+        {
+          "w": "we",
+          "lemma": "we",
+          "ctx": "私たちが"
+        },
+        {
+          "w": "finish,",
+          "lemma": "finish",
+          "ctx": "終える",
+          "note": "読点付き"
+        },
+        {
+          "w": "we",
+          "lemma": "we",
+          "ctx": "私たちは"
+        },
+        {
+          "w": "could",
+          "lemma": "could",
+          "ctx": "～してもよい、～できるだろう"
+        },
+        {
+          "w": "walk",
+          "lemma": "walk",
+          "ctx": "歩く"
+        },
+        {
+          "w": "down",
+          "lemma": "down",
+          "ctx": "下へ、そちらへ",
+          "note": "walk down to で「～まで歩いていく」"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～まで、～へ"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "cafe",
+          "lemma": "cafe",
+          "ctx": "カフェ"
+        },
+        {
+          "w": "near",
+          "lemma": "near",
+          "ctx": "～の近くの"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "station.",
+          "lemma": "station",
+          "ctx": "駅",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "They",
+          "lemma": "they",
+          "ctx": "あそこは、そこは（カフェは）",
+          "note": "店を they で受ける用法"
+        },
+        {
+          "w": "have",
+          "lemma": "have",
+          "ctx": "ある、出している"
+        },
+        {
+          "w": "good",
+          "lemma": "good",
+          "ctx": "おいしい、良い"
+        },
+        {
+          "w": "coffee,",
+          "lemma": "coffee",
+          "ctx": "コーヒー",
+          "note": "読点付き"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "it",
+          "lemma": "it",
+          "ctx": "そこは（店は）"
+        },
+        {
+          "w": "is",
+          "lemma": "be",
+          "ctx": "～である"
+        },
+        {
+          "w": "usually",
+          "lemma": "usually",
+          "ctx": "たいてい"
+        },
+        {
+          "w": "quiet",
+          "lemma": "quiet",
+          "ctx": "静かだ"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～の（時間帯）"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "early",
+          "lemma": "early",
+          "ctx": "早い、早めの",
+          "note": "early evening で「夕方の早めの時間」"
+        },
+        {
+          "w": "evening.",
+          "lemma": "evening",
+          "ctx": "夕方",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私も"
+        },
+        {
+          "w": "also",
+          "lemma": "also",
+          "ctx": "また"
+        },
+        {
+          "w": "need",
+          "lemma": "need",
+          "ctx": "必要がある"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～する（不定詞）",
+          "note": "need to の to"
+        },
+        {
+          "w": "buy",
+          "lemma": "buy",
+          "ctx": "買う"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1冊の"
+        },
+        {
+          "w": "notebook,",
+          "lemma": "notebook",
+          "ctx": "ノート",
+          "note": "読点付き"
+        },
+        {
+          "w": "so",
+          "lemma": "so",
+          "ctx": "だから"
+        },
+        {
+          "w": "we",
+          "lemma": "we",
+          "ctx": "私たちは"
+        },
+        {
+          "w": "might",
+          "lemma": "might",
+          "ctx": "～かもしれない"
+        },
+        {
+          "w": "stop",
+          "lemma": "stop",
+          "ctx": "立ち寄る、止まる",
+          "note": "stop at で「立ち寄る」"
+        },
+        {
+          "w": "at",
+          "lemma": "at",
+          "ctx": "～に（場所）"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "bookstore",
+          "lemma": "bookstore",
+          "ctx": "本屋"
+        },
+        {
+          "w": "on",
+          "lemma": "on",
+          "ctx": "～の途上で",
+          "note": "on the way で「行きがけに」"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "way.",
+          "lemma": "way",
+          "ctx": "道、途中",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "If",
+          "lemma": "if",
+          "ctx": "もし～なら"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "weather",
+          "lemma": "weather",
+          "ctx": "天気"
+        },
+        {
+          "w": "is",
+          "lemma": "be",
+          "ctx": "～である"
+        },
+        {
+          "w": "nice,",
+          "lemma": "nice",
+          "ctx": "よければ、きれいなら",
+          "note": "読点付き"
+        },
+        {
+          "w": "we",
+          "lemma": "we",
+          "ctx": "私たちは"
+        },
+        {
+          "w": "can",
+          "lemma": "can",
+          "ctx": "～できる、～してもよい"
+        },
+        {
+          "w": "sit",
+          "lemma": "sit",
+          "ctx": "座る"
+        },
+        {
+          "w": "outside",
+          "lemma": "outside",
+          "ctx": "外に、屋外で",
+          "note": "sit outside で「外に座る」"
+        },
+        {
+          "w": "for",
+          "lemma": "for",
+          "ctx": "～の間",
+          "note": "for a while で「しばらく」"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "しばらくの（冠詞）"
+        },
+        {
+          "w": "while.",
+          "lemma": "while",
+          "ctx": "しばらく、間",
+          "note": "ここでは名詞。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Let",
+          "lemma": "let",
+          "ctx": "～して（知らせて）",
+          "note": "Let me know で「教えてください」"
+        },
+        {
+          "w": "me",
+          "lemma": "me",
+          "ctx": "私に"
+        },
+        {
+          "w": "know",
+          "lemma": "know",
+          "ctx": "知らせる、教える"
+        },
+        {
+          "w": "if",
+          "lemma": "if",
+          "ctx": "～かどうか"
+        },
+        {
+          "w": "Saturday",
+          "lemma": "saturday",
+          "ctx": "土曜日が"
+        },
+        {
+          "w": "works",
+          "lemma": "work",
+          "ctx": "都合がよい、うまくいく",
+          "note": "works for you で「都合がよい」。work の三人称単数"
+        },
+        {
+          "w": "for",
+          "lemma": "for",
+          "ctx": "～にとって"
+        },
+        {
+          "w": "you.",
+          "lemma": "you",
+          "ctx": "あなたに",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "If",
+          "lemma": "if",
+          "ctx": "もし～なら"
+        },
+        {
+          "w": "you",
+          "lemma": "you",
+          "ctx": "あなたが"
+        },
+        {
+          "w": "are",
+          "lemma": "be",
+          "ctx": "～である",
+          "note": "are は be 動詞の現在形（二人称）"
+        },
+        {
+          "w": "busy,",
+          "lemma": "busy",
+          "ctx": "忙しい",
+          "note": "読点付き"
+        },
+        {
+          "w": "Sunday",
+          "lemma": "sunday",
+          "ctx": "日曜日の"
+        },
+        {
+          "w": "morning",
+          "lemma": "morning",
+          "ctx": "午前、朝",
+          "note": "Sunday morning で「日曜の午前」"
+        },
+        {
+          "w": "is",
+          "lemma": "be",
+          "ctx": "～でもある、～だ"
+        },
+        {
+          "w": "also",
+          "lemma": "also",
+          "ctx": "また"
+        },
+        {
+          "w": "fine.",
+          "lemma": "fine",
+          "ctx": "だいじょうぶ、よい",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "will",
+          "lemma": "will",
+          "ctx": "～するつもりだ"
+        },
+        {
+          "w": "bring",
+          "lemma": "bring",
+          "ctx": "持っていく"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "handouts",
+          "lemma": "handout",
+          "ctx": "配布資料",
+          "note": "複数形"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "いくつかの（冠詞）",
+          "note": "a few で「少しの」"
+        },
+        {
+          "w": "few",
+          "lemma": "few",
+          "ctx": "少しの"
+        },
+        {
+          "w": "extra",
+          "lemma": "extra",
+          "ctx": "予備の、余分の"
+        },
+        {
+          "w": "pencils.",
+          "lemma": "pencil",
+          "ctx": "鉛筆",
+          "note": "複数形。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Looking",
+          "lemma": "look",
+          "ctx": "楽しみにしている",
+          "note": "Looking forward to で「楽しみにしている」。look の現在分詞"
+        },
+        {
+          "w": "forward",
+          "lemma": "forward",
+          "ctx": "前を、先を",
+          "note": "成句 look forward to の一部"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～することを",
+          "note": "look forward to + 動名詞"
+        },
+        {
+          "w": "studying",
+          "lemma": "study",
+          "ctx": "勉強する（こと）",
+          "note": "動名詞（study の -ing 形）"
+        },
+        {
+          "w": "with",
+          "lemma": "with",
+          "ctx": "～といっしょに"
+        },
+        {
+          "w": "you.",
+          "lemma": "you",
+          "ctx": "あなたと",
+          "note": "ピリオド付き"
+        }
+      ]
+    ],
+    "p03": [
+      [
+        {
+          "w": "Japan",
+          "lemma": "japan",
+          "ctx": "日本は"
+        },
+        {
+          "w": "is",
+          "lemma": "be",
+          "ctx": "～である"
+        },
+        {
+          "w": "highly",
+          "lemma": "highly",
+          "ctx": "非常に"
+        },
+        {
+          "w": "earthquake-prone,",
+          "lemma": "earthquake-prone",
+          "ctx": "地震が多い",
+          "note": "ハイフン語。読点付き"
+        },
+        {
+          "w": "so",
+          "lemma": "so",
+          "ctx": "だから"
+        },
+        {
+          "w": "seismic",
+          "lemma": "seismic",
+          "ctx": "耐震の、地震の"
+        },
+        {
+          "w": "design",
+          "lemma": "design",
+          "ctx": "設計",
+          "note": "seismic design で「耐震設計」"
+        },
+        {
+          "w": "is",
+          "lemma": "be",
+          "ctx": "～である"
+        },
+        {
+          "w": "central",
+          "lemma": "central",
+          "ctx": "中心的な",
+          "note": "central to で「～の中心である」"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～にとって"
+        },
+        {
+          "w": "architectural",
+          "lemma": "architectural",
+          "ctx": "建築の"
+        },
+        {
+          "w": "practice",
+          "lemma": "practice",
+          "ctx": "実務",
+          "note": "architectural practice で「建築実務」"
+        },
+        {
+          "w": "here.",
+          "lemma": "here",
+          "ctx": "ここでは",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Buildings",
+          "lemma": "building",
+          "ctx": "建物は",
+          "note": "複数形"
+        },
+        {
+          "w": "must",
+          "lemma": "must",
+          "ctx": "しなければならない"
+        },
+        {
+          "w": "be",
+          "lemma": "be",
+          "ctx": "～である（be able to）",
+          "note": "be able to で「できる」"
+        },
+        {
+          "w": "able",
+          "lemma": "able",
+          "ctx": "可能な、できる"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～する（不定詞）"
+        },
+        {
+          "w": "resist",
+          "lemma": "resist",
+          "ctx": "耐える、抵抗する"
+        },
+        {
+          "w": "lateral",
+          "lemma": "lateral",
+          "ctx": "水平の、横方向の"
+        },
+        {
+          "w": "forces",
+          "lemma": "force",
+          "ctx": "力、外力",
+          "note": "lateral forces で「水平力」。複数形"
+        },
+        {
+          "w": "without",
+          "lemma": "without",
+          "ctx": "～せずに"
+        },
+        {
+          "w": "collapsing",
+          "lemma": "collapse",
+          "ctx": "倒壊すること",
+          "note": "collapse の動名詞"
+        },
+        {
+          "w": "and,",
+          "lemma": "and",
+          "ctx": "そして",
+          "note": "読点付き"
+        },
+        {
+          "w": "if",
+          "lemma": "if",
+          "ctx": "もし、できれば",
+          "note": "if possible で「できれば」"
+        },
+        {
+          "w": "possible,",
+          "lemma": "possible",
+          "ctx": "可能なら",
+          "note": "読点付き"
+        },
+        {
+          "w": "without",
+          "lemma": "without",
+          "ctx": "～せずに"
+        },
+        {
+          "w": "suffering",
+          "lemma": "suffer",
+          "ctx": "受けること",
+          "note": "suffer の動名詞。suffer damage で「被害を受ける」"
+        },
+        {
+          "w": "major",
+          "lemma": "major",
+          "ctx": "大きな、主要な"
+        },
+        {
+          "w": "structural",
+          "lemma": "structural",
+          "ctx": "構造の、構造上の"
+        },
+        {
+          "w": "damage.",
+          "lemma": "damage",
+          "ctx": "被害、損傷",
+          "note": "structural damage で「構造被害」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Engineers",
+          "lemma": "engineer",
+          "ctx": "技術者は、構造技術者は",
+          "note": "複数形"
+        },
+        {
+          "w": "often",
+          "lemma": "often",
+          "ctx": "よく、しばしば"
+        },
+        {
+          "w": "use",
+          "lemma": "use",
+          "ctx": "使う"
+        },
+        {
+          "w": "base",
+          "lemma": "base",
+          "ctx": "基礎、ベース",
+          "note": "base isolation で「免震（基礎免震）」"
+        },
+        {
+          "w": "isolation",
+          "lemma": "isolation",
+          "ctx": "免震、分離",
+          "note": "ここでは「免震」。建物と地盤の間に装置を入れて揺れを伝えにくくする"
+        },
+        {
+          "w": "or",
+          "lemma": "or",
+          "ctx": "または"
+        },
+        {
+          "w": "damping",
+          "lemma": "damping",
+          "ctx": "制振、減衰",
+          "note": "damping systems で「制振システム」。揺れのエネルギーを消す装置"
+        },
+        {
+          "w": "systems",
+          "lemma": "system",
+          "ctx": "システム"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～するために"
+        },
+        {
+          "w": "reduce",
+          "lemma": "reduce",
+          "ctx": "減らす、抑える"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "motion",
+          "lemma": "motion",
+          "ctx": "揺れ、動き"
+        },
+        {
+          "w": "that",
+          "lemma": "that",
+          "ctx": "～する（関係代名詞、揺れを修飾）"
+        },
+        {
+          "w": "reaches",
+          "lemma": "reach",
+          "ctx": "届く、伝わる",
+          "note": "reach の三人称単数"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "upper",
+          "lemma": "upper",
+          "ctx": "上の、上階の"
+        },
+        {
+          "w": "floors.",
+          "lemma": "floor",
+          "ctx": "階",
+          "note": "upper floors で「上階」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "In",
+          "lemma": "in",
+          "ctx": "～では（鉄骨造では）"
+        },
+        {
+          "w": "steel",
+          "lemma": "steel",
+          "ctx": "鉄骨、鋼の",
+          "note": "steel frames で「鉄骨フレーム・鉄骨造」"
+        },
+        {
+          "w": "frames,",
+          "lemma": "frame",
+          "ctx": "フレーム、骨組",
+          "note": "読点付き"
+        },
+        {
+          "w": "moment-resisting",
+          "lemma": "moment-resisting",
+          "ctx": "モーメント抵抗の、剛接の",
+          "note": "柱梁を剛に接合し、曲げモーメントを伝える形式"
+        },
+        {
+          "w": "connections",
+          "lemma": "connection",
+          "ctx": "接合、接合部",
+          "note": "moment-resisting connections で「モーメント抵抗接合」。複数形"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "braced",
+          "lemma": "braced",
+          "ctx": "ブレース付きの、筋かいのある"
+        },
+        {
+          "w": "frames",
+          "lemma": "frame",
+          "ctx": "フレーム、骨組",
+          "note": "braced frames で「ブレース構造」"
+        },
+        {
+          "w": "are",
+          "lemma": "be",
+          "ctx": "～である"
+        },
+        {
+          "w": "common",
+          "lemma": "common",
+          "ctx": "よくある、一般的な"
+        },
+        {
+          "w": "choices.",
+          "lemma": "choice",
+          "ctx": "選択肢",
+          "note": "複数形。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "In",
+          "lemma": "in",
+          "ctx": "～では"
+        },
+        {
+          "w": "reinforced",
+          "lemma": "reinforced",
+          "ctx": "鉄筋の、補強された",
+          "note": "reinforced concrete で「鉄筋コンクリート」"
+        },
+        {
+          "w": "concrete,",
+          "lemma": "concrete",
+          "ctx": "コンクリート",
+          "note": "読点付き"
+        },
+        {
+          "w": "walls",
+          "lemma": "wall",
+          "ctx": "壁、耐力壁",
+          "note": "複数形。耐震壁を含む"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "cores",
+          "lemma": "core",
+          "ctx": "コア",
+          "note": "建物中央の階段・EVまわりの耐力壁群。複数形"
+        },
+        {
+          "w": "can",
+          "lemma": "can",
+          "ctx": "～できる"
+        },
+        {
+          "w": "provide",
+          "lemma": "provide",
+          "ctx": "もたらす、担う"
+        },
+        {
+          "w": "stiffness",
+          "lemma": "stiffness",
+          "ctx": "剛性",
+          "note": "変形しにくさ"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "strength.",
+          "lemma": "strength",
+          "ctx": "耐力、強度",
+          "note": "力に耐える能力。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "The",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "building",
+          "lemma": "building",
+          "ctx": "建築の、建物の",
+          "note": "building code で「建築基準法・建築法規」"
+        },
+        {
+          "w": "code",
+          "lemma": "code",
+          "ctx": "法規、基準",
+          "note": "日本では建築基準法に当たる"
+        },
+        {
+          "w": "sets",
+          "lemma": "set",
+          "ctx": "定める",
+          "note": "set の三人称単数"
+        },
+        {
+          "w": "minimum",
+          "lemma": "minimum",
+          "ctx": "最低限の"
+        },
+        {
+          "w": "requirements,",
+          "lemma": "requirement",
+          "ctx": "要件、規定",
+          "note": "複数形。読点付き"
+        },
+        {
+          "w": "but",
+          "lemma": "but",
+          "ctx": "しかし"
+        },
+        {
+          "w": "many",
+          "lemma": "many",
+          "ctx": "多くの"
+        },
+        {
+          "w": "projects",
+          "lemma": "project",
+          "ctx": "プロジェクト、案件",
+          "note": "複数形"
+        },
+        {
+          "w": "go",
+          "lemma": "go",
+          "ctx": "進む、行く",
+          "note": "go beyond で「上回る、超える」"
+        },
+        {
+          "w": "beyond",
+          "lemma": "beyond",
+          "ctx": "～を超えて"
+        },
+        {
+          "w": "those",
+          "lemma": "those",
+          "ctx": "それらの"
+        },
+        {
+          "w": "standards.",
+          "lemma": "standard",
+          "ctx": "基準、規格",
+          "note": "複数形。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Architects",
+          "lemma": "architect",
+          "ctx": "建築家は",
+          "note": "複数形"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "structural",
+          "lemma": "structural",
+          "ctx": "構造の"
+        },
+        {
+          "w": "engineers",
+          "lemma": "engineer",
+          "ctx": "エンジニア、技術者",
+          "note": "structural engineers で「構造エンジニア」。複数形"
+        },
+        {
+          "w": "need",
+          "lemma": "need",
+          "ctx": "必要がある"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～する（不定詞）",
+          "note": "need to の to"
+        },
+        {
+          "w": "work",
+          "lemma": "work",
+          "ctx": "協働する、働く"
+        },
+        {
+          "w": "together",
+          "lemma": "together",
+          "ctx": "いっしょに",
+          "note": "work together で「協働する」"
+        },
+        {
+          "w": "from",
+          "lemma": "from",
+          "ctx": "～から"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "early",
+          "lemma": "early",
+          "ctx": "初期の、早い",
+          "note": "early stages で「初期段階」"
+        },
+        {
+          "w": "stages",
+          "lemma": "stage",
+          "ctx": "段階",
+          "note": "複数形"
+        },
+        {
+          "w": "of",
+          "lemma": "of",
+          "ctx": "～の"
+        },
+        {
+          "w": "design.",
+          "lemma": "design",
+          "ctx": "設計",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Decisions",
+          "lemma": "decision",
+          "ctx": "判断、決定",
+          "note": "複数形。文頭"
+        },
+        {
+          "w": "about",
+          "lemma": "about",
+          "ctx": "～についての"
+        },
+        {
+          "w": "plan",
+          "lemma": "plan",
+          "ctx": "平面、計画",
+          "note": "plan shape で「平面形状」。建築の平面計画"
+        },
+        {
+          "w": "shape,",
+          "lemma": "shape",
+          "ctx": "形状",
+          "note": "読点付き"
+        },
+        {
+          "w": "building",
+          "lemma": "building",
+          "ctx": "建物の"
+        },
+        {
+          "w": "height,",
+          "lemma": "height",
+          "ctx": "高さ",
+          "note": "building height で「建物の高さ」。読点付き"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "material",
+          "lemma": "material",
+          "ctx": "材料の"
+        },
+        {
+          "w": "choice",
+          "lemma": "choice",
+          "ctx": "選定、選択",
+          "note": "material choice で「材料の選定」"
+        },
+        {
+          "w": "all",
+          "lemma": "all",
+          "ctx": "どれも、すべてが",
+          "note": "主語（decisions）を受けて「いずれも」"
+        },
+        {
+          "w": "affect",
+          "lemma": "affect",
+          "ctx": "影響する"
+        },
+        {
+          "w": "seismic",
+          "lemma": "seismic",
+          "ctx": "耐震の、地震の"
+        },
+        {
+          "w": "performance.",
+          "lemma": "performance",
+          "ctx": "性能",
+          "note": "seismic performance で「耐震性能」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "A",
+          "lemma": "a",
+          "ctx": "1つの（不定冠詞）"
+        },
+        {
+          "w": "simple,",
+          "lemma": "simple",
+          "ctx": "単純な",
+          "note": "読点付き"
+        },
+        {
+          "w": "regular",
+          "lemma": "regular",
+          "ctx": "整形の、規則的な",
+          "note": "平面・立面が整っていて偏りが少ないこと"
+        },
+        {
+          "w": "structure",
+          "lemma": "structure",
+          "ctx": "構造"
+        },
+        {
+          "w": "is",
+          "lemma": "be",
+          "ctx": "～である"
+        },
+        {
+          "w": "usually",
+          "lemma": "usually",
+          "ctx": "たいてい"
+        },
+        {
+          "w": "safer",
+          "lemma": "safe",
+          "ctx": "より安全な",
+          "note": "safe の比較級"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "more",
+          "lemma": "more",
+          "ctx": "より",
+          "note": "more economical の more"
+        },
+        {
+          "w": "economical",
+          "lemma": "economical",
+          "ctx": "経済的な"
+        },
+        {
+          "w": "than",
+          "lemma": "than",
+          "ctx": "～よりも"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1つの"
+        },
+        {
+          "w": "complex",
+          "lemma": "complex",
+          "ctx": "複雑な"
+        },
+        {
+          "w": "one.",
+          "lemma": "one",
+          "ctx": "もの（構造）",
+          "note": "one は前の structure を指す。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Understanding",
+          "lemma": "understand",
+          "ctx": "理解すること",
+          "note": "動名詞が主語。understand の -ing 形"
+        },
+        {
+          "w": "these",
+          "lemma": "these",
+          "ctx": "これらの"
+        },
+        {
+          "w": "principles",
+          "lemma": "principle",
+          "ctx": "原則、原理",
+          "note": "principle の複数形"
+        },
+        {
+          "w": "is",
+          "lemma": "be",
+          "ctx": "～である"
+        },
+        {
+          "w": "essential",
+          "lemma": "essential",
+          "ctx": "不可欠な"
+        },
+        {
+          "w": "for",
+          "lemma": "for",
+          "ctx": "～にとって",
+          "note": "essential for の for"
+        },
+        {
+          "w": "anyone",
+          "lemma": "anyone",
+          "ctx": "だれにとっても、人にとって"
+        },
+        {
+          "w": "who",
+          "lemma": "who",
+          "ctx": "～する（関係代名詞）"
+        },
+        {
+          "w": "wants",
+          "lemma": "want",
+          "ctx": "したい",
+          "note": "want の三人称単数"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～すること"
+        },
+        {
+          "w": "practice",
+          "lemma": "practice",
+          "ctx": "実務を行う、実践する",
+          "note": "ここでは動詞。practice architecture で「建築の実務に就く」"
+        },
+        {
+          "w": "architecture",
+          "lemma": "architecture",
+          "ctx": "建築"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～で"
+        },
+        {
+          "w": "Japan.",
+          "lemma": "japan",
+          "ctx": "日本",
+          "note": "ピリオド付き"
+        }
+      ]
+    ],
+    "p04": [
+      [
+        {
+          "w": "Dear",
+          "lemma": "dear",
+          "ctx": "拝啓、親愛なる",
+          "note": "手紙の書き出し"
+        },
+        {
+          "w": "Mr.",
+          "lemma": "mr",
+          "ctx": "～様、氏",
+          "note": "Mr. は男性の姓の前に付ける敬称。ピリオドは敬称の一部"
+        },
+        {
+          "w": "Yamada,",
+          "lemma": "yamada",
+          "ctx": "山田",
+          "note": "姓。読点付き。Mr. Yamada は「山田様」"
+        },
+        {
+          "w": "thank",
+          "lemma": "thank",
+          "ctx": "感謝します"
+        },
+        {
+          "w": "you",
+          "lemma": "you",
+          "ctx": "あなたに",
+          "note": "thank you の you"
+        },
+        {
+          "w": "very",
+          "lemma": "very",
+          "ctx": "とても",
+          "note": "very much で「大変」"
+        },
+        {
+          "w": "much",
+          "lemma": "much",
+          "ctx": "大いに"
+        },
+        {
+          "w": "for",
+          "lemma": "for",
+          "ctx": "～に対して"
+        },
+        {
+          "w": "taking",
+          "lemma": "take",
+          "ctx": "使ってくださり、取ってくださり",
+          "note": "take の現在分詞。taking the time で「時間を割いて」"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "time",
+          "lemma": "time",
+          "ctx": "時間"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～するための",
+          "note": "taking the time to の to"
+        },
+        {
+          "w": "interview",
+          "lemma": "interview",
+          "ctx": "面接する、面接してくださる",
+          "note": "ここでは「面接してくださった」"
+        },
+        {
+          "w": "me",
+          "lemma": "me",
+          "ctx": "私を"
+        },
+        {
+          "w": "yesterday.",
+          "lemma": "yesterday",
+          "ctx": "昨日",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "enjoyed",
+          "lemma": "enjoy",
+          "ctx": "楽しく感じた、有益だった",
+          "note": "enjoy の過去形。会話を「楽しめた」"
+        },
+        {
+          "w": "our",
+          "lemma": "our",
+          "ctx": "私たちの"
+        },
+        {
+          "w": "conversation",
+          "lemma": "conversation",
+          "ctx": "会話、話し合い"
+        },
+        {
+          "w": "about",
+          "lemma": "about",
+          "ctx": "～についての"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "office's",
+          "lemma": "office",
+          "ctx": "事務所の",
+          "note": "office の所有格（'s）"
+        },
+        {
+          "w": "recent",
+          "lemma": "recent",
+          "ctx": "最近の"
+        },
+        {
+          "w": "housing",
+          "lemma": "housing",
+          "ctx": "住宅、住宅の"
+        },
+        {
+          "w": "projects",
+          "lemma": "project",
+          "ctx": "プロジェクト、案件",
+          "note": "housing projects で「住宅プロジェクト」。複数形"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "way",
+          "lemma": "way",
+          "ctx": "やり方、進め方",
+          "note": "the way で「そのやり方」"
+        },
+        {
+          "w": "your",
+          "lemma": "your",
+          "ctx": "あなたの、御社の"
+        },
+        {
+          "w": "team",
+          "lemma": "team",
+          "ctx": "チームが"
+        },
+        {
+          "w": "works",
+          "lemma": "work",
+          "ctx": "協働する、進める",
+          "note": "work の三人称単数。works with で「～と進める」"
+        },
+        {
+          "w": "with",
+          "lemma": "with",
+          "ctx": "～と"
+        },
+        {
+          "w": "structural",
+          "lemma": "structural",
+          "ctx": "構造の"
+        },
+        {
+          "w": "consultants.",
+          "lemma": "consultant",
+          "ctx": "コンサルタント",
+          "note": "複数形。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "The",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "discussion",
+          "lemma": "discussion",
+          "ctx": "議論、話し合い"
+        },
+        {
+          "w": "helped",
+          "lemma": "help",
+          "ctx": "役立った",
+          "note": "help の過去形"
+        },
+        {
+          "w": "me",
+          "lemma": "me",
+          "ctx": "私に"
+        },
+        {
+          "w": "understand",
+          "lemma": "understand",
+          "ctx": "理解する",
+          "note": "helped me understand で「理解する助けになった」"
+        },
+        {
+          "w": "how",
+          "lemma": "how",
+          "ctx": "どのように"
+        },
+        {
+          "w": "design",
+          "lemma": "design",
+          "ctx": "設計の、デザインの"
+        },
+        {
+          "w": "ideas",
+          "lemma": "idea",
+          "ctx": "考え、アイデア",
+          "note": "design ideas で「設計のアイデア」。複数形"
+        },
+        {
+          "w": "are",
+          "lemma": "be",
+          "ctx": "～される（受身）",
+          "note": "are tested の are"
+        },
+        {
+          "w": "tested",
+          "lemma": "test",
+          "ctx": "検証される",
+          "note": "test の過去分詞"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "refined",
+          "lemma": "refine",
+          "ctx": "洗練される、練られる",
+          "note": "refine の過去分詞"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～の中で"
+        },
+        {
+          "w": "practice.",
+          "lemma": "practice",
+          "ctx": "実務、実践",
+          "note": "in practice で「実務の中で」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "was",
+          "lemma": "be",
+          "ctx": "～だった",
+          "note": "be interested in の was"
+        },
+        {
+          "w": "especially",
+          "lemma": "especially",
+          "ctx": "特に"
+        },
+        {
+          "w": "interested",
+          "lemma": "interested",
+          "ctx": "興味があった",
+          "note": "be interested in で「興味がある」"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～に",
+          "note": "句動詞・成句の一部"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "timber",
+          "lemma": "timber",
+          "ctx": "木造の"
+        },
+        {
+          "w": "housing",
+          "lemma": "housing",
+          "ctx": "住宅の"
+        },
+        {
+          "w": "scheme",
+          "lemma": "scheme",
+          "ctx": "企画、計画、案",
+          "note": "timber housing scheme で「木造住宅の企画」。ここは「陰謀」ではない"
+        },
+        {
+          "w": "you",
+          "lemma": "you",
+          "ctx": "あなたが"
+        },
+        {
+          "w": "described,",
+          "lemma": "describe",
+          "ctx": "説明した、述べた",
+          "note": "describe の過去形。読点付き"
+        },
+        {
+          "w": "because",
+          "lemma": "because",
+          "ctx": "なぜなら、～ので"
+        },
+        {
+          "w": "it",
+          "lemma": "it",
+          "ctx": "それが（その企画が）"
+        },
+        {
+          "w": "relates",
+          "lemma": "relate",
+          "ctx": "関係している",
+          "note": "relate の三人称単数"
+        },
+        {
+          "w": "closely",
+          "lemma": "closely",
+          "ctx": "密接に",
+          "note": "relates closely to で「深く関わる」"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～に"
+        },
+        {
+          "w": "my",
+          "lemma": "my",
+          "ctx": "私の"
+        },
+        {
+          "w": "own",
+          "lemma": "own",
+          "ctx": "自身の"
+        },
+        {
+          "w": "research.",
+          "lemma": "research",
+          "ctx": "研究",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "After",
+          "lemma": "after",
+          "ctx": "～のあと"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "interview,",
+          "lemma": "interview",
+          "ctx": "面接",
+          "note": "読点付き"
+        },
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "looked",
+          "lemma": "look",
+          "ctx": "見た、拝見した",
+          "note": "look の過去形。looked at で「目を通した」"
+        },
+        {
+          "w": "at",
+          "lemma": "at",
+          "ctx": "～を",
+          "note": "句動詞 look at の一部"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "project",
+          "lemma": "project",
+          "ctx": "プロジェクトの"
+        },
+        {
+          "w": "page",
+          "lemma": "page",
+          "ctx": "ページ",
+          "note": "project page で「プロジェクトページ」"
+        },
+        {
+          "w": "on",
+          "lemma": "on",
+          "ctx": "～の（掲載場所）"
+        },
+        {
+          "w": "your",
+          "lemma": "your",
+          "ctx": "あなたの、御社の"
+        },
+        {
+          "w": "website",
+          "lemma": "website",
+          "ctx": "ウェブサイト"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "read",
+          "lemma": "read",
+          "ctx": "読んだ",
+          "note": "ここでは過去形。発音は /rɛd/"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "published",
+          "lemma": "published",
+          "ctx": "公表された、掲載された",
+          "note": "形容詞"
+        },
+        {
+          "w": "article",
+          "lemma": "article",
+          "ctx": "記事",
+          "note": "published article で「公開記事」"
+        },
+        {
+          "w": "about",
+          "lemma": "about",
+          "ctx": "～についての"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "structural",
+          "lemma": "structural",
+          "ctx": "構造の"
+        },
+        {
+          "w": "system.",
+          "lemma": "system",
+          "ctx": "システム、方式",
+          "note": "structural system で「構造システム」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "would",
+          "lemma": "would",
+          "ctx": "～でしょう（丁寧）",
+          "note": "would be glad to の would"
+        },
+        {
+          "w": "be",
+          "lemma": "be",
+          "ctx": "～です"
+        },
+        {
+          "w": "glad",
+          "lemma": "glad",
+          "ctx": "うれしい、喜んで"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～することを",
+          "note": "would be glad to の to"
+        },
+        {
+          "w": "contribute",
+          "lemma": "contribute",
+          "ctx": "貢献する"
+        },
+        {
+          "w": "as",
+          "lemma": "as",
+          "ctx": "～として",
+          "note": "contribute as の as"
+        },
+        {
+          "w": "an",
+          "lemma": "an",
+          "ctx": "1人の（母音の前）"
+        },
+        {
+          "w": "intern",
+          "lemma": "intern",
+          "ctx": "インターン、実習生"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "learn",
+          "lemma": "learn",
+          "ctx": "学ぶ"
+        },
+        {
+          "w": "from",
+          "lemma": "from",
+          "ctx": "～から",
+          "note": "learn from の from"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "daily",
+          "lemma": "daily",
+          "ctx": "日常の、毎日の"
+        },
+        {
+          "w": "work",
+          "lemma": "work",
+          "ctx": "仕事",
+          "note": "daily work で「日常の仕事」。ここでは名詞"
+        },
+        {
+          "w": "of",
+          "lemma": "of",
+          "ctx": "～の"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "office.",
+          "lemma": "office",
+          "ctx": "事務所",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Please",
+          "lemma": "please",
+          "ctx": "どうか、どうぞ"
+        },
+        {
+          "w": "let",
+          "lemma": "let",
+          "ctx": "～してください",
+          "note": "let me know で「知らせてください」"
+        },
+        {
+          "w": "me",
+          "lemma": "me",
+          "ctx": "私に"
+        },
+        {
+          "w": "know",
+          "lemma": "know",
+          "ctx": "知らせる"
+        },
+        {
+          "w": "if",
+          "lemma": "if",
+          "ctx": "もし～なら、～かどうか"
+        },
+        {
+          "w": "you",
+          "lemma": "you",
+          "ctx": "あなたが"
+        },
+        {
+          "w": "need",
+          "lemma": "need",
+          "ctx": "必要とする"
+        },
+        {
+          "w": "any",
+          "lemma": "any",
+          "ctx": "何かの、いくらかの"
+        },
+        {
+          "w": "additional",
+          "lemma": "additional",
+          "ctx": "追加の"
+        },
+        {
+          "w": "documents,",
+          "lemma": "document",
+          "ctx": "書類",
+          "note": "複数形。読点付き"
+        },
+        {
+          "w": "such",
+          "lemma": "such",
+          "ctx": "そのような",
+          "note": "such as で「例えば」"
+        },
+        {
+          "w": "as",
+          "lemma": "as",
+          "ctx": "～のような、例えば"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1つの"
+        },
+        {
+          "w": "portfolio",
+          "lemma": "portfolio",
+          "ctx": "作品集、ポートフォリオ"
+        },
+        {
+          "w": "update",
+          "lemma": "update",
+          "ctx": "更新、最新版",
+          "note": "portfolio update で「ポートフォリオの更新」"
+        },
+        {
+          "w": "or",
+          "lemma": "or",
+          "ctx": "または"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1通の"
+        },
+        {
+          "w": "transcript.",
+          "lemma": "transcript",
+          "ctx": "成績証明書",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Thank",
+          "lemma": "thank",
+          "ctx": "感謝します"
+        },
+        {
+          "w": "you",
+          "lemma": "you",
+          "ctx": "あなたに"
+        },
+        {
+          "w": "again",
+          "lemma": "again",
+          "ctx": "重ねて、再び",
+          "note": "Thank you again で「重ねて御礼」"
+        },
+        {
+          "w": "for",
+          "lemma": "for",
+          "ctx": "～に対して"
+        },
+        {
+          "w": "your",
+          "lemma": "your",
+          "ctx": "あなたの"
+        },
+        {
+          "w": "time",
+          "lemma": "time",
+          "ctx": "お時間"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "consideration.",
+          "lemma": "consideration",
+          "ctx": "ご配慮、ご検討",
+          "note": "time and consideration で定型の結び。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "I",
+          "lemma": "i",
+          "ctx": "私は"
+        },
+        {
+          "w": "look",
+          "lemma": "look",
+          "ctx": "楽しみにしている、お待ちしている",
+          "note": "look forward to で「楽しみにしている」"
+        },
+        {
+          "w": "forward",
+          "lemma": "forward",
+          "ctx": "前を、先を",
+          "note": "成句の一部"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～することを"
+        },
+        {
+          "w": "hearing",
+          "lemma": "hear",
+          "ctx": "伺うこと、聞くこと",
+          "note": "hear の動名詞。hearing from you で「ご連絡をいただくこと」"
+        },
+        {
+          "w": "from",
+          "lemma": "from",
+          "ctx": "～から"
+        },
+        {
+          "w": "you.",
+          "lemma": "you",
+          "ctx": "あなたから",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Sincerely,",
+          "lemma": "sincerely",
+          "ctx": "敬具",
+          "note": "手紙の結び。読点付き"
+        },
+        {
+          "w": "Shin",
+          "lemma": "shin",
+          "ctx": "紳（名）",
+          "note": "差出人の名"
+        },
+        {
+          "w": "Matsumoto.",
+          "lemma": "matsumoto",
+          "ctx": "松本（姓）",
+          "note": "差出人の姓。ピリオド付き。Shin Matsumoto は「松本紳」"
+        }
+      ]
+    ],
+    "p05": [
+      [
+        {
+          "w": "A",
+          "lemma": "a",
+          "ctx": "1棟の、ある"
+        },
+        {
+          "w": "new",
+          "lemma": "new",
+          "ctx": "新しい"
+        },
+        {
+          "w": "mid-rise",
+          "lemma": "mid-rise",
+          "ctx": "中層の"
+        },
+        {
+          "w": "timber",
+          "lemma": "timber",
+          "ctx": "木造の、木材の"
+        },
+        {
+          "w": "office",
+          "lemma": "office",
+          "ctx": "オフィスの"
+        },
+        {
+          "w": "building",
+          "lemma": "building",
+          "ctx": "建物、ビル",
+          "note": "timber office building で「木造オフィスビル」"
+        },
+        {
+          "w": "opened",
+          "lemma": "open",
+          "ctx": "オープンした、開業した",
+          "note": "open の過去形"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～で"
+        },
+        {
+          "w": "central",
+          "lemma": "central",
+          "ctx": "都心の、中心部の",
+          "note": "central Tokyo で「東京の都心部」"
+        },
+        {
+          "w": "Tokyo",
+          "lemma": "tokyo",
+          "ctx": "東京"
+        },
+        {
+          "w": "this",
+          "lemma": "this",
+          "ctx": "この"
+        },
+        {
+          "w": "week.",
+          "lemma": "week",
+          "ctx": "週",
+          "note": "this week で「今週」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "The",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "eight-story",
+          "lemma": "eight-story",
+          "ctx": "8階建ての",
+          "note": "ハイフン語"
+        },
+        {
+          "w": "structure",
+          "lemma": "structure",
+          "ctx": "建物、構造物"
+        },
+        {
+          "w": "uses",
+          "lemma": "use",
+          "ctx": "使っている",
+          "note": "use の三人称単数"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1つの"
+        },
+        {
+          "w": "hybrid",
+          "lemma": "hybrid",
+          "ctx": "ハイブリッドの、複合の"
+        },
+        {
+          "w": "system",
+          "lemma": "system",
+          "ctx": "方式、システム",
+          "note": "hybrid system で「ハイブリッド構造」"
+        },
+        {
+          "w": "of",
+          "lemma": "of",
+          "ctx": "～の（材料の）"
+        },
+        {
+          "w": "glued",
+          "lemma": "glued",
+          "ctx": "接着された",
+          "note": "glued laminated timber で「集成材（グルーラム）」"
+        },
+        {
+          "w": "laminated",
+          "lemma": "laminated",
+          "ctx": "集成された、積層された"
+        },
+        {
+          "w": "timber",
+          "lemma": "timber",
+          "ctx": "木材"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "steel.",
+          "lemma": "steel",
+          "ctx": "鉄骨、鋼",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "The",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "developer",
+          "lemma": "developer",
+          "ctx": "デベロッパー、開発事業者"
+        },
+        {
+          "w": "said",
+          "lemma": "say",
+          "ctx": "言った、述べた",
+          "note": "say の過去形"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "project",
+          "lemma": "project",
+          "ctx": "プロジェクトは"
+        },
+        {
+          "w": "is",
+          "lemma": "be",
+          "ctx": "～である"
+        },
+        {
+          "w": "part",
+          "lemma": "part",
+          "ctx": "一部",
+          "note": "part of で「～の一環、一部」"
+        },
+        {
+          "w": "of",
+          "lemma": "of",
+          "ctx": "～の"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1つの"
+        },
+        {
+          "w": "wider",
+          "lemma": "wide",
+          "ctx": "より広い、より幅広い",
+          "note": "wide の比較級"
+        },
+        {
+          "w": "effort",
+          "lemma": "effort",
+          "ctx": "取り組み、努力"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～するための"
+        },
+        {
+          "w": "reduce",
+          "lemma": "reduce",
+          "ctx": "減らす"
+        },
+        {
+          "w": "carbon",
+          "lemma": "carbon",
+          "ctx": "炭素の"
+        },
+        {
+          "w": "emissions",
+          "lemma": "emission",
+          "ctx": "排出、排出量",
+          "note": "carbon emissions で「炭素排出」。複数形"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～における"
+        },
+        {
+          "w": "construction.",
+          "lemma": "construction",
+          "ctx": "建設、建設分野",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Wood",
+          "lemma": "wood",
+          "ctx": "木材は、木は"
+        },
+        {
+          "w": "stores",
+          "lemma": "store",
+          "ctx": "固定する、蓄える",
+          "note": "store の三人称単数。炭素を部材の中に固定する、の意。店ではない"
+        },
+        {
+          "w": "carbon,",
+          "lemma": "carbon",
+          "ctx": "炭素",
+          "note": "読点付き"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1つの"
+        },
+        {
+          "w": "timber",
+          "lemma": "timber",
+          "ctx": "木造の、木材の"
+        },
+        {
+          "w": "frame",
+          "lemma": "frame",
+          "ctx": "フレーム、骨組",
+          "note": "timber frame で「木造フレーム」"
+        },
+        {
+          "w": "can",
+          "lemma": "can",
+          "ctx": "～できる"
+        },
+        {
+          "w": "be",
+          "lemma": "be",
+          "ctx": "～である"
+        },
+        {
+          "w": "lighter",
+          "lemma": "light",
+          "ctx": "より軽い",
+          "note": "light の比較級"
+        },
+        {
+          "w": "than",
+          "lemma": "than",
+          "ctx": "～よりも"
+        },
+        {
+          "w": "concrete.",
+          "lemma": "concrete",
+          "ctx": "コンクリート",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Officials",
+          "lemma": "official",
+          "ctx": "関係者、当局者は",
+          "note": "official の複数形。ここは「役所の担当者・関係者」"
+        },
+        {
+          "w": "said",
+          "lemma": "say",
+          "ctx": "言った",
+          "note": "say の過去形"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "building",
+          "lemma": "building",
+          "ctx": "建物は"
+        },
+        {
+          "w": "meets",
+          "lemma": "meet",
+          "ctx": "満たしている、適合している",
+          "note": "meet の三人称単数。基準を満たす"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "latest",
+          "lemma": "latest",
+          "ctx": "最新の"
+        },
+        {
+          "w": "fire",
+          "lemma": "fire",
+          "ctx": "火災、防火の",
+          "note": "fire safety で「防火」"
+        },
+        {
+          "w": "safety",
+          "lemma": "safety",
+          "ctx": "安全、基準"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "seismic",
+          "lemma": "seismic",
+          "ctx": "耐震の、地震の"
+        },
+        {
+          "w": "standards.",
+          "lemma": "standard",
+          "ctx": "基準、規格",
+          "note": "seismic standards で「耐震基準」。複数形。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "The",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "lower",
+          "lemma": "lower",
+          "ctx": "下の、下部の",
+          "note": "lower floors で「下階」"
+        },
+        {
+          "w": "floors",
+          "lemma": "floor",
+          "ctx": "階",
+          "note": "複数形"
+        },
+        {
+          "w": "contain",
+          "lemma": "contain",
+          "ctx": "入っている、含む"
+        },
+        {
+          "w": "shops",
+          "lemma": "shop",
+          "ctx": "店舗、店",
+          "note": "複数形"
+        },
+        {
+          "w": "and",
+          "lemma": "and",
+          "ctx": "そして"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1つの"
+        },
+        {
+          "w": "lobby,",
+          "lemma": "lobby",
+          "ctx": "ロビー、玄関ホール",
+          "note": "読点付き"
+        },
+        {
+          "w": "while",
+          "lemma": "while",
+          "ctx": "一方、～のに対して",
+          "note": "ここでは逆接・対比の接続詞。for a while の while とは用法が違う"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "upper",
+          "lemma": "upper",
+          "ctx": "上の、上階の"
+        },
+        {
+          "w": "floors",
+          "lemma": "floor",
+          "ctx": "階",
+          "note": "複数形"
+        },
+        {
+          "w": "are",
+          "lemma": "be",
+          "ctx": "～である（受身）",
+          "note": "are used の are"
+        },
+        {
+          "w": "used",
+          "lemma": "use",
+          "ctx": "使われている",
+          "note": "use の過去分詞"
+        },
+        {
+          "w": "as",
+          "lemma": "as",
+          "ctx": "～として",
+          "note": "used as で「～として使われる」"
+        },
+        {
+          "w": "offices.",
+          "lemma": "office",
+          "ctx": "オフィス、事務所",
+          "note": "複数形。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "The",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "architects",
+          "lemma": "architect",
+          "ctx": "建築家たちは",
+          "note": "複数形"
+        },
+        {
+          "w": "said",
+          "lemma": "say",
+          "ctx": "言った",
+          "note": "say の過去形"
+        },
+        {
+          "w": "they",
+          "lemma": "they",
+          "ctx": "彼らは"
+        },
+        {
+          "w": "wanted",
+          "lemma": "want",
+          "ctx": "したかった",
+          "note": "want の過去形"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～したくて",
+          "note": "wanted to の to"
+        },
+        {
+          "w": "show",
+          "lemma": "show",
+          "ctx": "示したかった、見せたかった"
+        },
+        {
+          "w": "that",
+          "lemma": "that",
+          "ctx": "～ということを",
+          "note": "that 節"
+        },
+        {
+          "w": "timber",
+          "lemma": "timber",
+          "ctx": "木造が、木材が"
+        },
+        {
+          "w": "can",
+          "lemma": "can",
+          "ctx": "～できる"
+        },
+        {
+          "w": "work",
+          "lemma": "work",
+          "ctx": "使える、機能する",
+          "note": "ここでは「うまく使える」。仕事をする、ではない"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～において"
+        },
+        {
+          "w": "a",
+          "lemma": "a",
+          "ctx": "1つの"
+        },
+        {
+          "w": "dense",
+          "lemma": "dense",
+          "ctx": "密度の高い、密な"
+        },
+        {
+          "w": "urban",
+          "lemma": "urban",
+          "ctx": "都市の"
+        },
+        {
+          "w": "setting,",
+          "lemma": "setting",
+          "ctx": "環境、立地",
+          "note": "dense urban setting で「密度の高い都市環境」。読点付き"
+        },
+        {
+          "w": "not",
+          "lemma": "not",
+          "ctx": "～ではなく、～だけではない",
+          "note": "not only で「～だけでなく」"
+        },
+        {
+          "w": "only",
+          "lemma": "only",
+          "ctx": "だけ、のみ"
+        },
+        {
+          "w": "in",
+          "lemma": "in",
+          "ctx": "～において"
+        },
+        {
+          "w": "low-rise",
+          "lemma": "low-rise",
+          "ctx": "低層の"
+        },
+        {
+          "w": "housing.",
+          "lemma": "housing",
+          "ctx": "住宅",
+          "note": "low-rise housing で「低層住宅」。ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Visitors",
+          "lemma": "visitor",
+          "ctx": "来場者、見学者は",
+          "note": "複数形"
+        },
+        {
+          "w": "can",
+          "lemma": "can",
+          "ctx": "～できる"
+        },
+        {
+          "w": "tour",
+          "lemma": "tour",
+          "ctx": "見学できる",
+          "note": "ここでは動詞"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "building",
+          "lemma": "building",
+          "ctx": "建物を"
+        },
+        {
+          "w": "during",
+          "lemma": "during",
+          "ctx": "～の間に、～中に"
+        },
+        {
+          "w": "an",
+          "lemma": "an",
+          "ctx": "1つの（母音の前）"
+        },
+        {
+          "w": "open",
+          "lemma": "open",
+          "ctx": "公開の、オープンの",
+          "note": "ここでは形容詞。open house で「オープンハウス・内覧会」"
+        },
+        {
+          "w": "house",
+          "lemma": "house",
+          "ctx": "家、ハウス",
+          "note": "成句の一部。住居の意味ではない"
+        },
+        {
+          "w": "next",
+          "lemma": "next",
+          "ctx": "次の、来たる",
+          "note": "next month で「来月」"
+        },
+        {
+          "w": "month.",
+          "lemma": "month",
+          "ctx": "月",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "Industry",
+          "lemma": "industry",
+          "ctx": "業界の、産業の"
+        },
+        {
+          "w": "groups",
+          "lemma": "group",
+          "ctx": "団体",
+          "note": "Industry groups で「業界団体」。複数形"
+        },
+        {
+          "w": "have",
+          "lemma": "have",
+          "ctx": "～している（現在完了）"
+        },
+        {
+          "w": "praised",
+          "lemma": "praise",
+          "ctx": "評価している、称賛している",
+          "note": "praise の過去分詞"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "project,",
+          "lemma": "project",
+          "ctx": "プロジェクトを",
+          "note": "読点付き"
+        },
+        {
+          "w": "but",
+          "lemma": "but",
+          "ctx": "しかし"
+        },
+        {
+          "w": "some",
+          "lemma": "some",
+          "ctx": "一部の"
+        },
+        {
+          "w": "engineers",
+          "lemma": "engineer",
+          "ctx": "技術者は",
+          "note": "複数形"
+        },
+        {
+          "w": "want",
+          "lemma": "want",
+          "ctx": "求める、欲しい"
+        },
+        {
+          "w": "more",
+          "lemma": "more",
+          "ctx": "より多くの、さらに"
+        },
+        {
+          "w": "long-term",
+          "lemma": "long-term",
+          "ctx": "長期的な"
+        },
+        {
+          "w": "data",
+          "lemma": "data",
+          "ctx": "データ、資料",
+          "note": "long-term data で「長期的なデータ」"
+        },
+        {
+          "w": "on",
+          "lemma": "on",
+          "ctx": "～についての"
+        },
+        {
+          "w": "durability.",
+          "lemma": "durability",
+          "ctx": "耐久性",
+          "note": "ピリオド付き"
+        }
+      ],
+      [
+        {
+          "w": "The",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "city",
+          "lemma": "city",
+          "ctx": "市は、都市は"
+        },
+        {
+          "w": "plans",
+          "lemma": "plan",
+          "ctx": "計画している",
+          "note": "plan の三人称単数。ここでは動詞"
+        },
+        {
+          "w": "to",
+          "lemma": "to",
+          "ctx": "～する（不定詞）",
+          "note": "plans to の to"
+        },
+        {
+          "w": "support",
+          "lemma": "support",
+          "ctx": "支援する"
+        },
+        {
+          "w": "similar",
+          "lemma": "similar",
+          "ctx": "同様の、似た"
+        },
+        {
+          "w": "projects",
+          "lemma": "project",
+          "ctx": "プロジェクト、案件",
+          "note": "複数形"
+        },
+        {
+          "w": "over",
+          "lemma": "over",
+          "ctx": "～にわたって",
+          "note": "over the next decade で「今後10年で」"
+        },
+        {
+          "w": "the",
+          "lemma": "the",
+          "ctx": "その"
+        },
+        {
+          "w": "next",
+          "lemma": "next",
+          "ctx": "次の、今後の"
+        },
+        {
+          "w": "decade.",
+          "lemma": "decade",
+          "ctx": "10年、10年間",
+          "note": "ピリオド付き"
+        }
+      ]
+    ]
+  },
+  "phrases": {
+    "p01": [
+      {
+        "s": 0,
+        "from": 3,
+        "to": 4,
+        "text": "fourth-year student",
+        "ja": "4回生、4年目の学生",
+        "ctx": "京都大学建築学科の4回生",
+        "note": "日本の大学の「4年生／4回生」に当たる"
+      },
+      {
+        "s": 0,
+        "from": 7,
+        "to": 9,
+        "text": "Department of Architecture",
+        "ja": "建築学科",
+        "ctx": "京都大学の建築学科",
+        "note": "学部・学科名。the を付けて使う"
+      },
+      {
+        "s": 0,
+        "from": 10,
+        "to": 12,
+        "text": "at Kyoto University",
+        "ja": "京都大学で、京都大学に在籍して",
+        "ctx": "京都大学に在籍している",
+        "note": "所属は at + 大学名"
+      },
+      {
+        "s": 0,
+        "from": 11,
+        "to": 12,
+        "text": "Kyoto University",
+        "ja": "京都大学",
+        "ctx": "京都大学",
+        "note": "固有名詞。略せば Kyoto U."
+      },
+      {
+        "s": 1,
+        "from": 1,
+        "to": 3,
+        "text": "have been studying",
+        "ja": "ずっと学んできている",
+        "ctx": "建築意匠と構造を学んできた（今も続く）",
+        "note": "現在完了進行形。have/has been + -ing"
+      },
+      {
+        "s": 1,
+        "from": 4,
+        "to": 5,
+        "text": "architectural design",
+        "ja": "建築意匠、建築設計",
+        "ctx": "建築の意匠・設計",
+        "note": "意匠（デザイン）側を指すことが多い"
+      },
+      {
+        "s": 1,
+        "from": 7,
+        "to": 8,
+        "text": "structural engineering",
+        "ja": "構造工学、構造",
+        "ctx": "建築の構造（工学）",
+        "note": "構造設計・構造力学の分野"
+      },
+      {
+        "s": 1,
+        "from": 13,
+        "to": 14,
+        "text": "work on",
+        "ja": "～に取り組む",
+        "ctx": "卒業論文に取り組んでいる",
+        "note": "句動詞。進行形 working on もよく使う"
+      },
+      {
+        "s": 1,
+        "from": 16,
+        "to": 17,
+        "text": "graduation thesis",
+        "ja": "卒業論文、卒論",
+        "ctx": "卒業論文",
+        "note": "undergraduate の卒業研究に当たる"
+      },
+      {
+        "s": 2,
+        "from": 2,
+        "to": 3,
+        "text": "focus on",
+        "ja": "～に焦点を当てる、～をテーマにする",
+        "ctx": "研究テーマは～である",
+        "note": "句動詞。focuses on は三人称単数"
+      },
+      {
+        "s": 2,
+        "from": 5,
+        "to": 6,
+        "text": "timber structures",
+        "ja": "木造構造、木の構造物",
+        "ctx": "中層建築に使う木造",
+        "note": "timber は特に構造用の木材・木造を指す"
+      },
+      {
+        "s": 2,
+        "from": 7,
+        "to": 9,
+        "text": "can be used",
+        "ja": "使うことができる、用いられうる",
+        "ctx": "木造が中層建築に使える",
+        "note": "can + 受身。可能性を述べる定型"
+      },
+      {
+        "s": 2,
+        "from": 11,
+        "to": 12,
+        "text": "mid-rise buildings",
+        "ja": "中層建築、中層建物",
+        "ctx": "日本の中層建築",
+        "note": "低層と高層の中間。おおよそ4〜12階程度を指すことが多い"
+      },
+      {
+        "s": 3,
+        "from": 3,
+        "to": 4,
+        "text": "renewable material",
+        "ja": "再生可能な材料",
+        "ctx": "木材は再生可能な材料である",
+        "note": "森林資源として再び育てられる、という文脈"
+      },
+      {
+        "s": 3,
+        "from": 10,
+        "to": 11,
+        "text": "carbon footprint",
+        "ja": "炭素フットプリント、炭素排出量",
+        "ctx": "建設による炭素排出",
+        "note": "活動や製品が出す温室効果ガスの大きさ"
+      },
+      {
+        "s": 4,
+        "from": 3,
+        "to": 5,
+        "text": "raise questions about",
+        "ja": "～についての問題を提起する",
+        "ctx": "防火・耐震・耐久性の課題が出てくる",
+        "note": "「質問する」より「課題・疑問を投げかける」"
+      },
+      {
+        "s": 4,
+        "from": 6,
+        "to": 7,
+        "text": "fire safety",
+        "ja": "防火、火災安全",
+        "ctx": "木造の防火",
+        "note": "火災に対する安全性。建築では防火規定とセットで出る"
+      },
+      {
+        "s": 4,
+        "from": 8,
+        "to": 9,
+        "text": "seismic performance",
+        "ja": "耐震性能",
+        "ctx": "地震に対する建物の性能",
+        "note": "seismic は「地震の／耐震の」"
+      },
+      {
+        "s": 4,
+        "from": 11,
+        "to": 12,
+        "text": "long-term durability",
+        "ja": "長期的な耐久性",
+        "ctx": "長い期間使えるかどうかという課題",
+        "note": "劣化・腐朽・耐久の議論でよく使う"
+      },
+      {
+        "s": 5,
+        "from": 0,
+        "to": 2,
+        "text": "in my thesis",
+        "ja": "卒論では、論文の中で",
+        "ctx": "卒業論文の中で",
+        "note": "研究紹介の定型"
+      },
+      {
+        "s": 5,
+        "from": 6,
+        "to": 7,
+        "text": "structural systems",
+        "ja": "構造システム、構造方式",
+        "ctx": "いくつかの構造方式",
+        "note": "ラーメン、ブレース、壁式などの立て方"
+      },
+      {
+        "s": 5,
+        "from": 12,
+        "to": 13,
+        "text": "behave under",
+        "ja": "～のもとで挙動する",
+        "ctx": "地震荷重を受けたときの挙動",
+        "note": "構造の応答を述べるときのコロケーション"
+      },
+      {
+        "s": 5,
+        "from": 14,
+        "to": 15,
+        "text": "earthquake loads",
+        "ja": "地震荷重",
+        "ctx": "地震によって建物にかかる力",
+        "note": "load は物理的な「荷重」"
+      },
+      {
+        "s": 6,
+        "from": 2,
+        "to": 3,
+        "text": "look at",
+        "ja": "～を見る、取り上げる",
+        "ctx": "国内外の最近の事例を取り上げる",
+        "note": "句動詞。研究では「検討する・取り上げる」の意が多い"
+      },
+      {
+        "s": 6,
+        "from": 5,
+        "to": 6,
+        "text": "case studies",
+        "ja": "事例研究、ケーススタディ",
+        "ctx": "日本と海外の最近の事例",
+        "note": "具体的な事例を調べる研究手法／その事例"
+      },
+      {
+        "s": 7,
+        "from": 0,
+        "to": 1,
+        "text": "after graduation",
+        "ja": "卒業後",
+        "ctx": "大学を卒業したあと",
+        "note": "進路の話でよく使う"
+      },
+      {
+        "s": 7,
+        "from": 3,
+        "to": 4,
+        "text": "hope to",
+        "ja": "～したいと思っている",
+        "ctx": "この研究を続けたい",
+        "note": "hope to + 動詞の原形"
+      },
+      {
+        "s": 7,
+        "from": 9,
+        "to": 10,
+        "text": "graduate school",
+        "ja": "大学院",
+        "ctx": "大学院で研究を続ける",
+        "note": "graduate はここでは形容詞。発音は /ˈɡrædʒuət/"
+      },
+      {
+        "s": 7,
+        "from": 14,
+        "to": 15,
+        "text": "architectural office",
+        "ja": "建築設計事務所",
+        "ctx": "デザインとエンジニアリングを大切にする事務所",
+        "note": "建築事務所、設計事務所"
+      },
+      {
+        "s": 7,
+        "from": 18,
+        "to": 21,
+        "text": "both ... and",
+        "ja": "A と B の両方",
+        "ctx": "デザインとエンジニアリングの両方",
+        "idx": [
+          18,
+          20
+        ],
+        "note": "both A and B。間に design が入る。from/to は both から engineering までの発音区間"
+      },
+      {
+        "s": 8,
+        "from": 1,
+        "to": 4,
+        "text": "would be grateful for",
+        "ja": "～をいただけますと幸いです",
+        "ctx": "研究について話す機会をいただけるとありがたい",
+        "note": "丁寧な依頼・感謝の定型。I would be grateful if/for ..."
+      },
+      {
+        "s": 8,
+        "from": 5,
+        "to": 7,
+        "text": "the chance to",
+        "ja": "～する機会",
+        "ctx": "研究の話をし、学ぶ機会",
+        "note": "the chance to + 動詞の原形"
+      },
+      {
+        "s": 8,
+        "from": 13,
+        "to": 14,
+        "text": "learn from",
+        "ja": "～から学ぶ",
+        "ctx": "皆さんの経験から学ぶ",
+        "note": "句動詞"
+      }
+    ],
+    "p02": [
+      {
+        "s": 0,
+        "from": 4,
+        "to": 5,
+        "text": "next week",
+        "ja": "来週",
+        "ctx": "来週試験がある",
+        "note": "next + 時を表す語"
+      },
+      {
+        "s": 0,
+        "from": 8,
+        "to": 9,
+        "text": "want to",
+        "ja": "～したい",
+        "ctx": "今週末は勉強したい",
+        "note": "want to + 動詞の原形"
+      },
+      {
+        "s": 0,
+        "from": 11,
+        "to": 12,
+        "text": "this weekend",
+        "ja": "今週末",
+        "ctx": "今度の週末",
+        "note": "this で「来たる／今回の」"
+      },
+      {
+        "s": 1,
+        "from": 0,
+        "to": 3,
+        "text": "would you like to",
+        "ja": "～しませんか、～したいですか",
+        "ctx": "土曜の午後、遊びに来ませんか",
+        "note": "誘い・申し出の定型。Would you like to + 原形"
+      },
+      {
+        "s": 1,
+        "from": 4,
+        "to": 5,
+        "text": "come over",
+        "ja": "（家に）遊びに来る、立ち寄る",
+        "ctx": "うちに来る",
+        "note": "句動詞。come over on Saturday のように日時を続ける"
+      },
+      {
+        "s": 1,
+        "from": 6,
+        "to": 8,
+        "text": "on Saturday afternoon",
+        "ja": "土曜の午後に",
+        "ctx": "土曜日の午後",
+        "note": "曜日には on を付ける"
+      },
+      {
+        "s": 1,
+        "from": 7,
+        "to": 8,
+        "text": "Saturday afternoon",
+        "ja": "土曜の午後",
+        "ctx": "土曜日の午後",
+        "note": "曜日＋ morning/afternoon/evening"
+      },
+      {
+        "s": 2,
+        "from": 4,
+        "to": 5,
+        "text": "lecture notes",
+        "ja": "講義ノート、授業のメモ",
+        "ctx": "講義のノートをいっしょに復習する",
+        "note": "授業で取ったメモ・配布のノート"
+      },
+      {
+        "s": 2,
+        "from": 8,
+        "to": 9,
+        "text": "go over",
+        "ja": "確認する、見直す、復習する",
+        "ctx": "練習問題を確認する",
+        "note": "句動詞。ここは「渡る」ではない"
+      },
+      {
+        "s": 2,
+        "from": 11,
+        "to": 12,
+        "text": "practice questions",
+        "ja": "練習問題、演習問題",
+        "ctx": "試験対策の練習問題",
+        "note": "practice はここでは「練習・演習」"
+      },
+      {
+        "s": 3,
+        "from": 2,
+        "to": 3,
+        "text": "start at",
+        "ja": "～に始める（時刻）",
+        "ctx": "2時に始める",
+        "note": "start at + 時刻"
+      },
+      {
+        "s": 3,
+        "from": 7,
+        "to": 9,
+        "text": "have enough time",
+        "ja": "十分な時間がある、間に合う",
+        "ctx": "夕食までに十分な時間が取れる",
+        "note": "have enough time (to / before ...)"
+      },
+      {
+        "s": 3,
+        "from": 10,
+        "to": 11,
+        "text": "before dinner",
+        "ja": "夕食の前に",
+        "ctx": "夕食までの間に",
+        "note": "before + 食事・出来事"
+      },
+      {
+        "s": 4,
+        "from": 0,
+        "to": 2,
+        "text": "after we finish",
+        "ja": "終わったあとで",
+        "ctx": "勉強が終わったあと",
+        "note": "after + 主語 + 動詞"
+      },
+      {
+        "s": 4,
+        "from": 5,
+        "to": 7,
+        "text": "walk down to",
+        "ja": "～まで歩いていく",
+        "ctx": "駅の近くのカフェまで歩く",
+        "note": "句動詞 walk down + to。down は必ずしも「下り」だけでなく、目的地へ向かう感じ"
+      },
+      {
+        "s": 4,
+        "from": 10,
+        "to": 12,
+        "text": "near the station",
+        "ja": "駅の近くの",
+        "ctx": "駅の近くにあるカフェ",
+        "note": "場所のあと置き修飾"
+      },
+      {
+        "s": 5,
+        "from": 9,
+        "to": 12,
+        "text": "in the early evening",
+        "ja": "夕方の早めの時間に",
+        "ctx": "夕方早めは店が静か",
+        "note": "in the morning/afternoon/evening の形"
+      },
+      {
+        "s": 5,
+        "from": 11,
+        "to": 12,
+        "text": "early evening",
+        "ja": "夕方の早め、初晩",
+        "ctx": "夕方の比較的早い時間帯",
+        "note": "early + 時間帯"
+      },
+      {
+        "s": 6,
+        "from": 2,
+        "to": 3,
+        "text": "need to",
+        "ja": "～する必要がある",
+        "ctx": "ノートを買う必要がある",
+        "note": "need to + 原形"
+      },
+      {
+        "s": 6,
+        "from": 10,
+        "to": 11,
+        "text": "stop at",
+        "ja": "～に立ち寄る",
+        "ctx": "行きがけに本屋に寄る",
+        "note": "句動詞。店や場所の前によく使う"
+      },
+      {
+        "s": 6,
+        "from": 14,
+        "to": 16,
+        "text": "on the way",
+        "ja": "途中で、行きがけに",
+        "ctx": "カフェへ行く途中で",
+        "note": "on the way (to ...) の定型"
+      },
+      {
+        "s": 7,
+        "from": 7,
+        "to": 8,
+        "text": "sit outside",
+        "ja": "外に座る、テラスに座る",
+        "ctx": "天気がよければ外に座る",
+        "note": "カフェなどの屋外席"
+      },
+      {
+        "s": 7,
+        "from": 9,
+        "to": 11,
+        "text": "for a while",
+        "ja": "しばらくの間",
+        "ctx": "しばらく外に座る",
+        "note": "期間をぼかして言う定型。while は名詞"
+      },
+      {
+        "s": 8,
+        "from": 0,
+        "to": 2,
+        "text": "let me know",
+        "ja": "教えてください、知らせてください",
+        "ctx": "土曜で大丈夫か教えてほしい",
+        "note": "依頼の定型。Let me know if ... の形が多い"
+      },
+      {
+        "s": 8,
+        "from": 5,
+        "to": 7,
+        "text": "work for you",
+        "ja": "都合がよい、うまくいく",
+        "ctx": "土曜日が相手の都合に合うか",
+        "note": "日程調整でよく使う。work は「機能する・都合がつく」"
+      },
+      {
+        "s": 9,
+        "from": 4,
+        "to": 5,
+        "text": "Sunday morning",
+        "ja": "日曜の午前",
+        "ctx": "忙しいなら日曜の午前でもよい",
+        "note": "曜日＋ morning/afternoon/evening"
+      },
+      {
+        "s": 10,
+        "from": 6,
+        "to": 7,
+        "text": "a few",
+        "ja": "いくつかの、少しの",
+        "ctx": "予備の鉛筆を少し",
+        "note": "数えられる名詞の前。a little は数えられない名詞"
+      },
+      {
+        "s": 10,
+        "from": 8,
+        "to": 9,
+        "text": "extra pencils",
+        "ja": "予備の鉛筆",
+        "ctx": "余分に持っていく鉛筆",
+        "note": "extra は「予備の、追加の」"
+      },
+      {
+        "s": 11,
+        "from": 0,
+        "to": 2,
+        "text": "look forward to",
+        "ja": "～を楽しみにしている",
+        "ctx": "いっしょに勉強できるのを楽しみにしている",
+        "note": "look forward to + 名詞／動名詞。to のあとに原形は置かない。手紙・メールでも頻出"
+      },
+      {
+        "s": 11,
+        "from": 3,
+        "to": 5,
+        "text": "studying with you",
+        "ja": "あなたといっしょに勉強すること",
+        "ctx": "相手との勉強を楽しみにしている",
+        "note": "with you で「相手と一緒に」"
+      }
+    ],
+    "p03": [
+      {
+        "s": 0,
+        "from": 5,
+        "to": 6,
+        "text": "seismic design",
+        "ja": "耐震設計",
+        "ctx": "日本の建築実務の中心となる耐震設計",
+        "note": "地震力に対して建物を設計すること"
+      },
+      {
+        "s": 0,
+        "from": 8,
+        "to": 9,
+        "text": "central to",
+        "ja": "～の中心である、～に欠かせない",
+        "ctx": "耐震設計が建築実務の中心である",
+        "note": "A is central to B"
+      },
+      {
+        "s": 0,
+        "from": 10,
+        "to": 11,
+        "text": "architectural practice",
+        "ja": "建築実務、建築の仕事",
+        "ctx": "ここ（日本）での建築の実務",
+        "note": "practice は「練習」ではなく「実務・業務」"
+      },
+      {
+        "s": 1,
+        "from": 2,
+        "to": 4,
+        "text": "be able to",
+        "ja": "～できる",
+        "ctx": "建物が水平力に耐えられるようにする",
+        "note": "can より「能力・要件としてできる」ニュアンス。must be able to で義務"
+      },
+      {
+        "s": 1,
+        "from": 6,
+        "to": 7,
+        "text": "lateral forces",
+        "ja": "水平力、横力",
+        "ctx": "地震や風などで横からかかる力",
+        "note": "建物を横に揺する力。耐震・耐風の基本語"
+      },
+      {
+        "s": 1,
+        "from": 8,
+        "to": 9,
+        "text": "without collapsing",
+        "ja": "倒壊せずに",
+        "ctx": "倒れずに水平力に耐える",
+        "note": "without + 動名詞"
+      },
+      {
+        "s": 1,
+        "from": 11,
+        "to": 12,
+        "text": "if possible",
+        "ja": "できれば、可能なら",
+        "ctx": "できれば大きな構造被害も出さない",
+        "note": "挿入の定型。読点で挟むことが多い"
+      },
+      {
+        "s": 1,
+        "from": 13,
+        "to": 14,
+        "text": "without suffering",
+        "ja": "～を受けずに",
+        "ctx": "大きな構造被害を受けずに",
+        "note": "suffer damage で「被害を受ける」"
+      },
+      {
+        "s": 1,
+        "from": 16,
+        "to": 17,
+        "text": "structural damage",
+        "ja": "構造被害、構造的な損傷",
+        "ctx": "柱・梁・壁などの主要な損傷",
+        "note": "仕上げの傷ではなく、構造体そのものの被害"
+      },
+      {
+        "s": 2,
+        "from": 3,
+        "to": 4,
+        "text": "base isolation",
+        "ja": "免震、基礎免震",
+        "ctx": "上階に伝わる揺れを抑えるための免震",
+        "note": "建物と地盤の間に免震装置を入れ、地震の揺れを伝えにくくする。isolation を「孤立」と訳さない"
+      },
+      {
+        "s": 2,
+        "from": 6,
+        "to": 7,
+        "text": "damping systems",
+        "ja": "制振システム、減衰装置",
+        "ctx": "揺れのエネルギーを減らす制振",
+        "note": "ダンパーなどで振動エネルギーを消す。免震（isolation）とは別の手法"
+      },
+      {
+        "s": 2,
+        "from": 15,
+        "to": 16,
+        "text": "upper floors",
+        "ja": "上階、上層階",
+        "ctx": "揺れが届く上の階",
+        "note": "lower floors の対"
+      },
+      {
+        "s": 3,
+        "from": 1,
+        "to": 2,
+        "text": "steel frames",
+        "ja": "鉄骨フレーム、鉄骨造",
+        "ctx": "鉄骨造の骨組",
+        "note": "steel はここでは構造用の鉄骨"
+      },
+      {
+        "s": 3,
+        "from": 3,
+        "to": 4,
+        "text": "moment-resisting connections",
+        "ja": "モーメント抵抗接合、剛接合",
+        "ctx": "曲げモーメントを伝える柱梁の接合",
+        "note": "剛接して曲げを伝える。ピン接（ヒンジ）の対。moment-resisting frame（ラーメン構造）と一連の語"
+      },
+      {
+        "s": 3,
+        "from": 6,
+        "to": 7,
+        "text": "braced frames",
+        "ja": "ブレース構造、ブレース付きフレーム",
+        "ctx": "斜材（ブレース）で横力に抵抗する骨組",
+        "note": "筋かい・ブレースで水平力を負担する形式"
+      },
+      {
+        "s": 3,
+        "from": 9,
+        "to": 10,
+        "text": "common choices",
+        "ja": "よく選ばれる選択肢",
+        "ctx": "鉄骨造でよく使われる二つの形式",
+        "note": "common は「よくある、一般的な」"
+      },
+      {
+        "s": 4,
+        "from": 1,
+        "to": 2,
+        "text": "reinforced concrete",
+        "ja": "鉄筋コンクリート、RC",
+        "ctx": "鉄筋コンクリート造では",
+        "note": "コンクリートを鉄筋で補強した材料・構造。略称 RC"
+      },
+      {
+        "s": 4,
+        "from": 8,
+        "to": 10,
+        "text": "stiffness and strength",
+        "ja": "剛性と耐力",
+        "ctx": "壁やコアが剛性と耐力を担う",
+        "note": "stiffness は変形しにくさ、strength は壊れにくさ。構造の基本対"
+      },
+      {
+        "s": 5,
+        "from": 1,
+        "to": 2,
+        "text": "building code",
+        "ja": "建築基準法、建築法規",
+        "ctx": "最低限の要件を定める法規",
+        "note": "日本では主に建築基準法。code を「暗号」と訳さない"
+      },
+      {
+        "s": 5,
+        "from": 4,
+        "to": 5,
+        "text": "minimum requirements",
+        "ja": "最低限の要件、最低基準",
+        "ctx": "法規が定める最低限の決まり",
+        "note": "これを満たしたうえで、さらに性能を上げることもある"
+      },
+      {
+        "s": 5,
+        "from": 9,
+        "to": 10,
+        "text": "go beyond",
+        "ja": "～を超える、上回る",
+        "ctx": "法規の基準を上回る設計をする",
+        "note": "句動詞"
+      },
+      {
+        "s": 6,
+        "from": 2,
+        "to": 3,
+        "text": "structural engineers",
+        "ja": "構造エンジニア、構造技術者",
+        "ctx": "建築家と協働する構造の技術者",
+        "note": "構造設計を担当する技術者"
+      },
+      {
+        "s": 6,
+        "from": 4,
+        "to": 5,
+        "text": "need to",
+        "ja": "～する必要がある",
+        "ctx": "最初からいっしょに働く必要がある",
+        "note": "need to + 原形"
+      },
+      {
+        "s": 6,
+        "from": 6,
+        "to": 7,
+        "text": "work together",
+        "ja": "協働する、いっしょに働く",
+        "ctx": "設計の初期から協働する",
+        "note": "句動詞的なコロケーション"
+      },
+      {
+        "s": 6,
+        "from": 10,
+        "to": 11,
+        "text": "early stages",
+        "ja": "初期段階",
+        "ctx": "設計の最初の段階",
+        "note": "the early stages of ... の形が多い"
+      },
+      {
+        "s": 7,
+        "from": 2,
+        "to": 3,
+        "text": "plan shape",
+        "ja": "平面形状",
+        "ctx": "建物の平面の形",
+        "note": "建築・構造では plan は「平面（図・計画）」"
+      },
+      {
+        "s": 7,
+        "from": 4,
+        "to": 5,
+        "text": "building height",
+        "ja": "建物の高さ",
+        "ctx": "建物が高いか低いか",
+        "note": "耐震・法規で重要な要素"
+      },
+      {
+        "s": 7,
+        "from": 7,
+        "to": 8,
+        "text": "material choice",
+        "ja": "材料の選定、使う材料の選択",
+        "ctx": "木・鉄・コンクリートなどの選び方",
+        "note": "choice はここでは「選定」"
+      },
+      {
+        "s": 7,
+        "from": 11,
+        "to": 12,
+        "text": "seismic performance",
+        "ja": "耐震性能",
+        "ctx": "平面・高さ・材料が耐震性能に影響する",
+        "note": "地震に対する建物の性能"
+      },
+      {
+        "s": 8,
+        "from": 8,
+        "to": 9,
+        "text": "more economical",
+        "ja": "より経済的な",
+        "ctx": "複雑な形より経済的でもある",
+        "note": "more + 形容詞の比較級"
+      },
+      {
+        "s": 8,
+        "from": 10,
+        "to": 13,
+        "text": "than a complex one",
+        "ja": "複雑なものと比べて",
+        "ctx": "複雑な構造よりも",
+        "note": "one は前の structure を指す"
+      },
+      {
+        "s": 9,
+        "from": 4,
+        "to": 5,
+        "text": "essential for",
+        "ja": "～にとって不可欠な",
+        "ctx": "日本で建築を行う人にとって必須",
+        "note": "A is essential for B"
+      },
+      {
+        "s": 9,
+        "from": 8,
+        "to": 9,
+        "text": "want to",
+        "ja": "～したい",
+        "ctx": "日本で建築の実務に就きたい人",
+        "note": "wants to は三人称単数"
+      },
+      {
+        "s": 9,
+        "from": 10,
+        "to": 11,
+        "text": "practice architecture",
+        "ja": "建築の実務に就く、建築を業とする",
+        "ctx": "日本で建築の仕事をする",
+        "note": "practice はここでは動詞。医師の practice medicine と同じ使い方"
+      },
+      {
+        "s": 9,
+        "from": 12,
+        "to": 13,
+        "text": "in Japan",
+        "ja": "日本で",
+        "ctx": "日本で建築の実務をする",
+        "note": "場所・国には in"
+      }
+    ],
+    "p04": [
+      {
+        "s": 0,
+        "from": 0,
+        "to": 2,
+        "text": "Dear Mr. Yamada",
+        "ja": "山田様（手紙の書き出し）",
+        "ctx": "お礼メールの宛名",
+        "note": "Dear + 敬称 + 姓。本文の前に置く。Mr. のピリオドは敬称の一部"
+      },
+      {
+        "s": 0,
+        "from": 3,
+        "to": 6,
+        "text": "thank you very much",
+        "ja": "どうもありがとうございます",
+        "ctx": "面接の時間をくださったことへの御礼",
+        "note": "thank you より丁寧。あとに for ... を続ける"
+      },
+      {
+        "s": 0,
+        "from": 3,
+        "to": 4,
+        "text": "thank you",
+        "ja": "ありがとう",
+        "ctx": "お礼の基本形",
+        "note": "Thank you for ... の形が基本"
+      },
+      {
+        "s": 0,
+        "from": 8,
+        "to": 11,
+        "text": "take the time to",
+        "ja": "わざわざ時間を割いて～する",
+        "ctx": "面接のために時間をくださった",
+        "note": "taking the time to ... は感謝の定型。相手の手間を認める言い方"
+      },
+      {
+        "s": 1,
+        "from": 8,
+        "to": 9,
+        "text": "housing projects",
+        "ja": "住宅プロジェクト、住宅の案件",
+        "ctx": "事務所の最近の住宅案件",
+        "note": "housing は「住宅（供給）」"
+      },
+      {
+        "s": 1,
+        "from": 11,
+        "to": 12,
+        "text": "the way",
+        "ja": "そのやり方、進め方",
+        "ctx": "チームが構造コンサルタントと進める方法",
+        "note": "the way + 節／the way ... works"
+      },
+      {
+        "s": 1,
+        "from": 15,
+        "to": 16,
+        "text": "work with",
+        "ja": "～と協働する、～と仕事をする",
+        "ctx": "構造コンサルタントとの進め方",
+        "note": "句動詞。協力して進めるニュアンス"
+      },
+      {
+        "s": 1,
+        "from": 17,
+        "to": 18,
+        "text": "structural consultants",
+        "ja": "構造コンサルタント",
+        "ctx": "構造の外部専門家",
+        "note": "設計事務所が構造を外注・協働する相手"
+      },
+      {
+        "s": 2,
+        "from": 2,
+        "to": 4,
+        "text": "help me understand",
+        "ja": "理解する助けになる、分かるようにしてくれる",
+        "ctx": "議論のおかげでよく分かった",
+        "note": "help + 人 + 原形"
+      },
+      {
+        "s": 2,
+        "from": 6,
+        "to": 7,
+        "text": "design ideas",
+        "ja": "設計のアイデア、デザインの発想",
+        "ctx": "設計の考え方が実務で練られる",
+        "note": "アイデアが検証・洗練される、という流れ"
+      },
+      {
+        "s": 2,
+        "from": 9,
+        "to": 11,
+        "text": "tested and refined",
+        "ja": "検証され、洗練される",
+        "ctx": "実務の中で試され、練り直される",
+        "note": "受身の並列。アイデアのブラッシュアップ"
+      },
+      {
+        "s": 2,
+        "from": 12,
+        "to": 13,
+        "text": "in practice",
+        "ja": "実務では、実際には",
+        "ctx": "実務の中での検証",
+        "note": "理論や計画に対して「実際の仕事の場では」"
+      },
+      {
+        "s": 3,
+        "from": 1,
+        "to": 4,
+        "text": "be interested in",
+        "ja": "～に興味がある",
+        "ctx": "木造住宅の企画に特に興味を持った",
+        "idx": [
+          1,
+          3,
+          4
+        ],
+        "note": "was especially interested in のように、be と interested の間に副詞が入ることがある。interested in + 名詞"
+      },
+      {
+        "s": 3,
+        "from": 6,
+        "to": 8,
+        "text": "timber housing scheme",
+        "ja": "木造住宅の企画・計画",
+        "ctx": "先方が説明した木造住宅の企画",
+        "note": "scheme はここでは「陰謀」ではなく、計画・スキーム"
+      },
+      {
+        "s": 3,
+        "from": 13,
+        "to": 15,
+        "text": "relate closely to",
+        "ja": "～と深く関わる、密接に関係する",
+        "ctx": "自分の研究と深く関わる",
+        "note": "relate to に closely が挟まっている"
+      },
+      {
+        "s": 3,
+        "from": 16,
+        "to": 18,
+        "text": "my own research",
+        "ja": "私自身の研究",
+        "ctx": "自分の研究テーマ",
+        "note": "own で「ほかではなく自分の」と強調"
+      },
+      {
+        "s": 4,
+        "from": 0,
+        "to": 2,
+        "text": "after the interview",
+        "ja": "面接のあとで",
+        "ctx": "面接が終わったあと",
+        "note": "after + 名詞"
+      },
+      {
+        "s": 4,
+        "from": 4,
+        "to": 5,
+        "text": "look at",
+        "ja": "～を見る、目を通す",
+        "ctx": "ウェブサイトのプロジェクトページを見た",
+        "note": "句動詞。丁寧には「拝見した」"
+      },
+      {
+        "s": 4,
+        "from": 7,
+        "to": 8,
+        "text": "project page",
+        "ja": "プロジェクトページ",
+        "ctx": "事務所サイトの案件紹介ページ",
+        "note": "作品紹介のページ"
+      },
+      {
+        "s": 4,
+        "from": 9,
+        "to": 11,
+        "text": "on your website",
+        "ja": "御社のウェブサイトで",
+        "ctx": "事務所のサイト上で",
+        "note": "掲載場所は on a website"
+      },
+      {
+        "s": 4,
+        "from": 15,
+        "to": 16,
+        "text": "published article",
+        "ja": "公開された記事、発表された論考",
+        "ctx": "構造システムについて書かれた公開記事",
+        "note": "published は形容詞「公表・掲載された」"
+      },
+      {
+        "s": 4,
+        "from": 19,
+        "to": 20,
+        "text": "structural system",
+        "ja": "構造システム、構造方式",
+        "ctx": "その建物の構造の仕組み",
+        "note": "骨組や構法の立て方"
+      },
+      {
+        "s": 5,
+        "from": 1,
+        "to": 4,
+        "text": "would be glad to",
+        "ja": "喜んで～します、～できると幸いです",
+        "ctx": "インターンとして貢献できると幸い",
+        "note": "丁寧な申し出。I would be glad to + 原形"
+      },
+      {
+        "s": 5,
+        "from": 5,
+        "to": 6,
+        "text": "contribute as",
+        "ja": "～として貢献する",
+        "ctx": "インターンとして貢献する",
+        "note": "as + 役割"
+      },
+      {
+        "s": 5,
+        "from": 10,
+        "to": 11,
+        "text": "learn from",
+        "ja": "～から学ぶ",
+        "ctx": "事務所の日常の仕事から学ぶ",
+        "note": "句動詞"
+      },
+      {
+        "s": 5,
+        "from": 13,
+        "to": 14,
+        "text": "daily work",
+        "ja": "日常の仕事、日々の業務",
+        "ctx": "事務所の毎日の実務",
+        "note": "daily は「毎日の、日常の」"
+      },
+      {
+        "s": 6,
+        "from": 0,
+        "to": 3,
+        "text": "please let me know",
+        "ja": "どうか知らせてください",
+        "ctx": "追加書類が要るか教えてほしい",
+        "note": "Please を付けた丁寧な依頼。let me know if ..."
+      },
+      {
+        "s": 6,
+        "from": 1,
+        "to": 3,
+        "text": "let me know",
+        "ja": "知らせてください",
+        "ctx": "必要なら知らせてほしい",
+        "note": "依頼の定型"
+      },
+      {
+        "s": 6,
+        "from": 10,
+        "to": 11,
+        "text": "such as",
+        "ja": "例えば、～など",
+        "ctx": "ポートフォリオの更新や成績証明書など",
+        "note": "例示の定型。あとには名詞が続く"
+      },
+      {
+        "s": 6,
+        "from": 13,
+        "to": 14,
+        "text": "portfolio update",
+        "ja": "ポートフォリオの更新、最新の作品集",
+        "ctx": "提出用に更新した作品集",
+        "note": "就活・実務で作品を差し替えること"
+      },
+      {
+        "s": 7,
+        "from": 0,
+        "to": 2,
+        "text": "thank you again",
+        "ja": "重ねてありがとうございます",
+        "ctx": "もう一度お礼を述べる",
+        "note": "手紙の結びでよく使う"
+      },
+      {
+        "s": 7,
+        "from": 3,
+        "to": 7,
+        "text": "for your time and consideration",
+        "ja": "お時間とご配慮をいただき",
+        "ctx": "時間を割いて検討してくださったことへの御礼",
+        "note": "応募・面接メールの定型結び"
+      },
+      {
+        "s": 8,
+        "from": 1,
+        "to": 3,
+        "text": "look forward to",
+        "ja": "～を楽しみにしている、お待ちしている",
+        "ctx": "ご連絡をお待ちしている",
+        "note": "look forward to + 名詞／動名詞。ビジネスメールの定型"
+      },
+      {
+        "s": 8,
+        "from": 4,
+        "to": 6,
+        "text": "hearing from you",
+        "ja": "あなたから連絡をいただくこと",
+        "ctx": "先方からの返事・連絡",
+        "note": "look forward to hearing from you で「ご連絡をお待ちしております」"
+      },
+      {
+        "s": 9,
+        "from": 1,
+        "to": 2,
+        "text": "Shin Matsumoto",
+        "ja": "松本紳",
+        "ctx": "差出人の氏名",
+        "note": "英語署名は名（Shin）＋姓（Matsumoto）の順"
+      }
+    ],
+    "p05": [
+      {
+        "s": 0,
+        "from": 2,
+        "to": 5,
+        "text": "mid-rise timber office building",
+        "ja": "中層の木造オフィスビル",
+        "ctx": "東京の都心に開業した新しいビル",
+        "note": "用途・構造・規模を並べる名詞句"
+      },
+      {
+        "s": 0,
+        "from": 4,
+        "to": 5,
+        "text": "office building",
+        "ja": "オフィスビル、事務所建築",
+        "ctx": "木造のオフィス用途の建物",
+        "note": "用途を前に置く複合語"
+      },
+      {
+        "s": 0,
+        "from": 8,
+        "to": 9,
+        "text": "central Tokyo",
+        "ja": "東京の都心部",
+        "ctx": "都心に開業した",
+        "note": "central + 都市名"
+      },
+      {
+        "s": 0,
+        "from": 10,
+        "to": 11,
+        "text": "this week",
+        "ja": "今週",
+        "ctx": "今週オープンした",
+        "note": "this + 時を表す語"
+      },
+      {
+        "s": 1,
+        "from": 1,
+        "to": 2,
+        "text": "eight-story structure",
+        "ja": "8階建ての建物",
+        "ctx": "この8階建ての木造ハイブリッド",
+        "note": "eight-story はハイフンで形容詞になる（米語では story）"
+      },
+      {
+        "s": 1,
+        "from": 5,
+        "to": 6,
+        "text": "hybrid system",
+        "ja": "ハイブリッド構造、複合構造",
+        "ctx": "集成材と鉄骨を組み合わせた方式",
+        "note": "異なる材料や形式を組み合わせた構造"
+      },
+      {
+        "s": 1,
+        "from": 8,
+        "to": 10,
+        "text": "glued laminated timber",
+        "ja": "集成材、グルーラム（glulam）",
+        "ctx": "鉄骨と組み合わせる木質材料",
+        "note": "板を接着して作る構造用木材。GLT / glulam。laminated は「積層・集成された」"
+      },
+      {
+        "s": 2,
+        "from": 6,
+        "to": 10,
+        "text": "part of a wider effort",
+        "ja": "より広い取り組みの一環",
+        "ctx": "建設分野の炭素排出を減らす大きな動きの一部",
+        "note": "ニュースやプレスリリースでよく使う"
+      },
+      {
+        "s": 2,
+        "from": 6,
+        "to": 7,
+        "text": "part of",
+        "ja": "～の一部、～の一環",
+        "ctx": "より広い炭素削減の取り組みの一環",
+        "note": "be part of ..."
+      },
+      {
+        "s": 2,
+        "from": 13,
+        "to": 14,
+        "text": "carbon emissions",
+        "ja": "炭素排出、二酸化炭素の排出",
+        "ctx": "建設分野からの炭素排出",
+        "note": "greenhouse gas emissions と関連。複数形が多い"
+      },
+      {
+        "s": 2,
+        "from": 15,
+        "to": 16,
+        "text": "in construction",
+        "ja": "建設分野で、工事・建設において",
+        "ctx": "建設における排出削減",
+        "note": "産業・分野を in で示す"
+      },
+      {
+        "s": 3,
+        "from": 1,
+        "to": 2,
+        "text": "store carbon",
+        "ja": "炭素を固定する、炭素を蓄える",
+        "ctx": "木材が炭素を部材の中に固定する",
+        "note": "樹木が吸収した炭素を、建材として留め置くという話。store は「店」ではない"
+      },
+      {
+        "s": 3,
+        "from": 5,
+        "to": 6,
+        "text": "timber frame",
+        "ja": "木造フレーム、木造骨組",
+        "ctx": "コンクリートより軽い木造の骨組",
+        "note": "木材で組んだ構造フレーム"
+      },
+      {
+        "s": 3,
+        "from": 9,
+        "to": 10,
+        "text": "lighter than",
+        "ja": "～より軽い",
+        "ctx": "コンクリートより軽くできる",
+        "note": "比較級 + than"
+      },
+      {
+        "s": 4,
+        "from": 7,
+        "to": 11,
+        "text": "fire safety and seismic standards",
+        "ja": "防火基準と耐震基準",
+        "ctx": "最新の防火・耐震の基準を満たしている",
+        "note": "安全性の二つの柱を並べた言い方"
+      },
+      {
+        "s": 4,
+        "from": 7,
+        "to": 8,
+        "text": "fire safety",
+        "ja": "防火、火災安全",
+        "ctx": "最新の防火基準",
+        "note": "seismic standards と並列されることが多い"
+      },
+      {
+        "s": 4,
+        "from": 10,
+        "to": 11,
+        "text": "seismic standards",
+        "ja": "耐震基準",
+        "ctx": "地震に対する最新の基準",
+        "note": "法規や認定の基準"
+      },
+      {
+        "s": 5,
+        "from": 1,
+        "to": 2,
+        "text": "lower floors",
+        "ja": "下階、低層部",
+        "ctx": "店舗とロビーがある下の階",
+        "note": "upper floors の対"
+      },
+      {
+        "s": 5,
+        "from": 10,
+        "to": 11,
+        "text": "upper floors",
+        "ja": "上階、上層部",
+        "ctx": "オフィスとして使われる上の階",
+        "note": "lower floors の対"
+      },
+      {
+        "s": 5,
+        "from": 13,
+        "to": 15,
+        "text": "used as offices",
+        "ja": "オフィスとして使われる",
+        "ctx": "上階はオフィスとして使われている",
+        "note": "used as + 用途"
+      },
+      {
+        "s": 6,
+        "from": 4,
+        "to": 5,
+        "text": "want to",
+        "ja": "～したい",
+        "ctx": "示したいと思っていた",
+        "note": "wanted to は過去"
+      },
+      {
+        "s": 6,
+        "from": 9,
+        "to": 10,
+        "text": "can work",
+        "ja": "うまく使える、機能しうる",
+        "ctx": "木造が都心の高密度な場所でも使える",
+        "note": "work は「仕事をする」ではなく「うまくいく・使える」"
+      },
+      {
+        "s": 6,
+        "from": 13,
+        "to": 15,
+        "text": "dense urban setting",
+        "ja": "密度の高い都市環境",
+        "ctx": "都心の過密な立地",
+        "note": "setting は「環境・立地・状況」"
+      },
+      {
+        "s": 6,
+        "from": 16,
+        "to": 20,
+        "text": "not only in low-rise housing",
+        "ja": "低層住宅においてだけでなく",
+        "ctx": "木造は低層住宅に限らない",
+        "note": "前文の in a dense urban setting と対比している"
+      },
+      {
+        "s": 6,
+        "from": 16,
+        "to": 17,
+        "text": "not only",
+        "ja": "～だけでなく",
+        "ctx": "低層住宅だけではない、という含み",
+        "note": "通例 not only A but also B。この文では後半だけが後ろに置かれている"
+      },
+      {
+        "s": 6,
+        "from": 19,
+        "to": 20,
+        "text": "low-rise housing",
+        "ja": "低層住宅",
+        "ctx": "木造が従来よく使われてきた低層の住宅",
+        "note": "low-rise は低層、housing は住宅"
+      },
+      {
+        "s": 7,
+        "from": 5,
+        "to": 8,
+        "text": "during an open house",
+        "ja": "オープンハウスの期間に",
+        "ctx": "来月の内覧会で見学できる",
+        "note": "during + 行事"
+      },
+      {
+        "s": 7,
+        "from": 7,
+        "to": 8,
+        "text": "open house",
+        "ja": "オープンハウス、内覧会",
+        "ctx": "建物を一般や関係者が見学できる日",
+        "note": "open は形容詞。家を開放するという意味の成句で、住居そのものではない"
+      },
+      {
+        "s": 7,
+        "from": 9,
+        "to": 10,
+        "text": "next month",
+        "ja": "来月",
+        "ctx": "来月のオープンハウス",
+        "note": "next + 時を表す語"
+      },
+      {
+        "s": 8,
+        "from": 0,
+        "to": 1,
+        "text": "industry groups",
+        "ja": "業界団体",
+        "ctx": "このプロジェクトを評価している団体",
+        "note": "業界の協会・組合など"
+      },
+      {
+        "s": 8,
+        "from": 10,
+        "to": 12,
+        "text": "more long-term data",
+        "ja": "より長期的なデータ",
+        "ctx": "耐久性について、さらに長期の実績データを求める",
+        "note": "more は比較・追加、long-term はハイフンの形容詞"
+      },
+      {
+        "s": 8,
+        "from": 11,
+        "to": 12,
+        "text": "long-term data",
+        "ja": "長期的なデータ",
+        "ctx": "耐久性についての長期データ",
+        "note": "long-term はハイフンの形容詞"
+      },
+      {
+        "s": 8,
+        "from": 12,
+        "to": 14,
+        "text": "data on durability",
+        "ja": "耐久性についてのデータ",
+        "ctx": "長期的な耐久性のデータがまだ足りない、という指摘",
+        "note": "data on + 主題。data は通例複数扱い"
+      },
+      {
+        "s": 9,
+        "from": 2,
+        "to": 3,
+        "text": "plan to",
+        "ja": "～する方針だ、～する予定だ",
+        "ctx": "市は同様の案件を支援する方針",
+        "note": "plan to + 原形。ここでは動詞"
+      },
+      {
+        "s": 9,
+        "from": 5,
+        "to": 6,
+        "text": "similar projects",
+        "ja": "同様のプロジェクト",
+        "ctx": "この木造中層に続くような案件",
+        "note": "similar + 複数名詞"
+      },
+      {
+        "s": 9,
+        "from": 7,
+        "to": 10,
+        "text": "over the next decade",
+        "ja": "今後10年で、これから10年かけて",
+        "ctx": "市の中期的な支援方針",
+        "note": "over は期間の「～にわたって」"
+      },
+      {
+        "s": 9,
+        "from": 8,
+        "to": 10,
+        "text": "the next decade",
+        "ja": "今後10年",
+        "ctx": "これからの10年間",
+        "note": "decade は10年間"
+      }
+    ]
+  }
+}

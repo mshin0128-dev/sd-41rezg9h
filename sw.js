@@ -1,10 +1,11 @@
-/* シャドーイング Service Worker  APP_VERSION: v2026.11.27a */
+/* シャドーイング Service Worker  APP_VERSION: v2026.11.27b */
 'use strict';
-const APP_VERSION = 'v2026.11.27a';
+const APP_VERSION = 'v2026.11.27b';
 const CACHE = 'shadowing-' + APP_VERSION;
 const SHELL = [
   './index.html',
   './passages.json',
+  './glossary.json',
   './manifest.webmanifest',
   './apple-touch-icon.png',
   './icon-192.png',
